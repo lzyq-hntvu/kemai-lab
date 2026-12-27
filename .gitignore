@@ -1,0 +1,22 @@
+# 运行时与个人记录
+var/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# 凭证
+.env
+*.key
+*.pem
+credentials*.json
+# 研究数据：只登记清单（data/ASSETS.json），本体另行保管
+data/raw/
+data/derived/paras.json
+data/study/index.db
+# 原始教材与交付压缩包
+*.pdf
+*.zip
+*.docx
+*.pptx
+# 流水线工作区：整书转写、页面图像、模型调用记录
+builds/
