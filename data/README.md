@@ -4,7 +4,8 @@
 
 | 位置 | 内容 | 是否入库 |
 |---|---|---|
-| `demo/` | 公开教材《Operating Systems and Middleware》（CC BY-SA 3.0）两章的示例图谱 | 是 |
+| `demo/osm/` | 公开教材《Operating Systems and Middleware》（CC BY-SA 3.0）两章的示例图谱 | 是 |
+| `demo/ds-c/` | 严蔚敏教材自主图谱 r2，去掉全部原文，只留页码与位置 | 是 |
 | `study/q8.json`、`derived/open_questions.json` | v1.1 精读题、v1.0 开放问题 | 是 |
 | `raw/` | 星光图谱导出、教材解析稿、课件、平台模板与回读记录 | 否 |
 | `derived/paras.json` | 教材分段正文 | 否 |
@@ -26,7 +27,11 @@ python tools/assets.py import 课脉学习台_v1.1.zip
 python tools/assets.py verify
 ```
 
-v1.2 的严蔚敏教材图谱在 `课脉_v1.2_图谱工作区.zip` 中，解压到仓库的 `builds/` 目录即可。
+v1.2 的严蔚敏教材图谱在 `课脉_v1.2_图谱工作区.zip` 中，解压到仓库的 `builds/` 目录即可（含教材 PDF、转写、调用存档与 r1、r2 冻结版本，以及只读的星光图谱）。要在星光图谱中也能看原页，再运行一次：
+
+```bash
+python -m atlas.compare import builds/ds-c
+```
 
 ## 没有这些数据时
 

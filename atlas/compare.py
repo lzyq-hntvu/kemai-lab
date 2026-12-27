@@ -247,7 +247,10 @@ def native(root, like):
     (src / "build.json").write_text(json.dumps({**w.build, "imported": True}, ensure_ascii=False, indent=1), encoding="utf-8")
     pdf = src / "source.pdf"
     if not pdf.exists():
-        pdf.symlink_to(Path(like).resolve() / "source.pdf")
+        try:
+            pdf.symlink_to(Path(like).resolve() / "source.pdf")
+        except OSError:                                          # Windows 默认不允许建链接
+            pdf.write_bytes((Path(like) / "source.pdf").read_bytes())
     print("已写入", src, len(N), len(E))
 
 
