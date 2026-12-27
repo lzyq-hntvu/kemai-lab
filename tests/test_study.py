@@ -9,6 +9,11 @@ import time
 import unittest
 from pathlib import Path
 
+from pathlib import Path as _P
+
+if not (_P(__file__).resolve().parents[1] / "data/raw/knowledge_graph_GRAPH.json").exists():
+    raise unittest.SkipTest("缺少私有数据资产，见 data/README.md")
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 os.environ.setdefault("KEMAI_VAR", tempfile.mkdtemp())

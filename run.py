@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""启动课脉 v1.1 学习台：python run.py [--port 8765] [--no-browser] [--reset]"""
+"""启动课脉 v1.2：python run.py [--port 8765] [--no-browser] [--reset]"""
 import argparse
 import os
 import sys
@@ -10,7 +10,7 @@ if sys.version_info < (3, 10):
 
 
 def main():
-    a = argparse.ArgumentParser(description="课脉 v1.1 学习台")
+    a = argparse.ArgumentParser(description="课脉 v1.2")
     a.add_argument("--port", type=int, default=8765)
     a.add_argument("--no-browser", action="store_true", help="不自动打开浏览器")
     a.add_argument("--reset", action="store_true", help="清空 v1.0 沙箱并重建（学习记录、快照与实验结果保留）")
@@ -19,18 +19,21 @@ def main():
     if here not in sys.path:
         sys.path.insert(0, here)
     from kemai import config
-    from study import api as server
+    from atlas import server
     if o.reset:
         (config.VAR / "sandbox.db").unlink(missing_ok=True)
     print("正在准备数据……", flush=True)
     try:
-        s = server.serve(o.port)
+        s, full = server.serve(o.port)
     except FileNotFoundError as e:
         sys.exit(f"缺少数据文件：{e.filename}\n请完整解压压缩包；若文件名是乱码，请换用支持 UTF-8 文件名的解压工具。")
     except OSError as e:
         sys.exit(f"端口 {o.port} 无法使用（{e}）。请换一个端口：python run.py --port {o.port + 1}")
     url = f"http://127.0.0.1:{o.port}/"
-    print(f"课脉学习台已启动：{url}　（v1.0 实验台在 {url}lab/）\n按 Ctrl+C 停止。", flush=True)
+    if full:
+        print(f"课脉已启动：学习台 {url}　图谱工坊 {url}kg/　v1.0 实验台 {url}lab/\n按 Ctrl+C 停止。", flush=True)
+    else:
+        print(f"演示模式：未找到完整课程数据，只提供图谱工坊与示例图谱 {url}kg/\n导入数据的方法见 data/README.md。按 Ctrl+C 停止。", flush=True)
     if not o.no_browser:
         webbrowser.open(url)
     try:

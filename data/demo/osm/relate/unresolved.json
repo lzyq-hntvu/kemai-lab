@@ -1,0 +1,162 @@
+[
+ {
+  "node": "m01a-n1",
+  "need": "Computer program"
+ },
+ {
+  "node": "m01a-n6",
+  "need": "Processor"
+ },
+ {
+  "node": "m01a-n8",
+  "need": "Application programming interface (API)"
+ },
+ {
+  "node": "m01a-n9",
+  "need": "Java objects and methods"
+ },
+ {
+  "node": "m01a-n10",
+  "need": "C functions and pointers"
+ },
+ {
+  "node": "m02a-n4",
+  "need": "Network connection"
+ },
+ {
+  "node": "m02a-n6",
+  "need": "Memory allocation"
+ },
+ {
+  "node": "m02a-n7",
+  "need": "Processor and disk drive as separate hardware resources"
+ },
+ {
+  "node": "m02-a1",
+  "need": "m02a-n1"
+ },
+ {
+  "node": "m03a-n1",
+  "need": "Processor registers"
+ },
+ {
+  "node": "m03a-n2",
+  "need": "Pointer"
+ },
+ {
+  "node": "m03a-n3",
+  "need": "Processor registers"
+ },
+ {
+  "node": "m03a-n3",
+  "need": "Stack"
+ },
+ {
+  "node": "m03a-n4",
+  "need": "Sequential instruction execution"
+ },
+ {
+  "node": "m03a-n5",
+  "need": "Stack"
+ },
+ {
+  "node": "m03a-n6",
+  "need": "Stack"
+ },
+ {
+  "node": "m04a-n4",
+  "need": "Sequential instruction execution"
+ },
+ {
+  "node": "m04a-n4",
+  "need": "Procedure call and return"
+ },
+ {
+  "node": "m04a-n5",
+  "need": "Processor registers"
+ },
+ {
+  "node": "m04a-n9",
+  "need": "Memory shared between threads"
+ },
+ {
+  "node": "m06a-n1",
+  "need": "Thread scheduling"
+ },
+ {
+  "node": "m06a-n5",
+  "need": "Main memory"
+ },
+ {
+  "node": "m06a-n5",
+  "need": "Memory hierarchy"
+ },
+ {
+  "node": "m06a-n7",
+  "need": "Multiprocessor system"
+ },
+ {
+  "node": "m06a-n8",
+  "need": "Multiprocessor system"
+ },
+ {
+  "node": "m06a-n10",
+  "need": "Batch processing"
+ },
+ {
+  "node": "m08a-n3",
+  "need": "Array and linked list"
+ },
+ {
+  "node": "m08a-n6",
+  "need": "Clock interrupt"
+ },
+ {
+  "node": "m08a-n8",
+  "need": "Period and deadline of a periodic thread"
+ },
+ {
+  "node": "m08a-n9",
+  "need": "Period and deadline of a periodic thread"
+ },
+ {
+  "node": "m08a-n10",
+  "need": "Period and deadline of a periodic thread"
+ },
+ {
+  "node": "m08a-n12",
+  "need": "Worst-case execution time"
+ },
+ {
+  "node": "m09a-n8",
+  "need": "Exponential decay"
+ },
+ {
+  "node": "m10a-n4",
+  "need": "Basic probability"
+ },
+ {
+  "node": "m10a-n8",
+  "need": "Geometric progression"
+ },
+ {
+  "node": "m10a-n12",
+  "need": "Binary search tree"
+ },
+ {
+  "node": "m11a-n2",
+  "need": "User authentication"
+ },
+ {
+  "node": "m11a-n3",
+  "need": "Starvation"
+ },
+ {
+  "node": "m11a-n7",
+  "need": "Server thread"
+ },
+ {
+  "node": "m11b-n4",
+  "need": "Multiprocessor system"
+ }
+]

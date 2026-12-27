@@ -1,0 +1,111 @@
+{
+ "stages": {
+  "pages": {
+   "status": "done",
+   "started": "2026-12-27T08:58:31",
+   "failures": [],
+   "done": 347,
+   "total": 347,
+   "error": null,
+   "sec": 279.8,
+   "finished": "2026-12-27T09:03:11",
+   "usd": 0.0
+  },
+  "layout": {
+   "status": "done",
+   "started": "2026-12-27T09:07:53",
+   "failures": [],
+   "done": 0,
+   "total": 0,
+   "finished": "2026-12-27T09:20:06",
+   "sec": 733.5,
+   "usd": 0.0,
+   "error": null
+  },
+  "extract": {
+   "done": 45,
+   "total": 45,
+   "status": "done",
+   "started": "2026-12-27T09:22:31",
+   "failures": [],
+   "finished": "2026-12-27T09:22:31",
+   "sec": 0.5,
+   "usd": 0.0,
+   "error": null
+  },
+  "audit": {
+   "done": 45,
+   "total": 45,
+   "status": "done",
+   "started": "2026-12-27T09:22:31",
+   "failures": [],
+   "finished": "2026-12-27T09:22:32",
+   "sec": 0.2,
+   "usd": 0.0,
+   "error": null
+  },
+  "book": {
+   "status": "done",
+   "started": "2026-12-27T09:22:31",
+   "failures": [],
+   "done": 0,
+   "total": 0,
+   "finished": "2026-12-27T09:22:31",
+   "sec": 0.1,
+   "usd": 0.0,
+   "error": null
+  },
+  "plan": {
+   "status": "done",
+   "started": "2026-12-27T09:22:31",
+   "failures": [],
+   "done": 0,
+   "total": 0,
+   "finished": "2026-12-27T09:22:31",
+   "sec": 0.0,
+   "usd": 0.0,
+   "error": null
+  },
+  "resolve": {
+   "status": "done",
+   "started": "2026-12-27T09:24:29",
+   "failures": [],
+   "done": 8,
+   "total": 8,
+   "finished": "2026-12-27T09:24:29",
+   "sec": 0.4,
+   "usd": 0.0,
+   "error": null
+  },
+  "relate": {
+   "status": "done",
+   "started": "2026-12-27T22:42:15",
+   "failures": [],
+   "done": 23,
+   "total": 23,
+   "error": null,
+   "sec": 1.1,
+   "finished": "2026-12-27T22:42:16",
+   "usd": 0.0
+  },
+  "assemble": {
+   "status": "done",
+   "started": "2026-12-27T22:42:16",
+   "failures": [],
+   "done": 0,
+   "total": 0,
+   "finished": "2026-12-27T22:42:16",
+   "sec": 0.1,
+   "usd": 0.0,
+   "error": null
+  },
+  "evaluate": {
+   "done": 7,
+   "total": 7
+  },
+  "compare": {
+   "done": 10,
+   "total": 10
+  }
+ }
+}

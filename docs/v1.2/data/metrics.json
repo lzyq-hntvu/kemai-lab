@@ -1,0 +1,521 @@
+{
+ "evaluation": {
+  "graph": {
+   "problems": [],
+   "nodes": 711,
+   "accepted": 2020,
+   "disputed": 11,
+   "rejected": 108,
+   "by_type": {
+    "concept": 222,
+    "method": 65,
+    "structure": 160,
+    "algorithm": 188,
+    "theorem": 49,
+    "application": 27
+   },
+   "edges_by_type": {
+    "uses": 414,
+    "contrasts": 169,
+    "implements": 60,
+    "is_a": 118,
+    "prerequisite": 1150,
+    "derives": 34,
+    "applies_to": 75
+   },
+   "cross_chapter": 375,
+   "cross_module": 757,
+   "nodes_with_source": 711,
+   "inferred_nodes": 14,
+   "edges_with_source": 769,
+   "isolated": [
+    "数据结构（学科）"
+   ]
+  },
+  "digitization": {
+   "body_pages": 321,
+   "second_median": 0.976,
+   "second_p5": 0.851,
+   "second_min": 0.444,
+   "native_median": 0.857,
+   "flagged_missing": 45,
+   "flagged_unsupported": 12
+  },
+  "quotes": {
+   "exact": 3571
+  },
+  "order": {
+   "prerequisites": 1150,
+   "against_text_order": 35,
+   "same_as_hierarchy": 227,
+   "nodes_with_prerequisite": 649,
+   "nodes": 711
+  },
+  "index": {
+   "terms": 251,
+   "by_name": 188,
+   "same": 42,
+   "covered": 19,
+   "absent": 2,
+   "strict_recall": 0.749,
+   "node_recall": 0.9163,
+   "content_recall": 0.992,
+   "page_agreement": 0.984
+  },
+  "panel": {
+   "nodes": {
+    "sample": 120,
+    "full": 0.8917,
+    "partial": 0.1083,
+    "none": 0.0,
+    "grain": {
+     "ok": 109,
+     "fine": 11
+    },
+    "name_vague": 0.0167,
+    "controls": 24,
+    "controls_caught": 1.0
+   },
+   "edges": {
+    "sample": 120,
+    "valid": 0.975,
+    "useful": 0.9667,
+    "by_type": {
+     "applies_to": [
+      4,
+      4
+     ],
+     "contrasts": [
+      10,
+      10
+     ],
+     "derives": [
+      2,
+      2
+     ],
+     "implements": [
+      3,
+      4
+     ],
+     "is_a": [
+      7,
+      7
+     ],
+     "prerequisite": [
+      67,
+      68
+     ],
+     "uses": [
+      24,
+      25
+     ]
+    },
+    "controls": 23,
+    "controls_caught": 0.913
+   }
+  },
+  "ablation_audit": {
+   "extract": {
+    "nodes": 710,
+    "index_by_name": 181
+   },
+   "audit": {
+    "nodes": 723,
+    "index_by_name": 188
+   },
+   "final": {
+    "nodes": 711,
+    "index_by_name": 188
+   }
+  }
+ },
+ "compare": {
+  "release": "r2",
+  "graph_sha256": "ec06ab7450c595a10a761673e0e696f47aa08936c8502b10b5de193c45aff053",
+  "auto": {
+   "nodes": 711,
+   "edges": 2020,
+   "by_type": {
+    "uses": 414,
+    "contrasts": 169,
+    "implements": 60,
+    "is_a": 118,
+    "prerequisite": 1150,
+    "derives": 34,
+    "applies_to": 75
+   },
+   "prerequisites": 1150,
+   "prereq_equals_hierarchy": 227,
+   "prereq_between_siblings": 138,
+   "prereq_against_text": 35,
+   "cross_chapter": 375,
+   "nodes_with_prereq": 649,
+   "no_semantic_edge": 1,
+   "inferred": 14,
+   "with_quote": 711,
+   "cycles": 0,
+   "def_chars_median": 60
+  },
+  "star": {
+   "nodes": 946,
+   "edges": 560,
+   "by_type": {
+    "prerequisite": 419,
+    "synonym": 1,
+    "related": 140
+   },
+   "prerequisites": 419,
+   "prereq_equals_hierarchy": 0,
+   "prereq_between_siblings": 310,
+   "prereq_against_text": 12,
+   "cross_chapter": 14,
+   "nodes_with_prereq": 331,
+   "no_semantic_edge": 315,
+   "inferred": 53,
+   "with_quote": 893,
+   "cycles": 0,
+   "def_chars_median": 82,
+   "duplicate_names": 0
+  },
+  "match": {
+   "auto_in_star": {
+    "same": 569,
+    "part": 101,
+    "absent": 41,
+    "by_name": 353,
+    "total": 711
+   },
+   "star_in_auto": {
+    "same": 594,
+    "part": 253,
+    "absent": 30,
+    "by_name": 337,
+    "total": 877
+   }
+  },
+  "prereq_overlap": {
+   "same": 144,
+   "implied": 48,
+   "missing": 60,
+   "not_comparable": 164,
+   "reversed": 3
+  },
+  "star_quotes_in_new_transcript": {
+   "exact": 1122,
+   "missing": 9,
+   "fuzzy": 28
+  },
+  "index": {
+   "auto": {
+    "terms": 251,
+    "by_name": 188,
+    "same": 42,
+    "covered": 19,
+    "absent": 2
+   },
+   "star": {
+    "terms": 251,
+    "by_name": 149,
+    "same": 49,
+    "covered": 42,
+    "absent": 11
+   }
+  },
+  "index_absent": {
+   "auto": [
+    "根",
+    "斐波那契序列"
+   ],
+   "star": [
+    "元素",
+    "归并插入排序",
+    "存储结构",
+    "位",
+    "强（连通图）",
+    "固定聚合类型",
+    "可变聚合类型",
+    "多形数据类型",
+    "顶点",
+    "查找表",
+    "数据关系"
+   ]
+  },
+  "edges": {
+   "sonnet": {
+    "auto": {
+     "n": 100,
+     "valid": 0.99,
+     "useful": 0.97
+    },
+    "star": {
+     "n": 100,
+     "valid": 0.97,
+     "useful": 0.96
+    }
+   },
+   "opus": {
+    "auto": {
+     "n": 100,
+     "valid": 0.99,
+     "useful": 0.99
+    },
+    "star": {
+     "n": 100,
+     "valid": 0.94,
+     "useful": 0.94
+    }
+   }
+  },
+  "exam": {
+   "questions": 100,
+   "auto": {
+    "yes": 82,
+    "partial": 14,
+    "no": 4
+   },
+   "star": {
+    "yes": 79,
+    "partial": 18,
+    "no": 3
+   }
+  }
+ },
+ "experiments": {
+  "chapter": {
+   "id": "9",
+   "title": "查找",
+   "chars": 64464,
+   "index_terms": 44
+  },
+  "baseline": {
+   "relations": 95,
+   "quotes": 177,
+   "bad_quotes": 0,
+   "sec": 172.3,
+   "gaps": 40,
+   "nodes": 69,
+   "index_by_name": 35
+  },
+  "pipeline": {
+   "nodes": 95,
+   "index_by_name": 36,
+   "relations": 222,
+   "gaps": 21
+  },
+  "repeat": {
+   "m29": {
+    "a": 11,
+    "b": 11,
+    "a_in_b": 11,
+    "b_in_a": 11,
+    "agreement": 1.0
+   },
+   "m42": {
+    "a": 22,
+    "b": 17,
+    "a_in_b": 18,
+    "b_in_a": 17,
+    "agreement": 0.8974
+   },
+   "m26": {
+    "a": 8,
+    "b": 10,
+    "a_in_b": 7,
+    "b_in_a": 7,
+    "agreement": 0.7778
+   },
+   "m24": {
+    "a": 12,
+    "b": 15,
+    "a_in_b": 10,
+    "b_in_a": 10,
+    "agreement": 0.7407
+   }
+  },
+  "cheaper_model": {
+   "m29": {
+    "a": 11,
+    "b": 10,
+    "a_in_b": 10,
+    "b_in_a": 10,
+    "agreement": 0.9524,
+    "facts": [
+     28,
+     25
+    ],
+    "bad_quotes": 0
+   },
+   "m42": {
+    "a": 22,
+    "b": 22,
+    "a_in_b": 16,
+    "b_in_a": 16,
+    "agreement": 0.7273,
+    "facts": [
+     38,
+     27
+    ],
+    "bad_quotes": 0
+   },
+   "m26": {
+    "a": 8,
+    "b": 8,
+    "a_in_b": 7,
+    "b_in_a": 7,
+    "agreement": 0.875,
+    "facts": [
+     18,
+     9
+    ],
+    "bad_quotes": 0
+   },
+   "m24": {
+    "a": 12,
+    "b": 11,
+    "a_in_b": 10,
+    "b_in_a": 9,
+    "agreement": 0.8261,
+    "facts": [
+     26,
+     21
+    ],
+    "bad_quotes": 0
+   }
+  }
+ },
+ "manual": {
+  "reviewer": "AI 开发者（设计本流水线的同一方，不是独立评审，也不是教师）",
+  "at": "2026-12-27",
+  "release": "r1",
+  "method": "固定随机种子 20261227 抽取 20 个节点、25 条先修、15 条其他采纳关系；节点逐个对照教材原文块，关系按教材内容与学科知识判断",
+  "nodes": {
+   "sample": 20,
+   "supported": 20,
+   "too_fine": [
+    "m元多项式的主变元逐层分解",
+    "文件的修改"
+   ],
+   "awkward_name": [
+    "穷举求解法（试探与沿原路退回）"
+   ]
+  },
+  "edges": {
+   "sample": 40,
+   "valid": 39,
+   "doubtful": [
+    "广义表的非递归标志算法 -uses→ 图的广度优先搜索：教材是“仿照”，不是“用到”"
+   ],
+   "low_value": [
+    "递归工作栈 -uses→ 递归运行的层次",
+    "三元组Triplet的动态顺序存储实现 -uses→ 类C语言的引用参数"
+   ],
+   "stale_reason": [
+    "顺序文件 -is_a→ 文件的物理结构：仲裁改了类型，理由仍是原先修关系的说法"
+   ]
+  }
+ },
+ "second_book": {
+  "graph": {
+   "problems": [],
+   "nodes": 114,
+   "accepted": 309,
+   "disputed": 2,
+   "rejected": 30,
+   "by_type": {
+    "concept": 51,
+    "method": 25,
+    "structure": 9,
+    "application": 6,
+    "algorithm": 19,
+    "theorem": 4
+   },
+   "edges_by_type": {
+    "contrasts": 25,
+    "uses": 58,
+    "implements": 13,
+    "applies_to": 40,
+    "is_a": 15,
+    "prerequisite": 155,
+    "derives": 3
+   },
+   "cross_chapter": 26,
+   "cross_module": 140,
+   "nodes_with_source": 114,
+   "inferred_nodes": 4,
+   "edges_with_source": 127,
+   "isolated": []
+  },
+  "digitization": {
+   "body_pages": 70,
+   "second_median": 1.0,
+   "second_p5": 0.988,
+   "second_min": 0.966,
+   "native_median": 0.991,
+   "flagged_missing": 1,
+   "flagged_unsupported": 0
+  },
+  "quotes": {
+   "exact": 613
+  },
+  "order": {
+   "prerequisites": 155,
+   "against_text_order": 5,
+   "same_as_hierarchy": 13,
+   "nodes_with_prerequisite": 94,
+   "nodes": 114
+  },
+  "index": null,
+  "panel": {
+   "nodes": {
+    "sample": 114,
+    "full": 0.9386,
+    "partial": 0.0614,
+    "none": 0.0,
+    "grain": {
+     "ok": 108,
+     "fine": 6
+    },
+    "name_vague": 0.0,
+    "controls": 22,
+    "controls_caught": 1.0
+   },
+   "edges": {
+    "sample": 121,
+    "valid": 0.9339,
+    "useful": 0.9339,
+    "by_type": {
+     "applies_to": [
+      13,
+      16
+     ],
+     "contrasts": [
+      9,
+      10
+     ],
+     "derives": [
+      1,
+      1
+     ],
+     "implements": [
+      5,
+      5
+     ],
+     "is_a": [
+      6,
+      6
+     ],
+     "prerequisite": [
+      57,
+      60
+     ],
+     "uses": [
+      22,
+      23
+     ]
+    },
+    "controls": 24,
+    "controls_caught": 0.875
+   }
+  }
+ }
+}

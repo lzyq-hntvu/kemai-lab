@@ -1,0 +1,2661 @@
+{
+ "graph": {
+  "problems": [],
+  "nodes": 711,
+  "accepted": 2020,
+  "disputed": 11,
+  "rejected": 108,
+  "by_type": {
+   "concept": 222,
+   "method": 65,
+   "structure": 160,
+   "algorithm": 188,
+   "theorem": 49,
+   "application": 27
+  },
+  "edges_by_type": {
+   "uses": 414,
+   "contrasts": 169,
+   "implements": 60,
+   "is_a": 118,
+   "prerequisite": 1150,
+   "derives": 34,
+   "applies_to": 75
+  },
+  "cross_chapter": 375,
+  "cross_module": 757,
+  "nodes_with_source": 711,
+  "inferred_nodes": 14,
+  "edges_with_source": 769,
+  "isolated": [
+   "数据结构（学科）"
+  ]
+ },
+ "digitization": {
+  "body_pages": 321,
+  "second_median": 0.976,
+  "second_p5": 0.851,
+  "second_min": 0.444,
+  "native_median": 0.857,
+  "flagged_missing": 45,
+  "flagged_unsupported": 12
+ },
+ "quotes": {
+  "exact": 3571
+ },
+ "order": {
+  "prerequisites": 1150,
+  "against_text_order": 35,
+  "same_as_hierarchy": 227,
+  "nodes_with_prerequisite": 649,
+  "nodes": 711
+ },
+ "index": {
+  "terms": 251,
+  "by_name": 188,
+  "same": 42,
+  "covered": 19,
+  "absent": 2,
+  "strict_recall": 0.749,
+  "node_recall": 0.9163,
+  "content_recall": 0.992,
+  "page_agreement": 0.984,
+  "rows": [
+   {
+    "term": "二叉树",
+    "en": "binary tree",
+    "pages": [
+     121
+    ],
+    "verdict": "name",
+    "node": "二叉树",
+    "page_match": true
+   },
+   {
+    "term": "二叉排序树",
+    "en": "binary sort tree",
+    "pages": [
+     227
+    ],
+    "verdict": "name",
+    "node": "二叉排序树",
+    "page_match": true
+   },
+   {
+    "term": "二叉查找树",
+    "en": "binary search tree",
+    "pages": [
+     227
+    ],
+    "verdict": "name",
+    "node": "二叉排序树",
+    "page_match": true
+   },
+   {
+    "term": "二次探测",
+    "en": "quadratic probing",
+    "pages": [
+     257
+    ],
+    "verdict": "name",
+    "node": "二次探测再散列",
+    "page_match": true
+   },
+   {
+    "term": "十字链表",
+    "en": "orthogonal list",
+    "pages": [
+     103,
+     164
+    ],
+    "verdict": "name",
+    "node": "稀疏矩阵的十字链表",
+    "page_match": true
+   },
+   {
+    "term": "B-树",
+    "en": "",
+    "pages": [
+     238
+    ],
+    "verdict": "name",
+    "node": "B-树",
+    "page_match": true
+   },
+   {
+    "term": "$B^+$树",
+    "en": "",
+    "pages": [
+     246
+    ],
+    "verdict": "same",
+    "node": "B+树",
+    "page_match": true
+   },
+   {
+    "term": "Trie树",
+    "en": "",
+    "pages": [
+     249
+    ],
+    "verdict": "name",
+    "node": "Trie树",
+    "page_match": true
+   },
+   {
+    "term": "三元组表",
+    "en": "list of 3-tuples",
+    "pages": [
+     97
+    ],
+    "verdict": "name",
+    "node": "稀疏矩阵的三元组表",
+    "page_match": true
+   },
+   {
+    "term": "广义表（Lists）",
+    "en": "generalized lists",
+    "pages": [
+     107
+    ],
+    "verdict": "name",
+    "node": "广义表",
+    "page_match": true
+   },
+   {
+    "term": "广度优先搜索",
+    "en": "breadth-first search",
+    "pages": [
+     169
+    ],
+    "verdict": "same",
+    "node": "图的广度优先搜索",
+    "page_match": true
+   },
+   {
+    "term": "子孙",
+    "en": "descendant",
+    "pages": [
+     120
+    ],
+    "verdict": "name",
+    "node": "祖先结点与子孙结点",
+    "page_match": true
+   },
+   {
+    "term": "子树",
+    "en": "subtree",
+    "pages": [
+     118
+    ],
+    "verdict": "name",
+    "node": "子树",
+    "page_match": true
+   },
+   {
+    "term": "子图",
+    "en": "subgraph",
+    "pages": [
+     158
+    ],
+    "verdict": "name",
+    "node": "子图",
+    "page_match": true
+   },
+   {
+    "term": "子串",
+    "en": "substring",
+    "pages": [
+     70
+    ],
+    "verdict": "name",
+    "node": "子串与主串",
+    "page_match": true
+   },
+   {
+    "term": "AOV-网",
+    "en": "Activity On Vertex network",
+    "pages": [
+     181
+    ],
+    "verdict": "name",
+    "node": "AOV-网",
+    "page_match": true
+   },
+   {
+    "term": "AOE-网",
+    "en": "Activity On Edge network",
+    "pages": [
+     183
+    ],
+    "verdict": "name",
+    "node": "AOE-网",
+    "page_match": true
+   },
+   {
+    "term": "元素",
+    "en": "element",
+    "pages": [
+     6
+    ],
+    "verdict": "name",
+    "node": "数据元素",
+    "page_match": true
+   },
+   {
+    "term": "队列",
+    "en": "queue",
+    "pages": [
+     58
+    ],
+    "verdict": "name",
+    "node": "队列",
+    "page_match": true
+   },
+   {
+    "term": "队头",
+    "en": "front",
+    "pages": [
+     59
+    ],
+    "verdict": "covered",
+    "node": "队列",
+    "page_match": true
+   },
+   {
+    "term": "队尾",
+    "en": "rear",
+    "pages": [
+     59
+    ],
+    "verdict": "covered",
+    "node": "队列",
+    "page_match": true
+   },
+   {
+    "term": "双向链表",
+    "en": "doubly linked list",
+    "pages": [
+     35
+    ],
+    "verdict": "name",
+    "node": "双向链表",
+    "page_match": true
+   },
+   {
+    "term": "双端队列（deque）",
+    "en": "double—ended queue",
+    "pages": [
+     60
+    ],
+    "verdict": "name",
+    "node": "双端队列",
+    "page_match": true
+   },
+   {
+    "term": "双亲",
+    "en": "parents",
+    "pages": [
+     120
+    ],
+    "verdict": "name",
+    "node": "孩子结点与双亲结点",
+    "page_match": true
+   },
+   {
+    "term": "双链树",
+    "en": "doubly linked tree",
+    "pages": [
+     248
+    ],
+    "verdict": "name",
+    "node": "双链树",
+    "page_match": true
+   },
+   {
+    "term": "中序遍历",
+    "en": "inorder traversal",
+    "pages": [
+     128,
+     139
+    ],
+    "verdict": "same",
+    "node": "二叉树的中序遍历",
+    "page_match": true
+   },
+   {
+    "term": "（表达式的）中缀表示",
+    "en": "infix notation",
+    "pages": [
+     129
+    ],
+    "verdict": "covered",
+    "node": "表达式的二叉树表示",
+    "page_match": true
+   },
+   {
+    "term": "无序树",
+    "en": "unordered tree",
+    "pages": [
+     120
+    ],
+    "verdict": "name",
+    "node": "有序树与无序树",
+    "page_match": true
+   },
+   {
+    "term": "无向图（undirected graph）",
+    "en": "undigraph",
+    "pages": [
+     157
+    ],
+    "verdict": "name",
+    "node": "无向图",
+    "page_match": true
+   },
+   {
+    "term": "无用单元收集",
+    "en": "garbage collection",
+    "pages": [
+     206
+    ],
+    "verdict": "name",
+    "node": "无用单元收集",
+    "page_match": true
+   },
+   {
+    "term": "分配策略",
+    "en": "allocation strategy",
+    "pages": [
+     196
+    ],
+    "verdict": "same",
+    "node": "可利用空间表的拟合分配策略",
+    "page_match": true
+   },
+   {
+    "term": "分块查找",
+    "en": "blocking search",
+    "pages": [
+     225
+    ],
+    "verdict": "name",
+    "node": "分块查找",
+    "page_match": true
+   },
+   {
+    "term": "内部排序",
+    "en": "internal sorting",
+    "pages": [
+     263
+    ],
+    "verdict": "name",
+    "node": "内部排序",
+    "page_match": true
+   },
+   {
+    "term": "文本编辑",
+    "en": "text editing",
+    "pages": [
+     84
+    ],
+    "verdict": "name",
+    "node": "文本编辑",
+    "page_match": true
+   },
+   {
+    "term": "文件",
+    "en": "files",
+    "pages": [
+     306
+    ],
+    "verdict": "name",
+    "node": "文件（含大量记录的线性表）",
+    "page_match": false
+   },
+   {
+    "term": "定长（文件）",
+    "en": "have fixed size records",
+    "pages": [
+     306
+    ],
+    "verdict": "covered",
+    "node": "定长记录文件与不定长记录文件",
+    "page_match": true
+   },
+   {
+    "term": "不定长（文件）",
+    "en": "have variable size records",
+    "pages": [
+     306
+    ],
+    "verdict": "covered",
+    "node": "定长记录文件与不定长记录文件",
+    "page_match": true
+   },
+   {
+    "term": "单关键字（文件）",
+    "en": "have only one key",
+    "pages": [
+     306
+    ],
+    "verdict": "covered",
+    "node": "多关键字文件",
+    "page_match": true
+   },
+   {
+    "term": "多关键字（文件）",
+    "en": "with more then one key",
+    "pages": [
+     306
+    ],
+    "verdict": "name",
+    "node": "多关键字文件",
+    "page_match": true
+   },
+   {
+    "term": "开放定址",
+    "en": "open addressing",
+    "pages": [
+     257
+    ],
+    "verdict": "same",
+    "node": "开放定址法",
+    "page_match": true
+   },
+   {
+    "term": "头指针",
+    "en": "head pointer",
+    "pages": [
+     27
+    ],
+    "verdict": "name",
+    "node": "链表的头指针",
+    "page_match": true
+   },
+   {
+    "term": "头结点",
+    "en": "head node",
+    "pages": [
+     28
+    ],
+    "verdict": "name",
+    "node": "链表的头结点",
+    "page_match": true
+   },
+   {
+    "term": "边",
+    "en": "edge",
+    "pages": [
+     157
+    ],
+    "verdict": "name",
+    "node": "无向图的边",
+    "page_match": true
+   },
+   {
+    "term": "边界标识法",
+    "en": "boundary tag method",
+    "pages": [
+     198
+    ],
+    "verdict": "name",
+    "node": "边界标识法",
+    "page_match": true
+   },
+   {
+    "term": "生成树",
+    "en": "spanning tree",
+    "pages": [
+     159,
+     170
+    ],
+    "verdict": "name",
+    "node": "连通图的生成树",
+    "page_match": true
+   },
+   {
+    "term": "最小（生成树）",
+    "en": "minimum",
+    "pages": [
+     173
+    ],
+    "verdict": "name",
+    "node": "最小生成树",
+    "page_match": true
+   },
+   {
+    "term": "生成森林",
+    "en": "spanning forest",
+    "pages": [
+     160
+    ],
+    "verdict": "name",
+    "node": "有向图的生成森林",
+    "page_match": true
+   },
+   {
+    "term": "可利用空间表",
+    "en": "available space list",
+    "pages": [
+     194
+    ],
+    "verdict": "name",
+    "node": "可利用空间表",
+    "page_match": true
+   },
+   {
+    "term": "平均查找长度",
+    "en": "Average Search Length",
+    "pages": [
+     217
+    ],
+    "verdict": "name",
+    "node": "平均查找长度",
+    "page_match": true
+   },
+   {
+    "term": "平衡二叉树",
+    "en": "balanced binary tree",
+    "pages": [
+     233
+    ],
+    "verdict": "name",
+    "node": "平衡二叉树",
+    "page_match": true
+   },
+   {
+    "term": "平衡因子",
+    "en": "balance factor",
+    "pages": [
+     233
+    ],
+    "verdict": "same",
+    "node": "二叉树结点的平衡因子",
+    "page_match": true
+   },
+   {
+    "term": "平衡旋转",
+    "en": "balance rotation",
+    "pages": [
+     234
+    ],
+    "verdict": "same",
+    "node": "二叉排序树的平衡旋转处理",
+    "page_match": true
+   },
+   {
+    "term": "平方取中",
+    "en": "mid-square method",
+    "pages": [
+     254
+    ],
+    "verdict": "same",
+    "node": "平方取中法",
+    "page_match": true
+   },
+   {
+    "term": "平衡归并",
+    "en": "balanced merge",
+    "pages": [
+     296
+    ],
+    "verdict": "same",
+    "node": "多路平衡归并",
+    "page_match": true
+   },
+   {
+    "term": "归并排序",
+    "en": "merge sort",
+    "pages": [
+     283
+    ],
+    "verdict": "name",
+    "node": "归并排序",
+    "page_match": true
+   },
+   {
+    "term": "归并插入排序",
+    "en": "merge insertion sort",
+    "pages": [
+     292
+    ],
+    "verdict": "covered",
+    "node": "基于比较的排序算法的最坏情况时间下界",
+    "page_match": true
+   },
+   {
+    "term": "归并段",
+    "en": "merging segments",
+    "pages": [
+     295
+    ],
+    "verdict": "name",
+    "node": "归并段",
+    "page_match": true
+   },
+   {
+    "term": "外部排序",
+    "en": "external sorting",
+    "pages": [
+     263,
+     293
+    ],
+    "verdict": "name",
+    "node": "外部排序",
+    "page_match": true
+   },
+   {
+    "term": "存储密度",
+    "en": "storage density",
+    "pages": [
+     78
+    ],
+    "verdict": "name",
+    "node": "串值的存储密度",
+    "page_match": true
+   },
+   {
+    "term": "存储紧缩",
+    "en": "storage compaction",
+    "pages": [
+     212
+    ],
+    "verdict": "name",
+    "node": "存储紧缩",
+    "page_match": true
+   },
+   {
+    "term": "存储结构",
+    "en": "storge structure",
+    "pages": [
+     6
+    ],
+    "verdict": "name",
+    "node": "数据的存储结构",
+    "page_match": true
+   },
+   {
+    "term": "顺序（存储结构）",
+    "en": "sequential",
+    "pages": [
+     6
+    ],
+    "verdict": "name",
+    "node": "顺序存储结构",
+    "page_match": true
+   },
+   {
+    "term": "链式（存储结构）",
+    "en": "linked",
+    "pages": [
+     6
+    ],
+    "verdict": "name",
+    "node": "链式存储结构",
+    "page_match": true
+   },
+   {
+    "term": "先进先出",
+    "en": "First In First Out",
+    "pages": [
+     58
+    ],
+    "verdict": "covered",
+    "node": "队列",
+    "page_match": true
+   },
+   {
+    "term": "先序遍历",
+    "en": "preorder traversal",
+    "pages": [
+     128,
+     139
+    ],
+    "verdict": "same",
+    "node": "二叉树的先序遍历",
+    "page_match": true
+   },
+   {
+    "term": "（树的）先根（遍历）",
+    "en": "preorder",
+    "pages": [
+     138
+    ],
+    "verdict": "name",
+    "node": "树的先根遍历",
+    "page_match": true
+   },
+   {
+    "term": "后进先出",
+    "en": "Last In First Out",
+    "pages": [
+     44
+    ],
+    "verdict": "name",
+    "node": "栈的后进先出特性",
+    "page_match": true
+   },
+   {
+    "term": "后序遍历",
+    "en": "postorder traversal",
+    "pages": [
+     128
+    ],
+    "verdict": "same",
+    "node": "二叉树的后序遍历",
+    "page_match": true
+   },
+   {
+    "term": "（树的）后根（遍历）",
+    "en": "postorder",
+    "pages": [
+     138
+    ],
+    "verdict": "name",
+    "node": "树的后根遍历",
+    "page_match": true
+   },
+   {
+    "term": "（表达式的）后缀表示",
+    "en": "postfix notation",
+    "pages": [
+     129
+    ],
+    "verdict": "covered",
+    "node": "表达式的二叉树表示",
+    "page_match": true
+   },
+   {
+    "term": "回溯",
+    "en": "backtracking",
+    "pages": [
+     149
+    ],
+    "verdict": "same",
+    "node": "回溯法",
+    "page_match": true
+   },
+   {
+    "term": "有向图（digraph）",
+    "en": "directed graph",
+    "pages": [
+     157
+    ],
+    "verdict": "name",
+    "node": "有向图",
+    "page_match": true
+   },
+   {
+    "term": "有向无环图",
+    "en": "directed acycline graph",
+    "pages": [
+     179
+    ],
+    "verdict": "name",
+    "node": "有向无环图",
+    "page_match": true
+   },
+   {
+    "term": "有序树",
+    "en": "ordered tree",
+    "pages": [
+     120
+    ],
+    "verdict": "name",
+    "node": "有序树与无序树",
+    "page_match": true
+   },
+   {
+    "term": "有序段",
+    "en": "sorted segment",
+    "pages": [
+     296
+    ],
+    "verdict": "covered",
+    "node": "外部排序",
+    "page_match": true
+   },
+   {
+    "term": "伙伴系统",
+    "en": "buddy system",
+    "pages": [
+     203
+    ],
+    "verdict": "name",
+    "node": "伙伴系统",
+    "page_match": true
+   },
+   {
+    "term": "网",
+    "en": "network",
+    "pages": [
+     158
+    ],
+    "verdict": "name",
+    "node": "网",
+    "page_match": true
+   },
+   {
+    "term": "关节点",
+    "en": "articulation point",
+    "pages": [
+     176
+    ],
+    "verdict": "same",
+    "node": "图的关节点",
+    "page_match": true
+   },
+   {
+    "term": "关键路径",
+    "en": "critical paths",
+    "pages": [
+     183
+    ],
+    "verdict": "name",
+    "node": "关键路径",
+    "page_match": true
+   },
+   {
+    "term": "关键字",
+    "en": "Key",
+    "pages": [
+     214
+    ],
+    "verdict": "name",
+    "node": "关键字",
+    "page_match": true
+   },
+   {
+    "term": "主关键字",
+    "en": "primary key",
+    "pages": [
+     214
+    ],
+    "verdict": "name",
+    "node": "主关键字",
+    "page_match": true
+   },
+   {
+    "term": "次关键字",
+    "en": "second key",
+    "pages": [
+     214
+    ],
+    "verdict": "name",
+    "node": "次关键字",
+    "page_match": true
+   },
+   {
+    "term": "动态查找表",
+    "en": "Dynamic Searh Table",
+    "pages": [
+     214,
+     226
+    ],
+    "verdict": "name",
+    "node": "动态查找表",
+    "page_match": true
+   },
+   {
+    "term": "同义词",
+    "en": "synonym",
+    "pages": [
+     252
+    ],
+    "verdict": "name",
+    "node": "哈希函数的同义词",
+    "page_match": true
+   },
+   {
+    "term": "冲突",
+    "en": "collision",
+    "pages": [
+     252,
+     256
+    ],
+    "verdict": "name",
+    "node": "哈希冲突",
+    "page_match": true
+   },
+   {
+    "term": "再哈希",
+    "en": "rehash",
+    "pages": [
+     258
+    ],
+    "verdict": "name",
+    "node": "再哈希法",
+    "page_match": true
+   },
+   {
+    "term": "伪随机探测",
+    "en": "random probing",
+    "pages": [
+     257
+    ],
+    "verdict": "same",
+    "node": "伪随机探测再散列",
+    "page_match": true
+   },
+   {
+    "term": "地址排序",
+    "en": "sorting by address",
+    "pages": [
+     264,
+     289
+    ],
+    "verdict": "name",
+    "node": "地址排序",
+    "page_match": true
+   },
+   {
+    "term": "延迟时间",
+    "en": "delay time",
+    "pages": [
+     294
+    ],
+    "verdict": "covered",
+    "node": "磁带读写时间的构成",
+    "page_match": true
+   },
+   {
+    "term": "寻查时间",
+    "en": "seek time",
+    "pages": [
+     295
+    ],
+    "verdict": "name",
+    "node": "磁盘寻查时间",
+    "page_match": true
+   },
+   {
+    "term": "传输时间",
+    "en": "transmission time",
+    "pages": [
+     295
+    ],
+    "verdict": "covered",
+    "node": "磁盘读写时间的构成",
+    "page_match": true
+   },
+   {
+    "term": "多路归并",
+    "en": "multi—way merge",
+    "pages": [
+     297
+    ],
+    "verdict": "same",
+    "node": "多路平衡归并",
+    "page_match": true
+   },
+   {
+    "term": "多重表文件",
+    "en": "multilist file",
+    "pages": [
+     319
+    ],
+    "verdict": "name",
+    "node": "多重表文件",
+    "page_match": true
+   },
+   {
+    "term": "时间复杂度",
+    "en": "time complexity",
+    "pages": [
+     15
+    ],
+    "verdict": "name",
+    "node": "时间复杂度",
+    "page_match": true
+   },
+   {
+    "term": "渐近时间复杂度",
+    "en": "asymptotic time complexity",
+    "pages": [
+     15
+    ],
+    "verdict": "name",
+    "node": "时间复杂度",
+    "page_match": true
+   },
+   {
+    "term": "位",
+    "en": "bit",
+    "pages": [
+     6
+    ],
+    "verdict": "covered",
+    "node": "结点（数据元素的位串表示）",
+    "page_match": true
+   },
+   {
+    "term": "串",
+    "en": "string",
+    "pages": [
+     70
+    ],
+    "verdict": "name",
+    "node": "串",
+    "page_match": true
+   },
+   {
+    "term": "空串",
+    "en": "null string",
+    "pages": [
+     70
+    ],
+    "verdict": "name",
+    "node": "空串",
+    "page_match": true
+   },
+   {
+    "term": "空格串",
+    "en": "blank string",
+    "pages": [
+     71
+    ],
+    "verdict": "name",
+    "node": "空格串",
+    "page_match": true
+   },
+   {
+    "term": "层、层次",
+    "en": "level",
+    "pages": [
+     120
+    ],
+    "verdict": "same",
+    "node": "结点的层次",
+    "page_match": true
+   },
+   {
+    "term": "完全二叉树",
+    "en": "complete binary tree",
+    "pages": [
+     124
+    ],
+    "verdict": "name",
+    "node": "完全二叉树",
+    "page_match": true
+   },
+   {
+    "term": "完全图",
+    "en": "complete graph",
+    "pages": [
+     158
+    ],
+    "verdict": "name",
+    "node": "完全图",
+    "page_match": true
+   },
+   {
+    "term": "邻接（点）",
+    "en": "adjacent",
+    "pages": [
+     158
+    ],
+    "verdict": "name",
+    "node": "图的邻接点",
+    "page_match": true
+   },
+   {
+    "term": "邻接矩阵",
+    "en": "adjacency matrix",
+    "pages": [
+     161
+    ],
+    "verdict": "same",
+    "node": "图的邻接矩阵",
+    "page_match": true
+   },
+   {
+    "term": "邻接表",
+    "en": "adjacency lists",
+    "pages": [
+     163
+    ],
+    "verdict": "name",
+    "node": "图的邻接表",
+    "page_match": true
+   },
+   {
+    "term": "逆（邻接表）",
+    "en": "inverse",
+    "pages": [
+     164
+    ],
+    "verdict": "name",
+    "node": "有向图的逆邻接表",
+    "page_match": true
+   },
+   {
+    "term": "邻接多重表",
+    "en": "adjacency multilists",
+    "pages": [
+     166
+    ],
+    "verdict": "name",
+    "node": "无向图的邻接多重表",
+    "page_match": true
+   },
+   {
+    "term": "连通图",
+    "en": "connected graph",
+    "pages": [
+     159
+    ],
+    "verdict": "name",
+    "node": "连通图",
+    "page_match": true
+   },
+   {
+    "term": "强（连通图）",
+    "en": "strongly",
+    "pages": [
+     159
+    ],
+    "verdict": "name",
+    "node": "强连通图",
+    "page_match": true
+   },
+   {
+    "term": "重连通（图）",
+    "en": "biconnected",
+    "pages": [
+     176
+    ],
+    "verdict": "name",
+    "node": "重连通图",
+    "page_match": true
+   },
+   {
+    "term": "连通分量",
+    "en": "connected component",
+    "pages": [
+     159
+    ],
+    "verdict": "name",
+    "node": "连通分量",
+    "page_match": true
+   },
+   {
+    "term": "折半查找",
+    "en": "binary search",
+    "pages": [
+     218
+    ],
+    "verdict": "name",
+    "node": "折半查找",
+    "page_match": true
+   },
+   {
+    "term": "折叠法",
+    "en": "folding method",
+    "pages": [
+     254
+    ],
+    "verdict": "name",
+    "node": "折叠法",
+    "page_match": true
+   },
+   {
+    "term": "移位叠加",
+    "en": "shift folding",
+    "pages": [
+     255
+    ],
+    "verdict": "name",
+    "node": "移位叠加",
+    "page_match": true
+   },
+   {
+    "term": "间界叠加",
+    "en": "folding at the boundaries",
+    "pages": [
+     255
+    ],
+    "verdict": "name",
+    "node": "间界叠加",
+    "page_match": true
+   },
+   {
+    "term": "判定树",
+    "en": "decision tree",
+    "pages": [
+     145,
+     220
+    ],
+    "verdict": "name",
+    "node": "折半查找的判定树",
+    "page_match": true
+   },
+   {
+    "term": "希尔排序",
+    "en": "Shell's method",
+    "pages": [
+     271
+    ],
+    "verdict": "name",
+    "node": "希尔排序",
+    "page_match": true
+   },
+   {
+    "term": "快速排序（qksort）",
+    "en": "quicksort",
+    "pages": [
+     273
+    ],
+    "verdict": "name",
+    "node": "快速排序",
+    "page_match": true
+   },
+   {
+    "term": "间隙",
+    "en": "gap",
+    "pages": [
+     293
+    ],
+    "verdict": "same",
+    "node": "磁带字符组间隙",
+    "page_match": true
+   },
+   {
+    "term": "字符组间的间隙",
+    "en": "Inter Record Gap",
+    "pages": [
+     293
+    ],
+    "verdict": "same",
+    "node": "磁带字符组间隙",
+    "page_match": true
+   },
+   {
+    "term": "块间的间隙",
+    "en": "Inter Block Gap",
+    "pages": [
+     293
+    ],
+    "verdict": "covered",
+    "node": "磁带信息成块存放",
+    "page_match": true
+   },
+   {
+    "term": "空间复杂度",
+    "en": "space complexity",
+    "pages": [
+     17
+    ],
+    "verdict": "name",
+    "node": "空间复杂度",
+    "page_match": true
+   },
+   {
+    "term": "抽象数据类型",
+    "en": "Abstract Data Type",
+    "pages": [
+     7
+    ],
+    "verdict": "name",
+    "node": "抽象数据类型",
+    "page_match": true
+   },
+   {
+    "term": "原子类型",
+    "en": "atomic data type",
+    "pages": [
+     8
+    ],
+    "verdict": "name",
+    "node": "原子类型",
+    "page_match": true
+   },
+   {
+    "term": "固定聚合类型",
+    "en": "fixed-aggregate data type",
+    "pages": [
+     8
+    ],
+    "verdict": "name",
+    "node": "固定聚合类型",
+    "page_match": true
+   },
+   {
+    "term": "可变聚合类型",
+    "en": "variable-aggregate data type",
+    "pages": [
+     8
+    ],
+    "verdict": "name",
+    "node": "可变聚合类型",
+    "page_match": true
+   },
+   {
+    "term": "多形数据类型",
+    "en": "polymorphic data type",
+    "pages": [
+     9
+    ],
+    "verdict": "name",
+    "node": "多形数据类型",
+    "page_match": true
+   },
+   {
+    "term": "线性表",
+    "en": "linear lists",
+    "pages": [
+     18
+    ],
+    "verdict": "name",
+    "node": "线性表",
+    "page_match": true
+   },
+   {
+    "term": "线性链表",
+    "en": "linear linked lists",
+    "pages": [
+     27
+    ],
+    "verdict": "name",
+    "node": "单链表",
+    "page_match": true
+   },
+   {
+    "term": "线性探测",
+    "en": "linear probing",
+    "pages": [
+     257
+    ],
+    "verdict": "name",
+    "node": "线性探测再散列",
+    "page_match": true
+   },
+   {
+    "term": "线索二叉树",
+    "en": "threaded binary trees",
+    "pages": [
+     132
+    ],
+    "verdict": "name",
+    "node": "线索二叉树（二叉树的遍历与线索化）",
+    "page_match": true
+   },
+   {
+    "term": "线索链表",
+    "en": "threaded linked lists",
+    "pages": [
+     132
+    ],
+    "verdict": "name",
+    "node": "线索链表",
+    "page_match": true
+   },
+   {
+    "term": "单链表",
+    "en": "singly linked lists",
+    "pages": [
+     27
+    ],
+    "verdict": "name",
+    "node": "单链表",
+    "page_match": true
+   },
+   {
+    "term": "图",
+    "en": "graph",
+    "pages": [
+     156
+    ],
+    "verdict": "name",
+    "node": "图状结构",
+    "page_match": true
+   },
+   {
+    "term": "度",
+    "en": "degree",
+    "pages": [
+     120,
+     158
+    ],
+    "verdict": "name",
+    "node": "顶点的度",
+    "page_match": true
+   },
+   {
+    "term": "入度",
+    "en": "in—degree",
+    "pages": [
+     158
+    ],
+    "verdict": "name",
+    "node": "顶点的入度与出度",
+    "page_match": true
+   },
+   {
+    "term": "出度",
+    "en": "out—degree",
+    "pages": [
+     158
+    ],
+    "verdict": "name",
+    "node": "顶点的入度与出度",
+    "page_match": true
+   },
+   {
+    "term": "顶点",
+    "en": "vertex",
+    "pages": [
+     157
+    ],
+    "verdict": "name",
+    "node": "图的顶点",
+    "page_match": true
+   },
+   {
+    "term": "弧",
+    "en": "arc",
+    "pages": [
+     157
+    ],
+    "verdict": "name",
+    "node": "有向图的弧",
+    "page_match": true
+   },
+   {
+    "term": "直接前驱",
+    "en": "immediate predecessor",
+    "pages": [
+     19
+    ],
+    "verdict": "same",
+    "node": "线性表的直接前驱与直接后继",
+    "page_match": true
+   },
+   {
+    "term": "直接后继",
+    "en": "immediate successor",
+    "pages": [
+     19
+    ],
+    "verdict": "same",
+    "node": "线性表的直接前驱与直接后继",
+    "page_match": true
+   },
+   {
+    "term": "直接定址",
+    "en": "immediately allocate",
+    "pages": [
+     253
+    ],
+    "verdict": "same",
+    "node": "直接定址法",
+    "page_match": true
+   },
+   {
+    "term": "拓扑排序",
+    "en": "topological sort",
+    "pages": [
+     180
+    ],
+    "verdict": "name",
+    "node": "拓扑排序",
+    "page_match": true
+   },
+   {
+    "term": "拓扑有序",
+    "en": "topological order",
+    "pages": [
+     180
+    ],
+    "verdict": "name",
+    "node": "拓扑有序序列",
+    "page_match": true
+   },
+   {
+    "term": "表排序",
+    "en": "list sort",
+    "pages": [
+     264,
+     267
+    ],
+    "verdict": "name",
+    "node": "表排序",
+    "page_match": false
+   },
+   {
+    "term": "败者树",
+    "en": "tree of loser",
+    "pages": [
+     297
+    ],
+    "verdict": "name",
+    "node": "败者树",
+    "page_match": true
+   },
+   {
+    "term": "询问",
+    "en": "query",
+    "pages": [
+     307,
+     308
+    ],
+    "verdict": "covered",
+    "node": "文件的按关键字存取",
+    "page_match": true
+   },
+   {
+    "term": "查找表",
+    "en": "table",
+    "pages": [
+     214
+    ],
+    "verdict": "name",
+    "node": "查找表",
+    "page_match": true
+   },
+   {
+    "term": "结点",
+    "en": "node",
+    "pages": [
+     6,
+     120
+    ],
+    "verdict": "name",
+    "node": "结点（数据元素的位串表示）",
+    "page_match": true
+   },
+   {
+    "term": "孩子",
+    "en": "children",
+    "pages": [
+     120
+    ],
+    "verdict": "name",
+    "node": "孩子结点与双亲结点",
+    "page_match": true
+   },
+   {
+    "term": "祖先",
+    "en": "ancestor",
+    "pages": [
+     120
+    ],
+    "verdict": "name",
+    "node": "祖先结点与子孙结点",
+    "page_match": true
+   },
+   {
+    "term": "指针",
+    "en": "pointer",
+    "pages": [
+     27
+    ],
+    "verdict": "covered",
+    "node": "链表的结点",
+    "page_match": true
+   },
+   {
+    "term": "指示器",
+    "en": "cursor",
+    "pages": [
+     32
+    ],
+    "verdict": "name",
+    "node": "静态链表的游标",
+    "page_match": true
+   },
+   {
+    "term": "栈",
+    "en": "stack",
+    "pages": [
+     44
+    ],
+    "verdict": "name",
+    "node": "栈",
+    "page_match": true
+   },
+   {
+    "term": "栈顶",
+    "en": "top",
+    "pages": [
+     44
+    ],
+    "verdict": "same",
+    "node": "栈顶与栈底",
+    "page_match": true
+   },
+   {
+    "term": "栈底",
+    "en": "bottom",
+    "pages": [
+     44
+    ],
+    "verdict": "same",
+    "node": "栈顶与栈底",
+    "page_match": true
+   },
+   {
+    "term": "树",
+    "en": "tree",
+    "pages": [
+     118
+    ],
+    "verdict": "name",
+    "node": "树形结构",
+    "page_match": true
+   },
+   {
+    "term": "树的计数",
+    "en": "enumeration of tree",
+    "pages": [
+     152
+    ],
+    "verdict": "name",
+    "node": "n个结点的有序树的计数结论",
+    "page_match": false
+   },
+   {
+    "term": "树的遍历",
+    "en": "traversal of tree",
+    "pages": [
+     138
+    ],
+    "verdict": "covered",
+    "node": "树的先根遍历",
+    "page_match": true
+   },
+   {
+    "term": "哈希表",
+    "en": "Hash table",
+    "pages": [
+     251
+    ],
+    "verdict": "name",
+    "node": "哈希表",
+    "page_match": true
+   },
+   {
+    "term": "哈希函数",
+    "en": "Hash function",
+    "pages": [
+     251
+    ],
+    "verdict": "name",
+    "node": "哈希函数",
+    "page_match": true
+   },
+   {
+    "term": "带权路径长度",
+    "en": "weighted path length",
+    "pages": [
+     144
+    ],
+    "verdict": "same",
+    "node": "树的带权路径长度",
+    "page_match": true
+   },
+   {
+    "term": "（表达式的）前缀表示",
+    "en": "prefix notation",
+    "pages": [
+     129
+    ],
+    "verdict": "covered",
+    "node": "表达式的二叉树表示",
+    "page_match": true
+   },
+   {
+    "term": "前缀编码",
+    "en": "prefix code",
+    "pages": [
+     146
+    ],
+    "verdict": "name",
+    "node": "前缀编码",
+    "page_match": true
+   },
+   {
+    "term": "首次拟合",
+    "en": "first-fit",
+    "pages": [
+     196
+    ],
+    "verdict": "same",
+    "node": "首次拟合法",
+    "page_match": true
+   },
+   {
+    "term": "查找",
+    "en": "searching",
+    "pages": [
+     214
+    ],
+    "verdict": "name",
+    "node": "查找",
+    "page_match": true
+   },
+   {
+    "term": "顺序查找",
+    "en": "sequential search",
+    "pages": [
+     216
+    ],
+    "verdict": "name",
+    "node": "顺序查找",
+    "page_match": true
+   },
+   {
+    "term": "顺串",
+    "en": "runs",
+    "pages": [
+     295
+    ],
+    "verdict": "name",
+    "node": "归并段",
+    "page_match": true
+   },
+   {
+    "term": "顺序文件",
+    "en": "sequential file",
+    "pages": [
+     308
+    ],
+    "verdict": "name",
+    "node": "顺序文件",
+    "page_match": true
+   },
+   {
+    "term": "除留余数法",
+    "en": "division method",
+    "pages": [
+     255
+    ],
+    "verdict": "name",
+    "node": "除留余数法",
+    "page_match": true
+   },
+   {
+    "term": "选择排序",
+    "en": "selection sort",
+    "pages": [
+     277
+    ],
+    "verdict": "name",
+    "node": "选择排序",
+    "page_match": true
+   },
+   {
+    "term": "简单（选择排序）",
+    "en": "simple",
+    "pages": [
+     277
+    ],
+    "verdict": "name",
+    "node": "简单选择排序",
+    "page_match": true
+   },
+   {
+    "term": "树形（选择排序）",
+    "en": "tree",
+    "pages": [
+     278
+    ],
+    "verdict": "name",
+    "node": "树形选择排序",
+    "page_match": true
+   },
+   {
+    "term": "段",
+    "en": "segments",
+    "pages": [
+     295
+    ],
+    "verdict": "same",
+    "node": "归并段",
+    "page_match": true
+   },
+   {
+    "term": "离散事件模拟",
+    "en": "discrete event simulation",
+    "pages": [
+     65
+    ],
+    "verdict": "name",
+    "node": "离散事件模拟",
+    "page_match": true
+   },
+   {
+    "term": "特殊矩阵",
+    "en": "special matrices",
+    "pages": [
+     95
+    ],
+    "verdict": "name",
+    "node": "特殊矩阵",
+    "page_match": true
+   },
+   {
+    "term": "递归函数",
+    "en": "recursive function",
+    "pages": [
+     54
+    ],
+    "verdict": "name",
+    "node": "递归函数",
+    "page_match": true
+   },
+   {
+    "term": "根",
+    "en": "root",
+    "pages": [
+     118
+    ],
+    "verdict": "absent",
+    "node": null,
+    "page_match": false
+   },
+   {
+    "term": "起泡排序",
+    "en": "bubble sort",
+    "pages": [
+     272
+    ],
+    "verdict": "name",
+    "node": "起泡排序",
+    "page_match": true
+   },
+   {
+    "term": "索引顺序查找",
+    "en": "indexed sequential search",
+    "pages": [
+     225
+    ],
+    "verdict": "name",
+    "node": "分块查找",
+    "page_match": true
+   },
+   {
+    "term": "索引顺序文件",
+    "en": "indexed sequential file",
+    "pages": [
+     311
+    ],
+    "verdict": "name",
+    "node": "索引顺序文件",
+    "page_match": true
+   },
+   {
+    "term": "ISAM（文件）",
+    "en": "Indexed Sequential Access Method",
+    "pages": [
+     313
+    ],
+    "verdict": "name",
+    "node": "ISAM文件",
+    "page_match": true
+   },
+   {
+    "term": "VSAM（文件）",
+    "en": "Virtual Storage Access Method",
+    "pages": [
+     316
+    ],
+    "verdict": "name",
+    "node": "VSAM文件",
+    "page_match": true
+   },
+   {
+    "term": "索引文件",
+    "en": "indexed file",
+    "pages": [
+     311
+    ],
+    "verdict": "name",
+    "node": "索引文件",
+    "page_match": true
+   },
+   {
+    "term": "倒排文件",
+    "en": "inverted file",
+    "pages": [
+     319
+    ],
+    "verdict": "name",
+    "node": "倒排文件",
+    "page_match": true
+   },
+   {
+    "term": "深度",
+    "en": "depth",
+    "pages": [
+     113,
+     120
+    ],
+    "verdict": "name",
+    "node": "树的深度",
+    "page_match": true
+   },
+   {
+    "term": "深度优先搜索",
+    "en": "Depth-First Search",
+    "pages": [
+     167
+    ],
+    "verdict": "same",
+    "node": "图的深度优先搜索",
+    "page_match": true
+   },
+   {
+    "term": "随机数法",
+    "en": "random number method",
+    "pages": [
+     256
+    ],
+    "verdict": "name",
+    "node": "构造哈希函数的随机数法",
+    "page_match": true
+   },
+   {
+    "term": "排序",
+    "en": "sorting",
+    "pages": [
+     263
+    ],
+    "verdict": "name",
+    "node": "排序",
+    "page_match": true
+   },
+   {
+    "term": "堆",
+    "en": "heap",
+    "pages": [
+     75,
+     279
+    ],
+    "verdict": "name",
+    "node": "堆（完全二叉树形式的元素序列）",
+    "page_match": true
+   },
+   {
+    "term": "堆排序",
+    "en": "heapsort",
+    "pages": [
+     279
+    ],
+    "verdict": "name",
+    "node": "堆排序",
+    "page_match": true
+   },
+   {
+    "term": "基数排序",
+    "en": "radix sort",
+    "pages": [
+     284,
+     286
+    ],
+    "verdict": "name",
+    "node": "基数排序",
+    "page_match": true
+   },
+   {
+    "term": "控制区间",
+    "en": "control interval",
+    "pages": [
+     316
+    ],
+    "verdict": "same",
+    "node": "VSAM控制区间",
+    "page_match": true
+   },
+   {
+    "term": "控制区域",
+    "en": "control range",
+    "pages": [
+     316
+    ],
+    "verdict": "same",
+    "node": "VSAM控制区域",
+    "page_match": true
+   },
+   {
+    "term": "桶",
+    "en": "bucket",
+    "pages": [
+     317
+    ],
+    "verdict": "same",
+    "node": "散列文件的桶",
+    "page_match": true
+   },
+   {
+    "term": "虚段",
+    "en": "dummy run",
+    "pages": [
+     305
+    ],
+    "verdict": "name",
+    "node": "最佳归并树的虚段",
+    "page_match": true
+   },
+   {
+    "term": "链表",
+    "en": "linked list",
+    "pages": [
+     27
+    ],
+    "verdict": "name",
+    "node": "线性表的链式存储结构",
+    "page_match": true
+   },
+   {
+    "term": "链地址法",
+    "en": "chaining",
+    "pages": [
+     258
+    ],
+    "verdict": "name",
+    "node": "链地址法",
+    "page_match": true
+   },
+   {
+    "term": "链式基数排序",
+    "en": "linked radix sort",
+    "pages": [
+     286
+    ],
+    "verdict": "name",
+    "node": "链式基数排序",
+    "page_match": true
+   },
+   {
+    "term": "循环链表",
+    "en": "circular linked list",
+    "pages": [
+     35
+    ],
+    "verdict": "name",
+    "node": "循环链表",
+    "page_match": true
+   },
+   {
+    "term": "循环队列",
+    "en": "circular queue",
+    "pages": [
+     63
+    ],
+    "verdict": "name",
+    "node": "循环队列",
+    "page_match": true
+   },
+   {
+    "term": "等价关系",
+    "en": "equivalence relations",
+    "pages": [
+     139
+    ],
+    "verdict": "name",
+    "node": "等价关系",
+    "page_match": true
+   },
+   {
+    "term": "等价类",
+    "en": "equivalence classes",
+    "pages": [
+     139
+    ],
+    "verdict": "name",
+    "node": "等价类",
+    "page_match": true
+   },
+   {
+    "term": "等待时间",
+    "en": "latency time",
+    "pages": [
+     295
+    ],
+    "verdict": "name",
+    "node": "磁盘等待时间",
+    "page_match": true
+   },
+   {
+    "term": "森林",
+    "en": "forest",
+    "pages": [
+     121
+    ],
+    "verdict": "name",
+    "node": "森林",
+    "page_match": true
+   },
+   {
+    "term": "最优树",
+    "en": "optimal tree",
+    "pages": [
+     144
+    ],
+    "verdict": "name",
+    "node": "赫夫曼树",
+    "page_match": true
+   },
+   {
+    "term": "最小生成树",
+    "en": "minimal spanning tree",
+    "pages": [
+     173
+    ],
+    "verdict": "name",
+    "node": "最小生成树",
+    "page_match": true
+   },
+   {
+    "term": "最短路径",
+    "en": "shortest path",
+    "pages": [
+     186
+    ],
+    "verdict": "same",
+    "node": "图的最短路径问题",
+    "page_match": true
+   },
+   {
+    "term": "最佳拟合",
+    "en": "best-fit",
+    "pages": [
+     197
+    ],
+    "verdict": "same",
+    "node": "最佳拟合法",
+    "page_match": true
+   },
+   {
+    "term": "最差拟合",
+    "en": "worst-fit",
+    "pages": [
+     197
+    ],
+    "verdict": "same",
+    "node": "最差拟合法",
+    "page_match": true
+   },
+   {
+    "term": "最高位优先",
+    "en": "Most Significant Digit first",
+    "pages": [
+     285
+    ],
+    "verdict": "same",
+    "node": "最高位优先法",
+    "page_match": true
+   },
+   {
+    "term": "最低位优先",
+    "en": "Least Significant Digit first",
+    "pages": [
+     285
+    ],
+    "verdict": "same",
+    "node": "最低位优先法",
+    "page_match": true
+   },
+   {
+    "term": "最佳归并树",
+    "en": "optimal merge tree",
+    "pages": [
+     304
+    ],
+    "verdict": "name",
+    "node": "最佳归并树",
+    "page_match": true
+   },
+   {
+    "term": "斐波那契序列",
+    "en": "Fibonacci numbers",
+    "pages": [
+     221
+    ],
+    "verdict": "absent",
+    "node": null,
+    "page_match": false
+   },
+   {
+    "term": "斐波那契查找",
+    "en": "Fibonacci search",
+    "pages": [
+     221
+    ],
+    "verdict": "name",
+    "node": "斐波那契查找",
+    "page_match": true
+   },
+   {
+    "term": "稀疏矩阵",
+    "en": "sparse matrix",
+    "pages": [
+     96
+    ],
+    "verdict": "name",
+    "node": "稀疏矩阵",
+    "page_match": true
+   },
+   {
+    "term": "稀疏图",
+    "en": "sparse graph",
+    "pages": [
+     158
+    ],
+    "verdict": "name",
+    "node": "稀疏图与稠密图",
+    "page_match": true
+   },
+   {
+    "term": "装填因子",
+    "en": "load factor",
+    "pages": [
+     260
+    ],
+    "verdict": "name",
+    "node": "哈希表的装填因子",
+    "page_match": true
+   },
+   {
+    "term": "插入排序",
+    "en": "insertion sort",
+    "pages": [
+     265
+    ],
+    "verdict": "name",
+    "node": "插入排序",
+    "page_match": true
+   },
+   {
+    "term": "直接（插入）",
+    "en": "straight",
+    "pages": [
+     265
+    ],
+    "verdict": "same",
+    "node": "直接插入排序",
+    "page_match": true
+   },
+   {
+    "term": "折半（插入）",
+    "en": "binary",
+    "pages": [
+     266
+    ],
+    "verdict": "same",
+    "node": "折半插入排序",
+    "page_match": true
+   },
+   {
+    "term": "2-路（插入）（2-way）",
+    "en": "",
+    "pages": [
+     267
+    ],
+    "verdict": "same",
+    "node": "2-路插入排序",
+    "page_match": true
+   },
+   {
+    "term": "表（插入）",
+    "en": "table",
+    "pages": [
+     267
+    ],
+    "verdict": "same",
+    "node": "表插入排序",
+    "page_match": true
+   },
+   {
+    "term": "散列文件",
+    "en": "hashed file",
+    "pages": [
+     317
+    ],
+    "verdict": "name",
+    "node": "直接存取文件",
+    "page_match": true
+   },
+   {
+    "term": "数据",
+    "en": "data",
+    "pages": [
+     4
+    ],
+    "verdict": "name",
+    "node": "数据",
+    "page_match": true
+   },
+   {
+    "term": "数据元素",
+    "en": "data element",
+    "pages": [
+     4
+    ],
+    "verdict": "name",
+    "node": "数据元素",
+    "page_match": true
+   },
+   {
+    "term": "数据项",
+    "en": "data item",
+    "pages": [
+     4,
+     18
+    ],
+    "verdict": "name",
+    "node": "数据项",
+    "page_match": true
+   },
+   {
+    "term": "数据对象",
+    "en": "data object",
+    "pages": [
+     4
+    ],
+    "verdict": "name",
+    "node": "数据对象",
+    "page_match": true
+   },
+   {
+    "term": "数据关系",
+    "en": "data relation",
+    "pages": [
+     8
+    ],
+    "verdict": "covered",
+    "node": "抽象数据类型的三元组表示与定义格式",
+    "page_match": true
+   },
+   {
+    "term": "数据结构",
+    "en": "data structure",
+    "pages": [
+     5
+    ],
+    "verdict": "name",
+    "node": "数据结构（学科）",
+    "page_match": true
+   },
+   {
+    "term": "逻辑结构",
+    "en": "logical structure",
+    "pages": [
+     6
+    ],
+    "verdict": "name",
+    "node": "数据的逻辑结构",
+    "page_match": true
+   },
+   {
+    "term": "物理结构",
+    "en": "physical structure",
+    "pages": [
+     6
+    ],
+    "verdict": "name",
+    "node": "数据的存储结构",
+    "page_match": true
+   },
+   {
+    "term": "数据类型",
+    "en": "data type",
+    "pages": [
+     7
+    ],
+    "verdict": "name",
+    "node": "数据类型",
+    "page_match": true
+   },
+   {
+    "term": "数组",
+    "en": "arrays",
+    "pages": [
+     90
+    ],
+    "verdict": "name",
+    "node": "数组（抽象数据类型）",
+    "page_match": true
+   },
+   {
+    "term": "数字分析法",
+    "en": "digital analysis method",
+    "pages": [
+     254
+    ],
+    "verdict": "name",
+    "node": "数字分析法",
+    "page_match": true
+   },
+   {
+    "term": "数字查找树",
+    "en": "digital search tree",
+    "pages": [
+     247
+    ],
+    "verdict": "name",
+    "node": "键树",
+    "page_match": true
+   },
+   {
+    "term": "频度",
+    "en": "frequency count",
+    "pages": [
+     15
+    ],
+    "verdict": "name",
+    "node": "语句频度",
+    "page_match": true
+   },
+   {
+    "term": "路径",
+    "en": "path",
+    "pages": [
+     144,
+     159
+    ],
+    "verdict": "name",
+    "node": "图的路径",
+    "page_match": true
+   },
+   {
+    "term": "稠密图",
+    "en": "dense graph",
+    "pages": [
+     158
+    ],
+    "verdict": "name",
+    "node": "稀疏图与稠密图",
+    "page_match": true
+   },
+   {
+    "term": "锦标赛排序",
+    "en": "tournament sort",
+    "pages": [
+     278
+    ],
+    "verdict": "name",
+    "node": "树形选择排序",
+    "page_match": true
+   },
+   {
+    "term": "置换-选择排序",
+    "en": "replacement selection sort",
+    "pages": [
+     299
+    ],
+    "verdict": "name",
+    "node": "置换-选择排序",
+    "page_match": true
+   },
+   {
+    "term": "满二叉树",
+    "en": "full binary tree",
+    "pages": [
+     124
+    ],
+    "verdict": "name",
+    "node": "满二叉树",
+    "page_match": true
+   },
+   {
+    "term": "算法",
+    "en": "algorithm",
+    "pages": [
+     13
+    ],
+    "verdict": "name",
+    "node": "算法",
+    "page_match": true
+   },
+   {
+    "term": "静态链表",
+    "en": "implementing linked lists using array",
+    "pages": [
+     32
+    ],
+    "verdict": "name",
+    "node": "静态链表",
+    "page_match": true
+   },
+   {
+    "term": "模式匹配",
+    "en": "pattern matching",
+    "pages": [
+     79
+    ],
+    "verdict": "same",
+    "node": "串的模式匹配",
+    "page_match": true
+   },
+   {
+    "term": "静态查找表",
+    "en": "Static Search Table",
+    "pages": [
+     214,
+     216
+    ],
+    "verdict": "name",
+    "node": "静态查找表",
+    "page_match": true
+   },
+   {
+    "term": "稳定的排序法",
+    "en": "stable sorting method",
+    "pages": [
+     263
+    ],
+    "verdict": "same",
+    "node": "排序方法的稳定性",
+    "page_match": true
+   },
+   {
+    "term": "缩小增量排序",
+    "en": "diminishing increment sort",
+    "pages": [
+     271
+    ],
+    "verdict": "name",
+    "node": "希尔排序",
+    "page_match": true
+   },
+   {
+    "term": "磁盘",
+    "en": "disk",
+    "pages": [
+     294
+    ],
+    "verdict": "name",
+    "node": "磁盘存储器",
+    "page_match": true
+   },
+   {
+    "term": "赫夫曼树",
+    "en": "Huffman tree",
+    "pages": [
+     144
+    ],
+    "verdict": "name",
+    "node": "赫夫曼树",
+    "page_match": true
+   },
+   {
+    "term": "赫夫曼编码",
+    "en": "Huffman codes",
+    "pages": [
+     146
+    ],
+    "verdict": "name",
+    "node": "赫夫曼编码",
+    "page_match": true
+   }
+  ]
+ },
+ "panel": {
+  "nodes": {
+   "sample": 120,
+   "full": 0.8917,
+   "partial": 0.1083,
+   "none": 0.0,
+   "grain": {
+    "ok": 109,
+    "fine": 11
+   },
+   "name_vague": 0.0167,
+   "controls": 24,
+   "controls_caught": 1.0
+  },
+  "edges": {
+   "sample": 120,
+   "valid": 0.975,
+   "useful": 0.9667,
+   "by_type": {
+    "applies_to": [
+     4,
+     4
+    ],
+    "contrasts": [
+     10,
+     10
+    ],
+    "derives": [
+     2,
+     2
+    ],
+    "implements": [
+     3,
+     4
+    ],
+    "is_a": [
+     7,
+     7
+    ],
+    "prerequisite": [
+     67,
+     68
+    ],
+    "uses": [
+     24,
+     25
+    ]
+   },
+   "controls": 23,
+   "controls_caught": 0.913
+  }
+ },
+ "ablation_audit": {
+  "extract": {
+   "nodes": 710,
+   "index_by_name": 181
+  },
+  "audit": {
+   "nodes": 723,
+   "index_by_name": 188
+  },
+  "final": {
+   "nodes": 711,
+   "index_by_name": 188
+  }
+ }
+}

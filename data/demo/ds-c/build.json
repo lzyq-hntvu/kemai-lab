@@ -1,0 +1,17 @@
+{
+ "source": {
+  "name": "数据结构（C语言版）",
+  "sha256": "71c65ecee168bd3850f321d61fe47b039e09bdf071b249435c075b62f8808cfb",
+  "bytes": 19827129
+ },
+ "created": "2026-12-27T07:29:35",
+ "config": {
+  "backend": {
+   "parallel": 8,
+   "budget_usd": 120
+  }
+ },
+ "published": {
+  "quotes": false
+ }
+}

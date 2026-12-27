@@ -1,0 +1,17 @@
+{
+ "source": {
+  "name": "osm.pdf",
+  "sha256": "35acb5ec62dd5c7e190bd9f64e4fabf82303b9304c54b849c4eaed2f4416cc92",
+  "bytes": 7932994
+ },
+ "created": "2026-12-27T09:19:04",
+ "config": {
+  "pages": "1,3,5-10,41-112,547-559",
+  "backend": {
+   "parallel": 5
+  }
+ },
+ "published": {
+  "quotes": true
+ }
+}

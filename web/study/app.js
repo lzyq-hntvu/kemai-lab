@@ -266,7 +266,7 @@ async function ver(n, ok) { const how = prompt(ok ? '怎么核实的？例：用
 let seq = 0; const page = h('main.study'), nav = h('nav', { style: 'display:contents', 'aria-label': '主导航' });
 async function route() {
   const [p, arg] = location.hash.replace(/^#\//, '').split('?'), [k, id] = p.split('/'), n = ++seq, el = h('div.stack.l'), y = scrollY, same = route.last === location.hash; route.last = location.hash;
-  put(nav, NAV.map(([i, t]) => h('a.i' + (i === k || i === 'exams' && k === 't' ? '.on' : ''), { href: '#/' + i }, t)));
+  put(nav, NAV.map(([i, t]) => h('a.i' + (i === k || i === 'exams' && k === 't' ? '.on' : ''), { href: '#/' + i }, t)), h('a.i', { href: '/kg/' }, '知识图谱'));
   document.title = (NAV.find(x => x[0] === k)?.[1] || id || '今天') + ' · 课脉学习台';
   try { await ({ exams, find, me, t: task }[k] || home)(el, k === 't' ? decodeURIComponent(id || Q8) : null, arg); } catch (e) { console.error(e); if (!el.children.length) put(el, h('p.empty', '页面加载失败：' + e.message)); }
   if (n !== seq) return; put(page, bar, el); scrollTo(0, same ? y : 0);

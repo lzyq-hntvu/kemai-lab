@@ -1,0 +1,328 @@
+{
+ "note": "不入库的私有资产清单。文件本身另行保管，用 tools/assets.py 导入与校验。",
+ "source": "课脉学习台_v1.1.zip（SHA-256 24f0daf8af756cb9ae0ff84f85859ecc8774dae2d80a454bb633a7186eabaac3）",
+ "files": [
+  {
+   "path": "data/derived/paras.json",
+   "bytes": 1002487,
+   "sha256": "784919b9e65ee50c78971bbe88860161fd26ab47d07e7c7a4635de24215a5fe1",
+   "content": "教材分段（受版权保护）",
+   "needed_by": "v1.0、v1.1"
+  },
+  {
+   "path": "data/raw/ability_graph_DATA.json",
+   "bytes": 111104,
+   "sha256": "4984198e26f09f9317cca54a5fabb5206910b2150b437ac12121df862c46bfc0",
+   "content": "能力图谱",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/knowledge_graph_GRAPH.json",
+   "bytes": 991735,
+   "sha256": "f0b39f94d5431d662b7e7b2f3336c0a70876b410d0659af291183803c402a627",
+   "content": "星光知识图谱导出",
+   "needed_by": "v1.0 全部功能；与自主图谱的比较"
+  },
+  {
+   "path": "data/raw/pptx/第一章 绪论.pptx",
+   "bytes": 83599,
+   "sha256": "7f28e3ea4f2a63c1d83dd145836f47ceedcaac76e6b9edeb1e927d1ca153a197",
+   "content": "课件",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/pptx/第七章 图.pptx",
+   "bytes": 71016,
+   "sha256": "b0d0662208f586061af3aff13c9ad3424a8d85e3a7682f682fa2561686cccb61",
+   "content": "课件",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/pptx/第三章 栈和队列.pptx",
+   "bytes": 78634,
+   "sha256": "0305213d26af3f5eb5100c8b048d3a3699bac388623ddaff51e294c0ca6c1c87",
+   "content": "课件",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/pptx/第九章 查找.pptx",
+   "bytes": 74698,
+   "sha256": "f6f1890d38a116b72b514f458518eb527286184e17af0657abbd5ad86a05b412",
+   "content": "课件",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/pptx/第二章 线性表.pptx",
+   "bytes": 78956,
+   "sha256": "1a728388cafc99f969da6bc37c6a2fa3e0bb31c16cd202129a9f98a43c56c5d1",
+   "content": "课件",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/pptx/第五章 数组和广义表.pptx",
+   "bytes": 70098,
+   "sha256": "16a08406b4e16c4663e85827b35f0a2a0d39b9c2f0b820cc4b26b619c286b625",
+   "content": "课件",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/pptx/第八章 动态存储管理.pptx",
+   "bytes": 70444,
+   "sha256": "4ece2ef8806422e9ac73ea96fd334b89e2a0525c4e18ef904a7ce0c171b407fc",
+   "content": "课件",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/pptx/第六章 树和二叉树.pptx",
+   "bytes": 74562,
+   "sha256": "4ba0e4b59bc0353b654d2e6cec3813dae93319d99530c4158f846b7847998279",
+   "content": "课件",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/pptx/第十一章 外部排序.pptx",
+   "bytes": 66205,
+   "sha256": "fa10def375100bf8e074bc1a92a973ebaea1e6cc67e58bc6aae57b04d123ffa5",
+   "content": "课件",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/pptx/第十二章 文件.pptx",
+   "bytes": 67045,
+   "sha256": "a52668043447b71d5c4e907a67de1f8649e2400dddcb880fbf36698a4d027d36",
+   "content": "课件",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/pptx/第十章 内部排序.pptx",
+   "bytes": 71022,
+   "sha256": "ea823a9b4b3493c5fc182adb8b043ad8779aa51264b6c78afb36d1d04a70873e",
+   "content": "课件",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/pptx/第四章 串.pptx",
+   "bytes": 70252,
+   "sha256": "a8d214922b66a3d7d8d727e9b10f767a7af63ad1dbd34887531b25b7859350ae",
+   "content": "课件",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/problem_graph_DATA.json",
+   "bytes": 623507,
+   "sha256": "3d9f8129dc9e354aafbfb35769da41398f88accfc195b6cbc4278cda651c3e71",
+   "content": "问题图谱",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/readback/adapt_setting_full.json",
+   "bytes": 759,
+   "sha256": "8d14000d976480eddace5237e461c5f26dd5f1e82a22e4cd29f20d0498dfdd55",
+   "content": "原平台回读记录",
+   "needed_by": "v1.0 证据"
+  },
+  {
+   "path": "data/raw/readback/adaptlabel_probe.json",
+   "bytes": 270,
+   "sha256": "9935e3350f2f62965821c20e9dbfc5cdf9a22b4893a4db8b51f04cd1b4ed6644",
+   "content": "原平台回读记录",
+   "needed_by": "v1.0 证据"
+  },
+  {
+   "path": "data/raw/readback/api_node_panels_batch.json",
+   "bytes": 4053,
+   "sha256": "f149efae73fa15674c7a4712796b0fa7b9b8cf2a077e64cf87c9a452cb2fe3a7",
+   "content": "原平台回读记录",
+   "needed_by": "v1.0 证据"
+  },
+  {
+   "path": "data/raw/readback/api_outvertexs_samples.json",
+   "bytes": 37769,
+   "sha256": "adbca8d30cc227b8af44447206ae25936c264c80f38402f409a04651b58b2d11",
+   "content": "原平台回读记录",
+   "needed_by": "v1.0 证据"
+  },
+  {
+   "path": "data/raw/readback/api_recommend_route.json",
+   "bytes": 4592,
+   "sha256": "dca0828c3ff1adffca14fc433e1121e218fc6c6f591914bb0d2e420b0c7cee8b",
+   "content": "原平台回读记录",
+   "needed_by": "v1.0 证据"
+  },
+  {
+   "path": "data/raw/readback/api_study_knowledge_tree.json",
+   "bytes": 251074,
+   "sha256": "998b182c81457b496d7206730a3855d4a13c08bf4754d33c804257c4198ebc27",
+   "content": "原平台回读记录",
+   "needed_by": "v1.0 证据"
+  },
+  {
+   "path": "data/raw/readback/gb-chapters.json",
+   "bytes": 52006,
+   "sha256": "5341600da53c562f748ec9cdd6b99549da674ffff1b227663a4d9cba5cc5e68b",
+   "content": "原平台回读记录",
+   "needed_by": "v1.0 证据"
+  },
+  {
+   "path": "data/raw/readback/gb-data.json",
+   "bytes": 555194,
+   "sha256": "d9b50cb943ffb4f914b9012eac57f71a044aa41cf8657045a4bca58863ac45b8",
+   "content": "原平台回读记录",
+   "needed_by": "v1.0 证据"
+  },
+  {
+   "path": "data/raw/readback/pg-10-qbank-question-mode.txt",
+   "bytes": 45230,
+   "sha256": "88ca0cb0072a7408cd29d28282a5ba6abc4a4305a01a05fcdd8f5e02f6bcbea3",
+   "content": "原平台回读记录",
+   "needed_by": "v1.0 证据"
+  },
+  {
+   "path": "data/raw/readback/pg-list-final.json",
+   "bytes": 668,
+   "sha256": "b6cbf9d693b23cb77bcb65f666019daf8b04bb76465d025ca86835d3107d9f78",
+   "content": "原平台回读记录",
+   "needed_by": "v1.0 证据"
+  },
+  {
+   "path": "data/raw/readback/pg-tag-detail.json",
+   "bytes": 271,
+   "sha256": "f62f038468fa1c13419ceb2cbf6375fe5a5046e1fe87748d060ef375de064e92",
+   "content": "原平台回读记录",
+   "needed_by": "v1.0 证据"
+  },
+  {
+   "path": "data/raw/readback/pg-tree-1.json",
+   "bytes": 1449,
+   "sha256": "0655afee5c1df97ab7ce277da863d5b344def9657d04b4a341344514f6e3450d",
+   "content": "原平台回读记录",
+   "needed_by": "v1.0 证据"
+  },
+  {
+   "path": "data/raw/readback/pg-tree-final.json",
+   "bytes": 49684,
+   "sha256": "b239c58d42d27c3a2ab3b6f17dcaace707a5d685035342b2102f374cf082efcb",
+   "content": "原平台回读记录",
+   "needed_by": "v1.0 证据"
+  },
+  {
+   "path": "data/raw/readback/seg_probe.json",
+   "bytes": 1319,
+   "sha256": "c2f15353b1e385d00b459f24a644e64c9a6f81317bbffd83c224cfecd3d1d567",
+   "content": "原平台回读记录",
+   "needed_by": "v1.0 证据"
+  },
+  {
+   "path": "data/raw/readback/tagdetail_probe2.json",
+   "bytes": 1579,
+   "sha256": "2d2dba8b9969b39cae747a45c90e2b95872b078aaf8294dfaabc691b5941b5ee",
+   "content": "原平台回读记录",
+   "needed_by": "v1.0 证据"
+  },
+  {
+   "path": "data/raw/textbook/严蔚敏《数据结构》（C语言版）2011_带页码锚点.md",
+   "bytes": 853056,
+   "sha256": "2c8df0d2abfca344363278e906229a45a41eb00d327d58e4e14c139ba172b98c",
+   "content": "教材解析稿（受版权保护）",
+   "needed_by": "v1.0、v1.1 的教材检索"
+  },
+  {
+   "path": "data/raw/textbook/严蔚敏《数据结构》（C语言版）2011_解析文字版.docx",
+   "bytes": 319967,
+   "sha256": "fb404bca58721be62a6756df93788b6c607e8409a2e2c6c7f287de1735c34eea",
+   "content": "教材解析稿（受版权保护）",
+   "needed_by": "v1.0、v1.1 的教材检索"
+  },
+  {
+   "path": "data/raw/textbook/课程章节.json",
+   "bytes": 57246,
+   "sha256": "f31ea96d5ba532bd47a81dad8b3cf451e8844cbb1c2021c7284af245450ed80a",
+   "content": "教材解析稿（受版权保护）",
+   "needed_by": "v1.0、v1.1 的教材检索"
+  },
+  {
+   "path": "data/raw/xlsx/full-28.xlsx",
+   "bytes": 20579,
+   "sha256": "aafda96d53a42bc59d9f826b89c98ce7f6fafe66e53ab7350da7dbf6fbeac87f",
+   "content": "平台导入模板与题库",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/xlsx/min-1.xlsx",
+   "bytes": 8227,
+   "sha256": "e2de88fbe81e576642b272fe54e766c4a032b5a4810eb8ea0c890d662a7eae07",
+   "content": "平台导入模板与题库",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/xlsx/neg1-6levels.xlsx",
+   "bytes": 8247,
+   "sha256": "892913274360aa31dc4b847456a35a8223eddbb8f058490cc2cd0112c071cf9f",
+   "content": "平台导入模板与题库",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/xlsx/neg2-bad-kp.xlsx",
+   "bytes": 8098,
+   "sha256": "f7d8bd819eff77494d0307641afcb757fb693cb9d2d641a9415765d896c53ab0",
+   "content": "平台导入模板与题库",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/xlsx/neg3-bad-q.xlsx",
+   "bytes": 8105,
+   "sha256": "4643fdbd08862c596c4df2f14bfc9f84cb1bd4623fa43def6eeea1081ec7b093",
+   "content": "平台导入模板与题库",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/xlsx/neg4-same-level.xlsx",
+   "bytes": 8110,
+   "sha256": "e45fb1f70ec15a0351f1c3287cbdf43f1432352fcbd33c4a13d9f4f0b1e59382",
+   "content": "平台导入模板与题库",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/xlsx/neg5-skip-level.xlsx",
+   "bytes": 8168,
+   "sha256": "aa1c12ca5e67a1c23813ddf0c0f55dbf7d9422b507e553b4f475336b9391cdbc",
+   "content": "平台导入模板与题库",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/xlsx/官方模板-问题图谱.xlsx",
+   "bytes": 12529,
+   "sha256": "a5728e84eb643735f36acbf4524f814095bc98bf8e8f7a0c9398d4055141c8f5",
+   "content": "平台导入模板与题库",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/xlsx/数据结构（C语言版）_能力图谱_小雅导入模板.xlsx",
+   "bytes": 23847,
+   "sha256": "f08ddc602ddc83f748b3d1d3338ed0c70c49cc40bf323d9f3ed021554b9700eb",
+   "content": "平台导入模板与题库",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/xlsx/数据结构（C语言版）_课程题库_QB20261223-DDD4_v1_20261223.xlsx",
+   "bytes": 20035,
+   "sha256": "8ab3e9a1fd57056783bea2e8daf4a9829844ad31600701880df7a6fcc9645d2c",
+   "content": "平台导入模板与题库",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/raw/xlsx/数据结构（C语言版）_问题图谱_小雅导入模板.xlsx",
+   "bytes": 156013,
+   "sha256": "3ed06c238cff62e8615f17f073eac96635570c732990fc81f0513767807bf74f",
+   "content": "平台导入模板与题库",
+   "needed_by": "v1.0"
+  },
+  {
+   "path": "data/study/index.db",
+   "bytes": 23494656,
+   "sha256": "b8fc208c5e8fb444cd660588146455b86fa124990fa40002c0ace782d8d506c3",
+   "content": "视频字幕、弹幕与个人播放记录索引",
+   "needed_by": "v1.1 学习台"
+  }
+ ]
+}

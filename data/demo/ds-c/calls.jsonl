@@ -1,0 +1,929 @@
+{"at": "2026-12-27T07:29:42", "role": "transcribe", "tag": "第2页", "model": "sonnet", "key": "c8acc8a24642236e", "ok": true, "attempt": 0, "sec": 5.9, "in": 3988, "out": 96, "usd": 0.01691}
+{"at": "2026-12-27T07:29:42", "role": "transcribe", "tag": "第1页", "model": "sonnet", "key": "7e3b7cf36e120f1e", "ok": true, "attempt": 0, "sec": 4.8, "in": 3988, "out": 95, "usd": 0.0169}
+{"at": "2026-12-27T07:29:44", "role": "transcribe", "tag": "第6页", "model": "sonnet", "key": "1280e2d9feec21de", "ok": true, "attempt": 0, "sec": 7.6, "in": 3988, "out": 604, "usd": 0.02199}
+{"at": "2026-12-27T07:29:44", "role": "transcribe", "tag": "第7页", "model": "sonnet", "key": "846f3f8a139a06c4", "ok": true, "attempt": 0, "sec": 7.5, "in": 3988, "out": 708, "usd": 0.02303}
+{"at": "2026-12-27T07:29:44", "role": "transcribe", "tag": "第8页", "model": "sonnet", "key": "11dea4cf432ed649", "ok": true, "attempt": 0, "sec": 7.8, "in": 3988, "out": 689, "usd": 0.01003}
+{"at": "2026-12-27T07:29:45", "role": "transcribe", "tag": "第5页", "model": "sonnet", "key": "43fbf2aaabc44401", "ok": true, "attempt": 0, "sec": 8.9, "in": 3988, "out": 426, "usd": 0.02021}
+{"at": "2026-12-27T07:29:45", "role": "transcribe", "tag": "第3页", "model": "sonnet", "key": "78ebf46b39dec0d1", "ok": true, "attempt": 0, "sec": 9.2, "in": 3988, "out": 997, "usd": 0.02592}
+{"at": "2026-12-27T07:29:47", "role": "transcribe", "tag": "第4页", "model": "sonnet", "key": "4ae9f5d768afde65", "ok": true, "attempt": 0, "sec": 10.3, "in": 3988, "out": 1062, "usd": 0.02657}
+{"at": "2026-12-27T07:29:48", "role": "transcribe", "tag": "第10页", "model": "sonnet", "key": "517cba21c06afa1b", "ok": true, "attempt": 0, "sec": 5.5, "in": 3988, "out": 254, "usd": 0.00568}
+{"at": "2026-12-27T07:29:49", "role": "transcribe", "tag": "第9页", "model": "sonnet", "key": "737cfdb23e81e038", "ok": true, "attempt": 0, "sec": 7.1, "in": 3988, "out": 649, "usd": 0.00963}
+{"at": "2026-12-27T07:29:54", "role": "transcribe", "tag": "第11页", "model": "sonnet", "key": "98be3a5a40f1e579", "ok": true, "attempt": 0, "sec": 9.9, "in": 3988, "out": 1219, "usd": 0.01533}
+{"at": "2026-12-27T07:29:55", "role": "transcribe", "tag": "第12页", "model": "sonnet", "key": "52d371f7911af4ed", "ok": true, "attempt": 0, "sec": 11.1, "in": 3988, "out": 1151, "usd": 0.01465}
+{"at": "2026-12-27T07:29:56", "role": "transcribe", "tag": "第14页", "model": "sonnet", "key": "a278f9351150d550", "ok": true, "attempt": 0, "sec": 10.8, "in": 3988, "out": 1352, "usd": 0.02947}
+{"at": "2026-12-27T07:29:56", "role": "transcribe", "tag": "第13页", "model": "sonnet", "key": "646ca045d13ced31", "ok": true, "attempt": 0, "sec": 11.7, "in": 3988, "out": 1232, "usd": 0.02827}
+{"at": "2026-12-27T07:29:57", "role": "transcribe", "tag": "第15页", "model": "sonnet", "key": "8d8bdf5cc16b12cc", "ok": true, "attempt": 0, "sec": 11.8, "in": 3988, "out": 1488, "usd": 0.03083}
+{"at": "2026-12-27T07:29:58", "role": "transcribe", "tag": "第16页", "model": "sonnet", "key": "deac7f2142e97acf", "ok": true, "attempt": 0, "sec": 10.9, "in": 3988, "out": 1171, "usd": 0.02766}
+{"at": "2026-12-27T07:29:59", "role": "transcribe", "tag": "第17页", "model": "sonnet", "key": "bbe9eab6be820740", "ok": true, "attempt": 0, "sec": 10.5, "in": 3988, "out": 1384, "usd": 0.02979}
+{"at": "2026-12-27T07:30:00", "role": "transcribe", "tag": "第18页", "model": "sonnet", "key": "262e69cb26ee19b2", "ok": true, "attempt": 0, "sec": 10.3, "in": 3988, "out": 1177, "usd": 0.02772}
+{"at": "2026-12-27T07:30:03", "role": "transcribe", "tag": "第19页", "model": "sonnet", "key": "bbb2d31882964e73", "ok": true, "attempt": 0, "sec": 9.1, "in": 3988, "out": 1055, "usd": 0.0265}
+{"at": "2026-12-27T07:30:04", "role": "transcribe", "tag": "第21页", "model": "sonnet", "key": "726546e59f0ba6e4", "ok": true, "attempt": 0, "sec": 7.5, "in": 3988, "out": 714, "usd": 0.02309}
+{"at": "2026-12-27T07:30:05", "role": "transcribe", "tag": "第20页", "model": "sonnet", "key": "7e7081910dbdf8ea", "ok": true, "attempt": 0, "sec": 9.4, "in": 3988, "out": 1022, "usd": 0.02617}
+{"at": "2026-12-27T07:30:07", "role": "transcribe", "tag": "第23页", "model": "sonnet", "key": "e537f4fb318853f4", "ok": true, "attempt": 0, "sec": 9.6, "in": 3988, "out": 1041, "usd": 0.02636}
+{"at": "2026-12-27T07:30:07", "role": "transcribe", "tag": "第22页", "model": "sonnet", "key": "a52082844e59db1d", "ok": true, "attempt": 0, "sec": 10.8, "in": 3988, "out": 1189, "usd": 0.02784}
+{"at": "2026-12-27T07:30:09", "role": "transcribe", "tag": "第24页", "model": "sonnet", "key": "8a39e078f4a737ce", "ok": true, "attempt": 0, "sec": 10.4, "in": 3988, "out": 1309, "usd": 0.02904}
+{"at": "2026-12-27T07:30:10", "role": "transcribe", "tag": "第25页", "model": "sonnet", "key": "73c581a165d8ba1c", "ok": true, "attempt": 0, "sec": 10.8, "in": 3988, "out": 1365, "usd": 0.0296}
+{"at": "2026-12-27T07:30:11", "role": "transcribe", "tag": "第26页", "model": "sonnet", "key": "fd192d075aa8e376", "ok": true, "attempt": 0, "sec": 10.4, "in": 3988, "out": 1141, "usd": 0.02736}
+{"at": "2026-12-27T07:30:12", "role": "transcribe", "tag": "第27页", "model": "sonnet", "key": "1271b42b43d1caea", "ok": true, "attempt": 0, "sec": 8.1, "in": 3988, "out": 670, "usd": 0.02265}
+{"at": "2026-12-27T07:30:14", "role": "transcribe", "tag": "第28页", "model": "sonnet", "key": "df20a32e207ba775", "ok": true, "attempt": 0, "sec": 9.6, "in": 3988, "out": 1054, "usd": 0.02649}
+{"at": "2026-12-27T07:30:16", "role": "transcribe", "tag": "第29页", "model": "sonnet", "key": "f4b9b8334876749b", "ok": true, "attempt": 0, "sec": 10.3, "in": 3988, "out": 1300, "usd": 0.02895}
+{"at": "2026-12-27T07:30:18", "role": "transcribe", "tag": "第31页", "model": "sonnet", "key": "499b1c88b4f8820c", "ok": true, "attempt": 0, "sec": 10.6, "in": 3988, "out": 1200, "usd": 0.02795}
+{"at": "2026-12-27T07:30:19", "role": "transcribe", "tag": "第30页", "model": "sonnet", "key": "11eaacdac690d6ec", "ok": true, "attempt": 0, "sec": 11.3, "in": 3988, "out": 1324, "usd": 0.02919}
+{"at": "2026-12-27T07:30:20", "role": "transcribe", "tag": "第32页", "model": "sonnet", "key": "d39feb53aefed001", "ok": true, "attempt": 0, "sec": 10.8, "in": 3988, "out": 1067, "usd": 0.02662}
+{"at": "2026-12-27T07:30:22", "role": "transcribe", "tag": "第34页", "model": "sonnet", "key": "67d83df3a07fa4b0", "ok": true, "attempt": 0, "sec": 10.8, "in": 3988, "out": 1267, "usd": 0.02862}
+{"at": "2026-12-27T07:30:22", "role": "transcribe", "tag": "第33页", "model": "sonnet", "key": "b2b3249b856144b7", "ok": true, "attempt": 0, "sec": 11.7, "in": 3988, "out": 1353, "usd": 0.02948}
+{"at": "2026-12-27T07:30:24", "role": "transcribe", "tag": "第35页", "model": "sonnet", "key": "3e13b8a2428c0539", "ok": true, "attempt": 0, "sec": 12.0, "in": 3988, "out": 1332, "usd": 0.02927}
+{"at": "2026-12-27T07:30:25", "role": "transcribe", "tag": "第36页", "model": "sonnet", "key": "95447de42b344c82", "ok": true, "attempt": 0, "sec": 11.0, "in": 3988, "out": 1150, "usd": 0.02745}
+{"at": "2026-12-27T07:30:26", "role": "transcribe", "tag": "第37页", "model": "sonnet", "key": "17714e7d8234f843", "ok": true, "attempt": 0, "sec": 9.7, "in": 3988, "out": 1223, "usd": 0.02818}
+{"at": "2026-12-27T07:30:29", "role": "transcribe", "tag": "第38页", "model": "sonnet", "key": "4b45bb8cc5b4eeb2", "ok": true, "attempt": 0, "sec": 9.9, "in": 3988, "out": 1193, "usd": 0.02788}
+{"at": "2026-12-27T07:30:29", "role": "transcribe", "tag": "第40页", "model": "sonnet", "key": "77dd0a9db99d978f", "ok": true, "attempt": 0, "sec": 9.5, "in": 3988, "out": 1132, "usd": 0.02727}
+{"at": "2026-12-27T07:30:31", "role": "transcribe", "tag": "第39页", "model": "sonnet", "key": "cf2780a386a89755", "ok": true, "attempt": 0, "sec": 11.7, "in": 3988, "out": 1374, "usd": 0.02969}
+{"at": "2026-12-27T07:30:31", "role": "transcribe", "tag": "第41页", "model": "sonnet", "key": "3feb7abcef325106", "ok": true, "attempt": 0, "sec": 9.4, "in": 3988, "out": 1106, "usd": 0.02701}
+{"at": "2026-12-27T07:30:33", "role": "transcribe", "tag": "第42页", "model": "sonnet", "key": "beff153b02e4307d", "ok": true, "attempt": 0, "sec": 10.6, "in": 3988, "out": 1059, "usd": 0.02654}
+{"at": "2026-12-27T07:30:35", "role": "transcribe", "tag": "第43页", "model": "sonnet", "key": "2f001b119716b8f3", "ok": true, "attempt": 0, "sec": 10.2, "in": 3988, "out": 1145, "usd": 0.0274}
+{"at": "2026-12-27T07:30:35", "role": "transcribe", "tag": "第44页", "model": "sonnet", "key": "b45e3b2fca9b5f18", "ok": true, "attempt": 0, "sec": 9.7, "in": 3988, "out": 799, "usd": 0.02394}
+{"at": "2026-12-27T07:30:37", "role": "transcribe", "tag": "第45页", "model": "sonnet", "key": "433474d96a09385a", "ok": true, "attempt": 0, "sec": 11.2, "in": 3988, "out": 1181, "usd": 0.02776}
+{"at": "2026-12-27T07:30:39", "role": "transcribe", "tag": "第46页", "model": "sonnet", "key": "d81f0ed4a97f9a8d", "ok": true, "attempt": 0, "sec": 10.1, "in": 3988, "out": 1100, "usd": 0.02695}
+{"at": "2026-12-27T07:30:39", "role": "transcribe", "tag": "第47页", "model": "sonnet", "key": "712adf13b3a93467", "ok": true, "attempt": 0, "sec": 9.5, "in": 3988, "out": 1007, "usd": 0.02602}
+{"at": "2026-12-27T07:30:42", "role": "transcribe", "tag": "第49页", "model": "sonnet", "key": "d04949047a72da8a", "ok": true, "attempt": 0, "sec": 10.9, "in": 3988, "out": 1288, "usd": 0.02883}
+{"at": "2026-12-27T07:30:44", "role": "transcribe", "tag": "第50页", "model": "sonnet", "key": "b398d56c1b2648e1", "ok": true, "attempt": 0, "sec": 10.6, "in": 3988, "out": 1256, "usd": 0.02851}
+{"at": "2026-12-27T07:30:45", "role": "transcribe", "tag": "第48页", "model": "sonnet", "key": "5a0812ff81deaa7b", "ok": true, "attempt": 0, "sec": 13.3, "in": 3988, "out": 1360, "usd": 0.02955}
+{"at": "2026-12-27T07:30:46", "role": "transcribe", "tag": "第51页", "model": "sonnet", "key": "c8b0c442649119c8", "ok": true, "attempt": 0, "sec": 10.7, "in": 3988, "out": 1313, "usd": 0.02908}
+{"at": "2026-12-27T07:30:46", "role": "transcribe", "tag": "第52页", "model": "sonnet", "key": "ab1badcebee4bfc0", "ok": true, "attempt": 0, "sec": 11.4, "in": 3988, "out": 1277, "usd": 0.02872}
+{"at": "2026-12-27T07:30:47", "role": "transcribe", "tag": "第53页", "model": "sonnet", "key": "f3babfd998a9aa97", "ok": true, "attempt": 0, "sec": 9.7, "in": 3988, "out": 1008, "usd": 0.02603}
+{"at": "2026-12-27T07:30:48", "role": "transcribe", "tag": "第54页", "model": "sonnet", "key": "c0a4fbb78d3c5356", "ok": true, "attempt": 0, "sec": 8.8, "in": 3988, "out": 873, "usd": 0.02468}
+{"at": "2026-12-27T07:30:48", "role": "transcribe", "tag": "第55页", "model": "sonnet", "key": "930d9f942af45694", "ok": true, "attempt": 0, "sec": 8.9, "in": 3988, "out": 1065, "usd": 0.0266}
+{"at": "2026-12-27T07:30:52", "role": "transcribe", "tag": "第56页", "model": "sonnet", "key": "12adbf7064716388", "ok": true, "attempt": 0, "sec": 9.5, "in": 3988, "out": 969, "usd": 0.02564}
+{"at": "2026-12-27T07:30:53", "role": "transcribe", "tag": "第58页", "model": "sonnet", "key": "be5f9256b2b2c857", "ok": true, "attempt": 0, "sec": 7.9, "in": 3988, "out": 808, "usd": 0.02403}
+{"at": "2026-12-27T07:30:53", "role": "transcribe", "tag": "第57页", "model": "sonnet", "key": "d208628d03a85daf", "ok": true, "attempt": 0, "sec": 9.0, "in": 3988, "out": 1051, "usd": 0.02646}
+{"at": "2026-12-27T07:30:56", "role": "transcribe", "tag": "第59页", "model": "sonnet", "key": "821a03938981523e", "ok": true, "attempt": 0, "sec": 10.5, "in": 3988, "out": 1264, "usd": 0.02859}
+{"at": "2026-12-27T07:30:57", "role": "transcribe", "tag": "第62页", "model": "sonnet", "key": "20b5b0fd8095a1bb", "ok": true, "attempt": 0, "sec": 9.0, "in": 3988, "out": 1016, "usd": 0.02611}
+{"at": "2026-12-27T07:30:57", "role": "transcribe", "tag": "第60页", "model": "sonnet", "key": "90a538ecbed73469", "ok": true, "attempt": 0, "sec": 10.5, "in": 3988, "out": 1072, "usd": 0.01386}
+{"at": "2026-12-27T07:30:58", "role": "transcribe", "tag": "第61页", "model": "sonnet", "key": "ff252ee9564dec59", "ok": true, "attempt": 0, "sec": 10.5, "in": 3988, "out": 1146, "usd": 0.02741}
+{"at": "2026-12-27T07:30:59", "role": "transcribe", "tag": "第63页", "model": "sonnet", "key": "329e8793de853503", "ok": true, "attempt": 0, "sec": 9.9, "in": 3988, "out": 1199, "usd": 0.02794}
+{"at": "2026-12-27T07:31:03", "role": "transcribe", "tag": "第64页", "model": "sonnet", "key": "e6de269e6bdf2c44", "ok": true, "attempt": 0, "sec": 10.8, "in": 3988, "out": 1199, "usd": 0.02794}
+{"at": "2026-12-27T07:31:04", "role": "transcribe", "tag": "第66页", "model": "sonnet", "key": "701f9bc886808939", "ok": true, "attempt": 0, "sec": 10.6, "in": 3988, "out": 1123, "usd": 0.02718}
+{"at": "2026-12-27T07:31:05", "role": "transcribe", "tag": "第65页", "model": "sonnet", "key": "0924907f64cf3050", "ok": true, "attempt": 0, "sec": 11.8, "in": 3988, "out": 1512, "usd": 0.03107}
+{"at": "2026-12-27T07:31:08", "role": "transcribe", "tag": "第71页", "model": "sonnet", "key": "a45122d4c9115ea9", "ok": true, "attempt": 0, "sec": 9.0, "in": 3988, "out": 834, "usd": 0.02429}
+{"at": "2026-12-27T07:31:08", "role": "transcribe", "tag": "第69页", "model": "sonnet", "key": "c95d76ba09327bfe", "ok": true, "attempt": 0, "sec": 10.4, "in": 3988, "out": 1229, "usd": 0.02824}
+{"at": "2026-12-27T07:31:08", "role": "transcribe", "tag": "第68页", "model": "sonnet", "key": "9c7b33eea14500b9", "ok": true, "attempt": 0, "sec": 10.9, "in": 3988, "out": 1231, "usd": 0.02826}
+{"at": "2026-12-27T07:31:08", "role": "transcribe", "tag": "第67页", "model": "sonnet", "key": "f6469e8edcd24f4d", "ok": true, "attempt": 0, "sec": 11.6, "in": 3988, "out": 1323, "usd": 0.02918}
+{"at": "2026-12-27T07:31:09", "role": "transcribe", "tag": "第70页", "model": "sonnet", "key": "58554d7254638b7d", "ok": true, "attempt": 0, "sec": 10.5, "in": 3988, "out": 1002, "usd": 0.02597}
+{"at": "2026-12-27T07:31:11", "role": "transcribe", "tag": "第72页", "model": "sonnet", "key": "19762faf7753595f", "ok": true, "attempt": 0, "sec": 8.1, "in": 3988, "out": 757, "usd": 0.02352}
+{"at": "2026-12-27T07:31:13", "role": "transcribe", "tag": "第74页", "model": "sonnet", "key": "4e57d83f7d75f149", "ok": true, "attempt": 0, "sec": 8.0, "in": 3988, "out": 695, "usd": 0.0229}
+{"at": "2026-12-27T07:31:16", "role": "transcribe", "tag": "第73页", "model": "sonnet", "key": "f36e469b9fbb343e", "ok": true, "attempt": 0, "sec": 11.5, "in": 3988, "out": 1336, "usd": 0.02931}
+{"at": "2026-12-27T07:31:17", "role": "transcribe", "tag": "第75页", "model": "sonnet", "key": "26f1f8ae70bd5dcb", "ok": true, "attempt": 0, "sec": 9.1, "in": 3988, "out": 1058, "usd": 0.02653}
+{"at": "2026-12-27T07:31:19", "role": "transcribe", "tag": "第77页", "model": "sonnet", "key": "174aea67917a3342", "ok": true, "attempt": 0, "sec": 10.2, "in": 3988, "out": 1037, "usd": 0.02632}
+{"at": "2026-12-27T07:31:19", "role": "transcribe", "tag": "第76页", "model": "sonnet", "key": "298ad8d457ab297c", "ok": true, "attempt": 0, "sec": 10.4, "in": 3988, "out": 1169, "usd": 0.02764}
+{"at": "2026-12-27T07:31:20", "role": "transcribe", "tag": "第78页", "model": "sonnet", "key": "5ff09eb76ca65c9a", "ok": true, "attempt": 0, "sec": 11.0, "in": 3988, "out": 979, "usd": 0.02574}
+{"at": "2026-12-27T07:31:22", "role": "transcribe", "tag": "第80页", "model": "sonnet", "key": "9e8b1a29c81c53af", "ok": true, "attempt": 0, "sec": 9.9, "in": 3988, "out": 1176, "usd": 0.02771}
+{"at": "2026-12-27T07:31:23", "role": "transcribe", "tag": "第81页", "model": "sonnet", "key": "31998aff50a9de3e", "ok": true, "attempt": 0, "sec": 9.8, "in": 3988, "out": 1208, "usd": 0.02803}
+{"at": "2026-12-27T07:31:23", "role": "transcribe", "tag": "第79页", "model": "sonnet", "key": "22a58fdfbaef8e9d", "ok": true, "attempt": 0, "sec": 14.4, "in": 3988, "out": 1297, "usd": 0.02892}
+{"at": "2026-12-27T07:31:25", "role": "transcribe", "tag": "第82页", "model": "sonnet", "key": "206ecd88ad5d13c9", "ok": true, "attempt": 0, "sec": 9.4, "in": 3988, "out": 1032, "usd": 0.02627}
+{"at": "2026-12-27T07:31:27", "role": "transcribe", "tag": "第84页", "model": "sonnet", "key": "c4dcd1573294abf9", "ok": true, "attempt": 0, "sec": 8.2, "in": 3988, "out": 562, "usd": 0.02157}
+{"at": "2026-12-27T07:31:29", "role": "transcribe", "tag": "第86页", "model": "sonnet", "key": "09b88de617b9265d", "ok": true, "attempt": 0, "sec": 8.6, "in": 3988, "out": 870, "usd": 0.02465}
+{"at": "2026-12-27T07:31:29", "role": "transcribe", "tag": "第83页", "model": "sonnet", "key": "22f14e51b93551b3", "ok": true, "attempt": 0, "sec": 11.6, "in": 3988, "out": 1354, "usd": 0.02949}
+{"at": "2026-12-27T07:31:29", "role": "transcribe", "tag": "第85页", "model": "sonnet", "key": "d48406274a41b8cb", "ok": true, "attempt": 0, "sec": 10.1, "in": 3988, "out": 1259, "usd": 0.02854}
+{"at": "2026-12-27T07:31:31", "role": "transcribe", "tag": "第87页", "model": "sonnet", "key": "7a9205673ae2f71f", "ok": true, "attempt": 0, "sec": 8.8, "in": 3988, "out": 869, "usd": 0.02464}
+{"at": "2026-12-27T07:31:32", "role": "transcribe", "tag": "第88页", "model": "sonnet", "key": "ebdf36839726a315", "ok": true, "attempt": 0, "sec": 9.0, "in": 3988, "out": 991, "usd": 0.02586}
+{"at": "2026-12-27T07:31:34", "role": "transcribe", "tag": "第89页", "model": "sonnet", "key": "b1bc82ec4b937710", "ok": true, "attempt": 0, "sec": 10.3, "in": 3988, "out": 1164, "usd": 0.02759}
+{"at": "2026-12-27T07:31:38", "role": "transcribe", "tag": "第90页", "model": "sonnet", "key": "2d348018ea21d6a2", "ok": true, "attempt": 0, "sec": 12.5, "in": 3988, "out": 1519, "usd": 0.03114}
+{"at": "2026-12-27T07:31:39", "role": "transcribe", "tag": "第92页", "model": "sonnet", "key": "1da0e71813313d37", "ok": true, "attempt": 0, "sec": 10.0, "in": 3988, "out": 1054, "usd": 0.02649}
+{"at": "2026-12-27T07:31:40", "role": "transcribe", "tag": "第91页", "model": "sonnet", "key": "a950ae883b365acf", "ok": true, "attempt": 0, "sec": 12.0, "in": 3988, "out": 1849, "usd": 0.03444}
+{"at": "2026-12-27T07:31:40", "role": "transcribe", "tag": "第94页", "model": "sonnet", "key": "38fc521be542a6c4", "ok": true, "attempt": 0, "sec": 10.6, "in": 3988, "out": 1274, "usd": 0.02869}
+{"at": "2026-12-27T07:31:42", "role": "transcribe", "tag": "第93页", "model": "sonnet", "key": "8cf3ce9c2b1fc998", "ok": true, "attempt": 0, "sec": 12.7, "in": 3988, "out": 1578, "usd": 0.03173}
+{"at": "2026-12-27T07:31:42", "role": "transcribe", "tag": "第95页", "model": "sonnet", "key": "2120dd20266e5beb", "ok": true, "attempt": 0, "sec": 11.4, "in": 3988, "out": 984, "usd": 0.02579}
+{"at": "2026-12-27T07:31:43", "role": "transcribe", "tag": "第97页", "model": "sonnet", "key": "417f9a894d244782", "ok": true, "attempt": 0, "sec": 9.1, "in": 3988, "out": 1012, "usd": 0.02607}
+{"at": "2026-12-27T07:31:44", "role": "transcribe", "tag": "第96页", "model": "sonnet", "key": "986f10a456579f0b", "ok": true, "attempt": 0, "sec": 10.8, "in": 3988, "out": 1244, "usd": 0.01558}
+{"at": "2026-12-27T07:31:45", "role": "transcribe", "tag": "第99页", "model": "sonnet", "key": "b341c7ce659e28ff", "ok": true, "attempt": 0, "sec": 6.3, "in": 3988, "out": 343, "usd": 0.01938}
+{"at": "2026-12-27T07:31:50", "role": "transcribe", "tag": "第98页", "model": "sonnet", "key": "7da70b629aea8aaa", "ok": true, "attempt": 0, "sec": 11.1, "in": 3988, "out": 956, "usd": 0.02551}
+{"at": "2026-12-27T07:31:50", "role": "transcribe", "tag": "第100页", "model": "sonnet", "key": "36d41408958d1eb8", "ok": true, "attempt": 0, "sec": 10.5, "in": 3988, "out": 1224, "usd": 0.02819}
+{"at": "2026-12-27T07:31:51", "role": "transcribe", "tag": "第101页", "model": "sonnet", "key": "d9461643c7d587bc", "ok": true, "attempt": 0, "sec": 10.7, "in": 3988, "out": 1347, "usd": 0.02942}
+{"at": "2026-12-27T07:31:52", "role": "transcribe", "tag": "第104页", "model": "sonnet", "key": "94b9fc2fbccaec40", "ok": true, "attempt": 0, "sec": 8.1, "in": 3988, "out": 863, "usd": 0.02458}
+{"at": "2026-12-27T07:31:53", "role": "transcribe", "tag": "第103页", "model": "sonnet", "key": "4efa0877a336a952", "ok": true, "attempt": 0, "sec": 10.6, "in": 3988, "out": 1319, "usd": 0.02914}
+{"at": "2026-12-27T07:31:54", "role": "transcribe", "tag": "第102页", "model": "sonnet", "key": "afbac7f6ee450db4", "ok": true, "attempt": 0, "sec": 11.7, "in": 3988, "out": 1398, "usd": 0.02993}
+{"at": "2026-12-27T07:31:54", "role": "transcribe", "tag": "第105页", "model": "sonnet", "key": "6289396927154964", "ok": true, "attempt": 0, "sec": 10.5, "in": 3988, "out": 1172, "usd": 0.02767}
+{"at": "2026-12-27T07:31:56", "role": "transcribe", "tag": "第106页", "model": "sonnet", "key": "0b4e16b7b752314d", "ok": true, "attempt": 0, "sec": 10.4, "in": 3988, "out": 1262, "usd": 0.02857}
+{"at": "2026-12-27T07:32:01", "role": "transcribe", "tag": "第107页", "model": "sonnet", "key": "cf759f2cd3e0269b", "ok": true, "attempt": 0, "sec": 11.2, "in": 3988, "out": 1352, "usd": 0.02947}
+{"at": "2026-12-27T07:32:01", "role": "transcribe", "tag": "第108页", "model": "sonnet", "key": "69a4c248cdff6d4e", "ok": true, "attempt": 0, "sec": 10.5, "in": 3988, "out": 1310, "usd": 0.02905}
+{"at": "2026-12-27T07:32:02", "role": "transcribe", "tag": "第110页", "model": "sonnet", "key": "fc37f80dd3b5ec4f", "ok": true, "attempt": 0, "sec": 10.0, "in": 3988, "out": 1126, "usd": 0.02721}
+{"at": "2026-12-27T07:32:04", "role": "transcribe", "tag": "第109页", "model": "sonnet", "key": "3a182948bc333a5f", "ok": true, "attempt": 0, "sec": 11.9, "in": 3988, "out": 1344, "usd": 0.02939}
+{"at": "2026-12-27T07:32:05", "role": "transcribe", "tag": "第111页", "model": "sonnet", "key": "e2bd6aa11f859757", "ok": true, "attempt": 0, "sec": 11.2, "in": 3988, "out": 1356, "usd": 0.02951}
+{"at": "2026-12-27T07:32:06", "role": "transcribe", "tag": "第112页", "model": "sonnet", "key": "fd21ef2c99a4567c", "ok": true, "attempt": 0, "sec": 12.1, "in": 3988, "out": 1483, "usd": 0.03078}
+{"at": "2026-12-27T07:32:07", "role": "transcribe", "tag": "第114页", "model": "sonnet", "key": "50065dd9ee241479", "ok": true, "attempt": 0, "sec": 11.1, "in": 3988, "out": 1241, "usd": 0.02836}
+{"at": "2026-12-27T07:32:09", "role": "transcribe", "tag": "第113页", "model": "sonnet", "key": "73a8e4dddbd38f37", "ok": true, "attempt": 0, "sec": 14.2, "in": 3988, "out": 1402, "usd": 0.02997}
+{"at": "2026-12-27T07:32:11", "role": "transcribe", "tag": "第117页", "model": "sonnet", "key": "b3e0dbb2cdc4ff0f", "ok": true, "attempt": 0, "sec": 8.6, "in": 3988, "out": 784, "usd": 0.02379}
+{"at": "2026-12-27T07:32:12", "role": "transcribe", "tag": "第116页", "model": "sonnet", "key": "c2771fa3dad5e321", "ok": true, "attempt": 0, "sec": 10.5, "in": 3988, "out": 1129, "usd": 0.02724}
+{"at": "2026-12-27T07:32:14", "role": "transcribe", "tag": "第119页", "model": "sonnet", "key": "86ac4d403f3420ea", "ok": true, "attempt": 0, "sec": 8.6, "in": 3988, "out": 1099, "usd": 0.02694}
+{"at": "2026-12-27T07:32:15", "role": "transcribe", "tag": "第115页", "model": "sonnet", "key": "898b0d4643d5d430", "ok": true, "attempt": 0, "sec": 13.9, "in": 3988, "out": 1658, "usd": 0.03253}
+{"at": "2026-12-27T07:32:17", "role": "transcribe", "tag": "第118页", "model": "sonnet", "key": "53bbff9baade1a10", "ok": true, "attempt": 0, "sec": 12.8, "in": 3988, "out": 1496, "usd": 0.03091}
+{"at": "2026-12-27T07:32:18", "role": "transcribe", "tag": "第120页", "model": "sonnet", "key": "59e80898ef6412cd", "ok": true, "attempt": 0, "sec": 11.7, "in": 3988, "out": 931, "usd": 0.02526}
+{"at": "2026-12-27T07:32:19", "role": "transcribe", "tag": "第122页", "model": "sonnet", "key": "b7390cf9eb62eb4c", "ok": true, "attempt": 0, "sec": 10.1, "in": 3988, "out": 1070, "usd": 0.02665}
+{"at": "2026-12-27T07:32:20", "role": "transcribe", "tag": "第121页", "model": "sonnet", "key": "3a098382b41388b2", "ok": true, "attempt": 0, "sec": 12.3, "in": 3988, "out": 1363, "usd": 0.02958}
+{"at": "2026-12-27T07:32:23", "role": "transcribe", "tag": "第123页", "model": "sonnet", "key": "6d8cfd69e6178259", "ok": true, "attempt": 0, "sec": 11.9, "in": 3988, "out": 1552, "usd": 0.03147}
+{"at": "2026-12-27T07:32:23", "role": "transcribe", "tag": "第127页", "model": "sonnet", "key": "20cd1ecfe8c2417a", "ok": true, "attempt": 0, "sec": 6.6, "in": 3988, "out": 370, "usd": 0.01965}
+{"at": "2026-12-27T07:32:24", "role": "transcribe", "tag": "第124页", "model": "sonnet", "key": "cf3cb7feaa431b73", "ok": true, "attempt": 0, "sec": 12.2, "in": 3988, "out": 1237, "usd": 0.02832}
+{"at": "2026-12-27T07:32:25", "role": "transcribe", "tag": "第125页", "model": "sonnet", "key": "82a20e8de6763552", "ok": true, "attempt": 0, "sec": 10.9, "in": 3988, "out": 1198, "usd": 0.02793}
+{"at": "2026-12-27T07:32:28", "role": "transcribe", "tag": "第129页", "model": "sonnet", "key": "ef95f46f2f741035", "ok": true, "attempt": 0, "sec": 8.5, "in": 3988, "out": 1010, "usd": 0.02605}
+{"at": "2026-12-27T07:32:28", "role": "transcribe", "tag": "第126页", "model": "sonnet", "key": "ffb7e4ed980e32c7", "ok": true, "attempt": 0, "sec": 12.8, "in": 3988, "out": 1579, "usd": 0.03174}
+{"at": "2026-12-27T07:32:30", "role": "transcribe", "tag": "第128页", "model": "sonnet", "key": "7fdad5489a1b62d9", "ok": true, "attempt": 0, "sec": 10.9, "in": 3988, "out": 1501, "usd": 0.03096}
+{"at": "2026-12-27T07:32:31", "role": "transcribe", "tag": "第130页", "model": "sonnet", "key": "1d6227f1ef5873b3", "ok": true, "attempt": 0, "sec": 11.0, "in": 3988, "out": 1312, "usd": 0.01626}
+{"at": "2026-12-27T07:32:33", "role": "transcribe", "tag": "第131页", "model": "sonnet", "key": "782c7eca0371e2c8", "ok": true, "attempt": 0, "sec": 10.2, "in": 3988, "out": 1217, "usd": 0.02812}
+{"at": "2026-12-27T07:32:34", "role": "transcribe", "tag": "第132页", "model": "sonnet", "key": "116a3d99c87f7751", "ok": true, "attempt": 0, "sec": 10.0, "in": 3988, "out": 1009, "usd": 0.02604}
+{"at": "2026-12-27T07:32:38", "role": "transcribe", "tag": "第134页", "model": "sonnet", "key": "4b961ff5b1921c29", "ok": true, "attempt": 0, "sec": 12.2, "in": 3988, "out": 1744, "usd": 0.03339}
+{"at": "2026-12-27T07:32:38", "role": "transcribe", "tag": "第133页", "model": "sonnet", "key": "72464e55fc66cd27", "ok": true, "attempt": 0, "sec": 13.2, "in": 3988, "out": 1549, "usd": 0.03144}
+{"at": "2026-12-27T07:32:39", "role": "transcribe", "tag": "第135页", "model": "sonnet", "key": "9919ff9dabb61990", "ok": true, "attempt": 0, "sec": 10.3, "in": 3988, "out": 1222, "usd": 0.02817}
+{"at": "2026-12-27T07:32:39", "role": "transcribe", "tag": "第137页", "model": "sonnet", "key": "e134eeb48f7897f3", "ok": true, "attempt": 0, "sec": 9.6, "in": 3988, "out": 949, "usd": 0.02544}
+{"at": "2026-12-27T07:32:41", "role": "transcribe", "tag": "第136页", "model": "sonnet", "key": "529df197d962569b", "ok": true, "attempt": 0, "sec": 11.9, "in": 3988, "out": 1277, "usd": 0.02872}
+{"at": "2026-12-27T07:32:41", "role": "transcribe", "tag": "第138页", "model": "sonnet", "key": "e90d16b0c70de473", "ok": true, "attempt": 0, "sec": 9.6, "in": 3988, "out": 1040, "usd": 0.02635}
+{"at": "2026-12-27T07:32:44", "role": "transcribe", "tag": "第140页", "model": "sonnet", "key": "76b1c965cdbc9a53", "ok": true, "attempt": 0, "sec": 10.0, "in": 3988, "out": 1059, "usd": 0.02654}
+{"at": "2026-12-27T07:32:45", "role": "transcribe", "tag": "第139页", "model": "sonnet", "key": "0fbf4bbfef853aaa", "ok": true, "attempt": 0, "sec": 11.5, "in": 3988, "out": 1271, "usd": 0.02866}
+{"at": "2026-12-27T07:32:48", "role": "transcribe", "tag": "第141页", "model": "sonnet", "key": "b2c77f8e114905c5", "ok": true, "attempt": 0, "sec": 10.3, "in": 3988, "out": 1077, "usd": 0.02672}
+{"at": "2026-12-27T07:32:49", "role": "transcribe", "tag": "第142页", "model": "sonnet", "key": "c8662e8e200bed70", "ok": true, "attempt": 0, "sec": 10.8, "in": 3988, "out": 1399, "usd": 0.02994}
+{"at": "2026-12-27T07:32:49", "role": "transcribe", "tag": "第143页", "model": "sonnet", "key": "ceca4b455f41ec3d", "ok": true, "attempt": 0, "sec": 10.4, "in": 3988, "out": 1090, "usd": 0.02685}
+{"at": "2026-12-27T07:32:51", "role": "transcribe", "tag": "第145页", "model": "sonnet", "key": "de44199eb829807a", "ok": true, "attempt": 0, "sec": 10.0, "in": 3988, "out": 1030, "usd": 0.02625}
+{"at": "2026-12-27T07:32:51", "role": "transcribe", "tag": "第144页", "model": "sonnet", "key": "0eea4454f9406655", "ok": true, "attempt": 0, "sec": 11.4, "in": 3988, "out": 1213, "usd": 0.02808}
+{"at": "2026-12-27T07:32:52", "role": "transcribe", "tag": "第146页", "model": "sonnet", "key": "2c8f4eba07a7bf67", "ok": true, "attempt": 0, "sec": 10.8, "in": 3988, "out": 1124, "usd": 0.02719}
+{"at": "2026-12-27T07:32:53", "role": "transcribe", "tag": "第147页", "model": "sonnet", "key": "c41650087301bb4d", "ok": true, "attempt": 0, "sec": 9.3, "in": 3988, "out": 855, "usd": 0.0245}
+{"at": "2026-12-27T07:32:56", "role": "transcribe", "tag": "第148页", "model": "sonnet", "key": "01d87a777daae952", "ok": true, "attempt": 0, "sec": 10.6, "in": 3988, "out": 1207, "usd": 0.02802}
+{"at": "2026-12-27T07:32:58", "role": "transcribe", "tag": "第149页", "model": "sonnet", "key": "8b5319b2023df9c6", "ok": true, "attempt": 0, "sec": 9.2, "in": 3988, "out": 1113, "usd": 0.02708}
+{"at": "2026-12-27T07:33:01", "role": "transcribe", "tag": "第151页", "model": "sonnet", "key": "016284364df45dde", "ok": true, "attempt": 0, "sec": 10.8, "in": 3988, "out": 1123, "usd": 0.02718}
+{"at": "2026-12-27T07:33:01", "role": "transcribe", "tag": "第153页", "model": "sonnet", "key": "2dd5c1870658c9d8", "ok": true, "attempt": 0, "sec": 10.1, "in": 3988, "out": 1033, "usd": 0.02628}
+{"at": "2026-12-27T07:33:02", "role": "transcribe", "tag": "第150页", "model": "sonnet", "key": "fdeba619da9f353c", "ok": true, "attempt": 0, "sec": 12.1, "in": 3988, "out": 1629, "usd": 0.03224}
+{"at": "2026-12-27T07:33:02", "role": "transcribe", "tag": "第154页", "model": "sonnet", "key": "911ac55fc879d580", "ok": true, "attempt": 0, "sec": 9.7, "in": 3988, "out": 1105, "usd": 0.027}
+{"at": "2026-12-27T07:33:04", "role": "transcribe", "tag": "第155页", "model": "sonnet", "key": "fc84fee623fbc21c", "ok": true, "attempt": 0, "sec": 10.7, "in": 3988, "out": 1144, "usd": 0.02739}
+{"at": "2026-12-27T07:33:05", "role": "transcribe", "tag": "第152页", "model": "sonnet", "key": "5ba2609ae1bd277d", "ok": true, "attempt": 0, "sec": 13.7, "in": 3988, "out": 1738, "usd": 0.03333}
+{"at": "2026-12-27T07:33:07", "role": "transcribe", "tag": "第156页", "model": "sonnet", "key": "d7893219695bf50e", "ok": true, "attempt": 0, "sec": 10.7, "in": 3988, "out": 1424, "usd": 0.03019}
+{"at": "2026-12-27T07:33:09", "role": "transcribe", "tag": "第157页", "model": "sonnet", "key": "e1992035899d9e87", "ok": true, "attempt": 0, "sec": 11.6, "in": 3988, "out": 1306, "usd": 0.02901}
+{"at": "2026-12-27T07:33:12", "role": "transcribe", "tag": "第158页", "model": "sonnet", "key": "159f0b4a93adf5c3", "ok": true, "attempt": 0, "sec": 10.9, "in": 3988, "out": 1073, "usd": 0.02668}
+{"at": "2026-12-27T07:33:12", "role": "transcribe", "tag": "第161页", "model": "sonnet", "key": "d6b07ddcf850e742", "ok": true, "attempt": 0, "sec": 9.7, "in": 3988, "out": 1031, "usd": 0.02626}
+{"at": "2026-12-27T07:33:13", "role": "transcribe", "tag": "第160页", "model": "sonnet", "key": "b5f1aa975382f0d1", "ok": true, "attempt": 0, "sec": 11.7, "in": 3988, "out": 1113, "usd": 0.02708}
+{"at": "2026-12-27T07:33:14", "role": "transcribe", "tag": "第162页", "model": "sonnet", "key": "2163eabd4aa4c30f", "ok": true, "attempt": 0, "sec": 9.1, "in": 3988, "out": 994, "usd": 0.02589}
+{"at": "2026-12-27T07:33:14", "role": "transcribe", "tag": "第163页", "model": "sonnet", "key": "484a9d393b103842", "ok": true, "attempt": 0, "sec": 8.8, "in": 3988, "out": 1136, "usd": 0.02731}
+{"at": "2026-12-27T07:33:15", "role": "transcribe", "tag": "第159页", "model": "sonnet", "key": "e04310453838ff2c", "ok": true, "attempt": 0, "sec": 13.5, "in": 3988, "out": 1606, "usd": 0.03201}
+{"at": "2026-12-27T07:33:18", "role": "transcribe", "tag": "第164页", "model": "sonnet", "key": "b901cea6001da2c6", "ok": true, "attempt": 0, "sec": 10.4, "in": 3988, "out": 1349, "usd": 0.02944}
+{"at": "2026-12-27T07:33:21", "role": "transcribe", "tag": "第166页", "model": "sonnet", "key": "1d179007e7e05128", "ok": true, "attempt": 0, "sec": 9.0, "in": 3988, "out": 907, "usd": 0.02502}
+{"at": "2026-12-27T07:33:22", "role": "transcribe", "tag": "第165页", "model": "sonnet", "key": "26bb262cb75fe548", "ok": true, "attempt": 0, "sec": 12.0, "in": 3988, "out": 1249, "usd": 0.02844}
+{"at": "2026-12-27T07:33:24", "role": "transcribe", "tag": "第167页", "model": "sonnet", "key": "ccd55cc0027ff845", "ok": true, "attempt": 0, "sec": 11.8, "in": 3988, "out": 1558, "usd": 0.03153}
+{"at": "2026-12-27T07:33:26", "role": "transcribe", "tag": "第169页", "model": "sonnet", "key": "a639e497e0ffefaf", "ok": true, "attempt": 0, "sec": 11.6, "in": 3988, "out": 1466, "usd": 0.03061}
+{"at": "2026-12-27T07:33:26", "role": "transcribe", "tag": "第170页", "model": "sonnet", "key": "81c1555157e77e7b", "ok": true, "attempt": 0, "sec": 11.5, "in": 3988, "out": 1362, "usd": 0.02957}
+{"at": "2026-12-27T07:33:26", "role": "transcribe", "tag": "第171页", "model": "sonnet", "key": "6f07d0226cfd844f", "ok": true, "attempt": 0, "sec": 10.9, "in": 3988, "out": 1344, "usd": 0.02939}
+{"at": "2026-12-27T07:33:27", "role": "transcribe", "tag": "第168页", "model": "sonnet", "key": "4132c79c4104dbfd", "ok": true, "attempt": 0, "sec": 13.0, "in": 3988, "out": 1671, "usd": 0.03266}
+{"at": "2026-12-27T07:33:31", "role": "transcribe", "tag": "第172页", "model": "sonnet", "key": "f9feb6771d6e7ff9", "ok": true, "attempt": 0, "sec": 12.6, "in": 3988, "out": 1307, "usd": 0.02902}
+{"at": "2026-12-27T07:33:34", "role": "transcribe", "tag": "第174页", "model": "sonnet", "key": "06444f2ad6b91cfc", "ok": true, "attempt": 0, "sec": 11.7, "in": 3988, "out": 1413, "usd": 0.03008}
+{"at": "2026-12-27T07:33:34", "role": "transcribe", "tag": "第175页", "model": "sonnet", "key": "a10351b9f670c376", "ok": true, "attempt": 0, "sec": 9.6, "in": 3988, "out": 1179, "usd": 0.02774}
+{"at": "2026-12-27T07:33:35", "role": "transcribe", "tag": "第173页", "model": "sonnet", "key": "64d267a7fda5d121", "ok": true, "attempt": 0, "sec": 13.6, "in": 3988, "out": 1216, "usd": 0.02811}
+{"at": "2026-12-27T07:33:36", "role": "transcribe", "tag": "第177页", "model": "sonnet", "key": "6f6cd8b49a8830d3", "ok": true, "attempt": 0, "sec": 10.0, "in": 3988, "out": 987, "usd": 0.02582}
+{"at": "2026-12-27T07:33:37", "role": "transcribe", "tag": "第176页", "model": "sonnet", "key": "2c669f1c6ff08578", "ok": true, "attempt": 0, "sec": 10.6, "in": 3988, "out": 1156, "usd": 0.02751}
+{"at": "2026-12-27T07:33:38", "role": "transcribe", "tag": "第178页", "model": "sonnet", "key": "7f8d7fb62c30aa43", "ok": true, "attempt": 0, "sec": 11.4, "in": 3988, "out": 1287, "usd": 0.02882}
+{"at": "2026-12-27T07:33:39", "role": "transcribe", "tag": "第179页", "model": "sonnet", "key": "94c313503c9c0789", "ok": true, "attempt": 0, "sec": 11.8, "in": 3988, "out": 1453, "usd": 0.03048}
+{"at": "2026-12-27T07:33:42", "role": "transcribe", "tag": "第180页", "model": "sonnet", "key": "c4511eebf5bdc62d", "ok": true, "attempt": 0, "sec": 11.2, "in": 3988, "out": 1089, "usd": 0.02684}
+{"at": "2026-12-27T07:33:46", "role": "transcribe", "tag": "第186页", "model": "sonnet", "key": "c6ef354b2cad9656", "ok": false, "sec": 7.9}
+{"at": "2026-12-27T07:33:47", "role": "transcribe", "tag": "第182页", "model": "sonnet", "key": "bd88c319486218eb", "ok": true, "attempt": 0, "sec": 12.2, "in": 3988, "out": 1452, "usd": 0.03047}
+{"at": "2026-12-27T07:33:48", "role": "transcribe", "tag": "第183页", "model": "sonnet", "key": "6405ebcfc4cde8a4", "ok": true, "attempt": 0, "sec": 13.1, "in": 3988, "out": 1700, "usd": 0.03295}
+{"at": "2026-12-27T07:33:49", "role": "transcribe", "tag": "第187页", "model": "sonnet", "key": "6ebabfd461e20b22", "ok": true, "attempt": 0, "sec": 10.2, "in": 3988, "out": 1326, "usd": 0.02921}
+{"at": "2026-12-27T07:33:50", "role": "transcribe", "tag": "第185页", "model": "sonnet", "key": "0350b1d11b66fdf6", "ok": true, "attempt": 0, "sec": 12.8, "in": 3988, "out": 1420, "usd": 0.03015}
+{"at": "2026-12-27T07:33:50", "role": "transcribe", "tag": "第181页", "model": "sonnet", "key": "c44c85e9fa353f9d", "ok": true, "attempt": 0, "sec": 15.8, "in": 3988, "out": 1931, "usd": 0.03526}
+{"at": "2026-12-27T07:33:50", "role": "transcribe", "tag": "第184页", "model": "sonnet", "key": "c520c29848c5cd90", "ok": true, "attempt": 0, "sec": 13.7, "in": 3988, "out": 1477, "usd": 0.03072}
+{"at": "2026-12-27T07:33:53", "role": "transcribe", "tag": "第188页", "model": "sonnet", "key": "ecfef1068c849f74", "ok": true, "attempt": 0, "sec": 10.6, "in": 3988, "out": 1275, "usd": 0.0287}
+{"at": "2026-12-27T07:33:59", "role": "transcribe", "tag": "第186页", "model": "sonnet", "key": "c6ef354b2cad9656", "ok": false, "sec": 7.7}
+{"at": "2026-12-27T07:33:59", "role": "transcribe", "tag": "第189页", "model": "sonnet", "key": "316a4cb76a624795", "ok": true, "attempt": 0, "sec": 12.1, "in": 3988, "out": 1235, "usd": 0.0283}
+{"at": "2026-12-27T07:34:01", "role": "transcribe", "tag": "第190页", "model": "sonnet", "key": "cadd561206aacd24", "ok": true, "attempt": 0, "sec": 12.0, "in": 3988, "out": 1340, "usd": 0.02935}
+{"at": "2026-12-27T07:34:01", "role": "transcribe", "tag": "第192页", "model": "sonnet", "key": "eb9a7a12cff44959", "ok": true, "attempt": 0, "sec": 10.6, "in": 3988, "out": 1336, "usd": 0.02931}
+{"at": "2026-12-27T07:34:02", "role": "transcribe", "tag": "第191页", "model": "sonnet", "key": "350971192aa41f23", "ok": true, "attempt": 0, "sec": 12.1, "in": 3988, "out": 1339, "usd": 0.02934}
+{"at": "2026-12-27T07:34:03", "role": "transcribe", "tag": "第194页", "model": "sonnet", "key": "aa51c23f07528f15", "ok": true, "attempt": 0, "sec": 12.9, "in": 3988, "out": 1675, "usd": 0.0327}
+{"at": "2026-12-27T07:34:05", "role": "transcribe", "tag": "第193页", "model": "sonnet", "key": "3ade14194fb2ab04", "ok": true, "attempt": 0, "sec": 14.8, "in": 3988, "out": 1839, "usd": 0.03434}
+{"at": "2026-12-27T07:34:09", "role": "transcribe", "tag": "第195页", "model": "sonnet", "key": "6ee187dae78d49b8", "ok": true, "attempt": 0, "sec": 16.0, "in": 3988, "out": 1872, "usd": 0.03467}
+{"at": "2026-12-27T07:34:11", "role": "transcribe", "tag": "第197页", "model": "sonnet", "key": "98e4d864ecf846ea", "ok": true, "attempt": 0, "sec": 9.7, "in": 3988, "out": 1198, "usd": 0.02793}
+{"at": "2026-12-27T07:34:14", "role": "transcribe", "tag": "第199页", "model": "sonnet", "key": "b0be1e1c96b5894c", "ok": true, "attempt": 0, "sec": 11.5, "in": 3988, "out": 1258, "usd": 0.02853}
+{"at": "2026-12-27T07:34:14", "role": "transcribe", "tag": "第198页", "model": "sonnet", "key": "02c6cd30013d5d8b", "ok": true, "attempt": 0, "sec": 13.0, "in": 3988, "out": 1713, "usd": 0.03308}
+{"at": "2026-12-27T07:34:14", "role": "transcribe", "tag": "第196页", "model": "sonnet", "key": "53f7b0447ccdbeab", "ok": true, "attempt": 0, "sec": 14.7, "in": 3988, "out": 1981, "usd": 0.03576}
+{"at": "2026-12-27T07:34:16", "role": "transcribe", "tag": "第200页", "model": "sonnet", "key": "4d4fc81bfd3909e3", "ok": true, "attempt": 0, "sec": 12.6, "in": 3988, "out": 1766, "usd": 0.0208}
+{"at": "2026-12-27T07:34:19", "role": "transcribe", "tag": "第201页", "model": "sonnet", "key": "1c59009a19b06fbe", "ok": true, "attempt": 0, "sec": 13.4, "in": 3988, "out": 1338, "usd": 0.02933}
+{"at": "2026-12-27T07:34:20", "role": "transcribe", "tag": "第202页", "model": "sonnet", "key": "73893519d59f9810", "ok": true, "attempt": 0, "sec": 10.4, "in": 3988, "out": 1028, "usd": 0.02623}
+{"at": "2026-12-27T07:34:21", "role": "transcribe", "tag": "第203页", "model": "sonnet", "key": "e79d17c4f31f9f5e", "ok": true, "attempt": 0, "sec": 10.3, "in": 3988, "out": 1229, "usd": 0.02824}
+{"at": "2026-12-27T07:34:24", "role": "transcribe", "tag": "第204页", "model": "sonnet", "key": "05293dcfa070cb98", "ok": true, "attempt": 0, "sec": 10.3, "in": 3988, "out": 1040, "usd": 0.02635}
+{"at": "2026-12-27T07:34:25", "role": "transcribe", "tag": "第186页", "model": "sonnet", "key": "c6ef354b2cad9656", "ok": false, "sec": 11.1}
+{"at": "2026-12-27T07:34:25", "role": "transcribe", "tag": "第206页", "model": "sonnet", "key": "f6535614aa1ba366", "ok": true, "attempt": 0, "sec": 11.0, "in": 3988, "out": 966, "usd": 0.02561}
+{"at": "2026-12-27T07:34:26", "role": "transcribe", "tag": "第207页", "model": "sonnet", "key": "e85911a1477146c0", "ok": true, "attempt": 0, "sec": 9.9, "in": 3988, "out": 945, "usd": 0.0254}
+{"at": "2026-12-27T07:34:27", "role": "transcribe", "tag": "第205页", "model": "sonnet", "key": "89773719b9d73ec8", "ok": true, "attempt": 0, "sec": 12.0, "in": 3988, "out": 1404, "usd": 0.02999}
+{"at": "2026-12-27T07:34:30", "role": "transcribe", "tag": "第208页", "model": "sonnet", "key": "f60bfe3d0355cb67", "ok": true, "attempt": 0, "sec": 11.0, "in": 3988, "out": 1151, "usd": 0.02746}
+{"at": "2026-12-27T07:34:31", "role": "transcribe", "tag": "第210页", "model": "sonnet", "key": "ef1d74c555725968", "ok": true, "attempt": 0, "sec": 9.6, "in": 3988, "out": 884, "usd": 0.02479}
+{"at": "2026-12-27T07:34:31", "role": "transcribe", "tag": "第209页", "model": "sonnet", "key": "a2de0c9f9c3c84c0", "ok": true, "attempt": 0, "sec": 11.2, "in": 3988, "out": 1327, "usd": 0.02922}
+{"at": "2026-12-27T07:34:35", "role": "transcribe", "tag": "第211页", "model": "sonnet", "key": "eb1d65d8f6f1f449", "ok": true, "attempt": 0, "sec": 10.7, "in": 3988, "out": 1145, "usd": 0.0274}
+{"at": "2026-12-27T07:34:38", "role": "transcribe", "tag": "第213页", "model": "sonnet", "key": "5636cc92357d852f", "ok": true, "attempt": 0, "sec": 11.2, "in": 3988, "out": 1392, "usd": 0.02987}
+{"at": "2026-12-27T07:34:38", "role": "transcribe", "tag": "第212页", "model": "sonnet", "key": "9b4684be00442e78", "ok": true, "attempt": 0, "sec": 12.5, "in": 3988, "out": 1312, "usd": 0.02907}
+{"at": "2026-12-27T07:34:40", "role": "transcribe", "tag": "第214页", "model": "sonnet", "key": "8d4a651f19856bf8", "ok": true, "attempt": 0, "sec": 13.4, "in": 3988, "out": 1484, "usd": 0.03079}
+{"at": "2026-12-27T07:34:43", "role": "transcribe", "tag": "第216页", "model": "sonnet", "key": "889b4571f3152bd5", "ok": true, "attempt": 0, "sec": 11.7, "in": 3988, "out": 1149, "usd": 0.02744}
+{"at": "2026-12-27T07:34:43", "role": "transcribe", "tag": "第215页", "model": "sonnet", "key": "e0a9987a1a150bce", "ok": true, "attempt": 0, "sec": 13.0, "in": 3988, "out": 1468, "usd": 0.03063}
+{"at": "2026-12-27T07:34:45", "role": "transcribe", "tag": "第217页", "model": "sonnet", "key": "6da1f9dae0e806ca", "ok": true, "attempt": 0, "sec": 12.9, "in": 3988, "out": 1273, "usd": 0.02868}
+{"at": "2026-12-27T07:34:47", "role": "transcribe", "tag": "第220页", "model": "sonnet", "key": "985f407ca2c3ac94", "ok": true, "attempt": 0, "sec": 8.3, "in": 3988, "out": 596, "usd": 0.02191}
+{"at": "2026-12-27T07:34:47", "role": "transcribe", "tag": "第218页", "model": "sonnet", "key": "8e6ab7b7b47b9899", "ok": true, "attempt": 0, "sec": 11.2, "in": 3988, "out": 1269, "usd": 0.02864}
+{"at": "2026-12-27T07:34:51", "role": "transcribe", "tag": "第219页", "model": "sonnet", "key": "57b10862b411fffc", "ok": true, "attempt": 0, "sec": 12.7, "in": 3988, "out": 1526, "usd": 0.03121}
+{"at": "2026-12-27T07:34:52", "role": "transcribe", "tag": "第221页", "model": "sonnet", "key": "c9f31308e5c2865f", "ok": true, "attempt": 0, "sec": 11.1, "in": 3988, "out": 1352, "usd": 0.02947}
+{"at": "2026-12-27T07:34:54", "role": "transcribe", "tag": "第222页", "model": "sonnet", "key": "8873e652b5b85cdb", "ok": true, "attempt": 0, "sec": 10.0, "in": 3988, "out": 952, "usd": 0.02547}
+{"at": "2026-12-27T07:34:55", "role": "transcribe", "tag": "第223页", "model": "sonnet", "key": "b24ce31f100d2efd", "ok": true, "attempt": 0, "sec": 10.7, "in": 3988, "out": 1139, "usd": 0.02734}
+{"at": "2026-12-27T07:34:55", "role": "transcribe", "tag": "第224页", "model": "sonnet", "key": "db6a35014566fa51", "ok": true, "attempt": 0, "sec": 10.3, "in": 3988, "out": 1243, "usd": 0.02838}
+{"at": "2026-12-27T07:34:56", "role": "transcribe", "tag": "第225页", "model": "sonnet", "key": "4b62bdf51225a5c2", "ok": true, "attempt": 0, "sec": 9.4, "in": 3988, "out": 994, "usd": 0.02589}
+{"at": "2026-12-27T07:34:57", "role": "transcribe", "tag": "第226页", "model": "sonnet", "key": "b06bda1c22ea3a97", "ok": true, "attempt": 0, "sec": 9.7, "in": 3988, "out": 982, "usd": 0.02577}
+{"at": "2026-12-27T07:35:01", "role": "transcribe", "tag": "第227页", "model": "sonnet", "key": "e96baaad86f1dc0c", "ok": true, "attempt": 0, "sec": 10.0, "in": 3988, "out": 1213, "usd": 0.02808}
+{"at": "2026-12-27T07:35:03", "role": "transcribe", "tag": "第228页", "model": "sonnet", "key": "4166490272d98d23", "ok": true, "attempt": 0, "sec": 11.3, "in": 3988, "out": 1278, "usd": 0.02873}
+{"at": "2026-12-27T07:35:05", "role": "transcribe", "tag": "第230页", "model": "sonnet", "key": "30552c8952607dce", "ok": true, "attempt": 0, "sec": 10.6, "in": 3988, "out": 1312, "usd": 0.02907}
+{"at": "2026-12-27T07:35:06", "role": "transcribe", "tag": "第229页", "model": "sonnet", "key": "e4220530f3cc7994", "ok": true, "attempt": 0, "sec": 12.0, "in": 3988, "out": 1225, "usd": 0.0282}
+{"at": "2026-12-27T07:35:07", "role": "transcribe", "tag": "第231页", "model": "sonnet", "key": "e176bde694d45b15", "ok": true, "attempt": 0, "sec": 11.8, "in": 3988, "out": 1513, "usd": 0.03108}
+{"at": "2026-12-27T07:35:08", "role": "transcribe", "tag": "第232页", "model": "sonnet", "key": "ac51f554800c2c20", "ok": true, "attempt": 0, "sec": 11.2, "in": 3988, "out": 1430, "usd": 0.03025}
+{"at": "2026-12-27T07:35:11", "role": "transcribe", "tag": "第233页", "model": "sonnet", "key": "ac6a35a4f8319b2c", "ok": true, "attempt": 0, "sec": 14.5, "in": 3988, "out": 1724, "usd": 0.03319}
+{"at": "2026-12-27T07:35:13", "role": "transcribe", "tag": "第234页", "model": "sonnet", "key": "b2b838450c6e102b", "ok": true, "attempt": 0, "sec": 11.0, "in": 3988, "out": 1369, "usd": 0.02964}
+{"at": "2026-12-27T07:35:15", "role": "transcribe", "tag": "第235页", "model": "sonnet", "key": "889c907d490133bb", "ok": true, "attempt": 0, "sec": 11.5, "in": 3988, "out": 1278, "usd": 0.02873}
+{"at": "2026-12-27T07:35:16", "role": "transcribe", "tag": "第237页", "model": "sonnet", "key": "73f8b3b5b264fe29", "ok": true, "attempt": 0, "sec": 9.7, "in": 3988, "out": 1080, "usd": 0.02675}
+{"at": "2026-12-27T07:35:16", "role": "transcribe", "tag": "第236页", "model": "sonnet", "key": "dbe0348ee95cc3cb", "ok": true, "attempt": 0, "sec": 10.7, "in": 3988, "out": 1200, "usd": 0.02795}
+{"at": "2026-12-27T07:35:18", "role": "transcribe", "tag": "第186页", "model": "sonnet", "key": "c6ef354b2cad9656", "ok": false, "sec": 7.6}
+{"at": "2026-12-27T07:35:18", "role": "transcribe", "tag": "第239页", "model": "sonnet", "key": "b94342257bda6f9b", "ok": true, "attempt": 0, "sec": 10.4, "in": 3988, "out": 1167, "usd": 0.02762}
+{"at": "2026-12-27T07:35:20", "role": "transcribe", "tag": "第238页", "model": "sonnet", "key": "97876fa623a51a0d", "ok": true, "attempt": 0, "sec": 12.5, "in": 3988, "out": 1418, "usd": 0.03013}
+{"at": "2026-12-27T07:35:23", "role": "transcribe", "tag": "第241页", "model": "sonnet", "key": "0ae427cb0810d374", "ok": true, "attempt": 0, "sec": 9.8, "in": 3988, "out": 927, "usd": 0.02522}
+{"at": "2026-12-27T07:35:23", "role": "transcribe", "tag": "第240页", "model": "sonnet", "key": "428a326857937bf5", "ok": true, "attempt": 0, "sec": 11.3, "in": 3988, "out": 1254, "usd": 0.02849}
+{"at": "2026-12-27T07:35:27", "role": "transcribe", "tag": "第245页", "model": "sonnet", "key": "65291bafcf75b0cc", "ok": true, "attempt": 0, "sec": 8.9, "in": 3988, "out": 794, "usd": 0.02389}
+{"at": "2026-12-27T07:35:28", "role": "transcribe", "tag": "第243页", "model": "sonnet", "key": "7b758e3af7c5bc3b", "ok": true, "attempt": 0, "sec": 12.0, "in": 3988, "out": 1416, "usd": 0.03011}
+{"at": "2026-12-27T07:35:29", "role": "transcribe", "tag": "第246页", "model": "sonnet", "key": "4320342585c8052b", "ok": true, "attempt": 0, "sec": 9.9, "in": 3988, "out": 1170, "usd": 0.02765}
+{"at": "2026-12-27T07:35:29", "role": "transcribe", "tag": "第242页", "model": "sonnet", "key": "9e028dc307604243", "ok": true, "attempt": 0, "sec": 13.8, "in": 3988, "out": 1433, "usd": 0.03028}
+{"at": "2026-12-27T07:35:32", "role": "transcribe", "tag": "第247页", "model": "sonnet", "key": "1ad16ab486ee2696", "ok": true, "attempt": 0, "sec": 11.2, "in": 3988, "out": 1299, "usd": 0.02894}
+{"at": "2026-12-27T07:35:32", "role": "transcribe", "tag": "第244页", "model": "sonnet", "key": "f790d3fb27e24742", "ok": true, "attempt": 0, "sec": 15.4, "in": 3988, "out": 1820, "usd": 0.03415}
+{"at": "2026-12-27T07:35:35", "role": "transcribe", "tag": "第248页", "model": "sonnet", "key": "d4ed3ae757f32fe2", "ok": true, "attempt": 0, "sec": 11.4, "in": 3988, "out": 1310, "usd": 0.02905}
+{"at": "2026-12-27T07:35:35", "role": "transcribe", "tag": "第249页", "model": "sonnet", "key": "63d53c120b3120ff", "ok": true, "attempt": 0, "sec": 11.3, "in": 3988, "out": 1250, "usd": 0.02845}
+{"at": "2026-12-27T07:35:36", "role": "transcribe", "tag": "第252页", "model": "sonnet", "key": "74f753fb0533d0bd", "ok": true, "attempt": 0, "sec": 7.7, "in": 3988, "out": 515, "usd": 0.0211}
+{"at": "2026-12-27T07:35:38", "role": "transcribe", "tag": "第253页", "model": "sonnet", "key": "0589a2cf20fdf3c9", "ok": true, "attempt": 0, "sec": 8.9, "in": 3988, "out": 546, "usd": 0.02141}
+{"at": "2026-12-27T07:35:38", "role": "transcribe", "tag": "第250页", "model": "sonnet", "key": "651efb3cfa0cf6f6", "ok": true, "attempt": 0, "sec": 11.2, "in": 3988, "out": 1320, "usd": 0.01634}
+{"at": "2026-12-27T07:35:39", "role": "transcribe", "tag": "第251页", "model": "sonnet", "key": "e3e94a3836e434b5", "ok": true, "attempt": 0, "sec": 10.3, "in": 3988, "out": 1215, "usd": 0.0281}
+{"at": "2026-12-27T07:35:42", "role": "transcribe", "tag": "第255页", "model": "sonnet", "key": "2877b378213afb12", "ok": true, "attempt": 0, "sec": 9.3, "in": 3988, "out": 850, "usd": 0.02445}
+{"at": "2026-12-27T07:35:45", "role": "transcribe", "tag": "第257页", "model": "sonnet", "key": "086c8706814ae758", "ok": true, "attempt": 0, "sec": 9.6, "in": 3988, "out": 1034, "usd": 0.02629}
+{"at": "2026-12-27T07:35:45", "role": "transcribe", "tag": "第254页", "model": "sonnet", "key": "fdf46a6e38a6f007", "ok": true, "attempt": 0, "sec": 12.5, "in": 3988, "out": 1621, "usd": 0.03216}
+{"at": "2026-12-27T07:35:47", "role": "transcribe", "tag": "第256页", "model": "sonnet", "key": "aa6c85bf87514761", "ok": true, "attempt": 0, "sec": 12.1, "in": 3988, "out": 1214, "usd": 0.02809}
+{"at": "2026-12-27T07:35:48", "role": "transcribe", "tag": "第258页", "model": "sonnet", "key": "d7f8b982854e5b6b", "ok": true, "attempt": 0, "sec": 11.1, "in": 3988, "out": 1135, "usd": 0.0273}
+{"at": "2026-12-27T07:35:49", "role": "transcribe", "tag": "第259页", "model": "sonnet", "key": "d37d234e9ed99d54", "ok": true, "attempt": 0, "sec": 10.5, "in": 3988, "out": 1082, "usd": 0.02677}
+{"at": "2026-12-27T07:35:50", "role": "transcribe", "tag": "第260页", "model": "sonnet", "key": "947c7c7487cca8e5", "ok": true, "attempt": 0, "sec": 10.8, "in": 3988, "out": 1130, "usd": 0.02725}
+{"at": "2026-12-27T07:35:50", "role": "transcribe", "tag": "第261页", "model": "sonnet", "key": "39da1995b12fa422", "ok": true, "attempt": 0, "sec": 10.4, "in": 3988, "out": 1368, "usd": 0.02963}
+{"at": "2026-12-27T07:35:54", "role": "transcribe", "tag": "第262页", "model": "sonnet", "key": "26f61192e5eab2f8", "ok": true, "attempt": 0, "sec": 12.1, "in": 3988, "out": 1542, "usd": 0.03137}
+{"at": "2026-12-27T07:35:55", "role": "transcribe", "tag": "第263页", "model": "sonnet", "key": "2decde4a81193431", "ok": true, "attempt": 0, "sec": 9.7, "in": 3988, "out": 1093, "usd": 0.02688}
+{"at": "2026-12-27T07:35:57", "role": "transcribe", "tag": "第264页", "model": "sonnet", "key": "abe2e7c3836cee55", "ok": true, "attempt": 0, "sec": 11.5, "in": 3988, "out": 1371, "usd": 0.02966}
+{"at": "2026-12-27T07:35:59", "role": "transcribe", "tag": "第265页", "model": "sonnet", "key": "84a6de258cc20090", "ok": true, "attempt": 0, "sec": 11.6, "in": 3988, "out": 1244, "usd": 0.02839}
+{"at": "2026-12-27T07:35:59", "role": "transcribe", "tag": "第268页", "model": "sonnet", "key": "0c9c02cf63ee3c2b", "ok": true, "attempt": 0, "sec": 9.5, "in": 3988, "out": 862, "usd": 0.02457}
+{"at": "2026-12-27T07:36:00", "role": "transcribe", "tag": "第267页", "model": "sonnet", "key": "a131985213df1599", "ok": true, "attempt": 0, "sec": 10.5, "in": 3988, "out": 1409, "usd": 0.03004}
+{"at": "2026-12-27T07:36:00", "role": "transcribe", "tag": "第266页", "model": "sonnet", "key": "da4f4ad90159d18e", "ok": true, "attempt": 0, "sec": 11.9, "in": 3988, "out": 1525, "usd": 0.0312}
+{"at": "2026-12-27T07:36:01", "role": "transcribe", "tag": "第269页", "model": "sonnet", "key": "7d023a6b95743d06", "ok": true, "attempt": 0, "sec": 10.5, "in": 3988, "out": 1169, "usd": 0.02764}
+{"at": "2026-12-27T07:36:06", "role": "transcribe", "tag": "第270页", "model": "sonnet", "key": "a2b95d2ec381f54d", "ok": true, "attempt": 0, "sec": 11.8, "in": 3988, "out": 1369, "usd": 0.02964}
+{"at": "2026-12-27T07:36:08", "role": "transcribe", "tag": "第271页", "model": "sonnet", "key": "8cf3d7dc6399e5b1", "ok": true, "attempt": 0, "sec": 12.8, "in": 3988, "out": 1320, "usd": 0.02915}
+{"at": "2026-12-27T07:36:08", "role": "transcribe", "tag": "第272页", "model": "sonnet", "key": "04f08a8b6c40656f", "ok": true, "attempt": 0, "sec": 11.3, "in": 3988, "out": 1405, "usd": 0.03}
+{"at": "2026-12-27T07:36:10", "role": "transcribe", "tag": "第274页", "model": "sonnet", "key": "6a50f5ffc5159474", "ok": true, "attempt": 0, "sec": 10.6, "in": 3988, "out": 1304, "usd": 0.02899}
+{"at": "2026-12-27T07:36:10", "role": "transcribe", "tag": "第273页", "model": "sonnet", "key": "67599254a205eee6", "ok": true, "attempt": 0, "sec": 11.3, "in": 3988, "out": 1234, "usd": 0.02829}
+{"at": "2026-12-27T07:36:12", "role": "transcribe", "tag": "第277页", "model": "sonnet", "key": "88723d3bf51b92a0", "ok": true, "attempt": 0, "sec": 11.3, "in": 3988, "out": 1273, "usd": 0.02868}
+{"at": "2026-12-27T07:36:13", "role": "transcribe", "tag": "第275页", "model": "sonnet", "key": "57bf464a851e05cd", "ok": true, "attempt": 0, "sec": 12.3, "in": 3988, "out": 1635, "usd": 0.0323}
+{"at": "2026-12-27T07:36:13", "role": "transcribe", "tag": "第276页", "model": "sonnet", "key": "2e0ddf6437f0e154", "ok": true, "attempt": 0, "sec": 12.9, "in": 3988, "out": 1489, "usd": 0.03084}
+{"at": "2026-12-27T07:36:18", "role": "transcribe", "tag": "第279页", "model": "sonnet", "key": "4d4aee151bdab484", "ok": true, "attempt": 0, "sec": 9.7, "in": 3988, "out": 1036, "usd": 0.02631}
+{"at": "2026-12-27T07:36:18", "role": "transcribe", "tag": "第278页", "model": "sonnet", "key": "54e9ec30be86a3fd", "ok": true, "attempt": 0, "sec": 11.3, "in": 3988, "out": 1042, "usd": 0.02637}
+{"at": "2026-12-27T07:36:21", "role": "transcribe", "tag": "第280页", "model": "sonnet", "key": "470fcfe07eb147e5", "ok": true, "attempt": 0, "sec": 12.1, "in": 3988, "out": 920, "usd": 0.02515}
+{"at": "2026-12-27T07:36:21", "role": "transcribe", "tag": "第281页", "model": "sonnet", "key": "03980899c306530a", "ok": true, "attempt": 0, "sec": 10.2, "in": 3988, "out": 1201, "usd": 0.02796}
+{"at": "2026-12-27T07:36:22", "role": "transcribe", "tag": "第282页", "model": "sonnet", "key": "71b924c3da1f38e1", "ok": true, "attempt": 0, "sec": 10.9, "in": 3988, "out": 1399, "usd": 0.02994}
+{"at": "2026-12-27T07:36:23", "role": "transcribe", "tag": "第285页", "model": "sonnet", "key": "4b83d58c05196d4e", "ok": true, "attempt": 0, "sec": 9.1, "in": 3988, "out": 982, "usd": 0.02577}
+{"at": "2026-12-27T07:36:24", "role": "transcribe", "tag": "第283页", "model": "sonnet", "key": "78b39ed8ae8c0db0", "ok": true, "attempt": 0, "sec": 11.3, "in": 3988, "out": 1367, "usd": 0.02962}
+{"at": "2026-12-27T07:36:25", "role": "transcribe", "tag": "第284页", "model": "sonnet", "key": "78cda25d24ac8bf2", "ok": true, "attempt": 0, "sec": 11.5, "in": 3988, "out": 1319, "usd": 0.02914}
+{"at": "2026-12-27T07:36:30", "role": "transcribe", "tag": "第287页", "model": "sonnet", "key": "517b91b02bc76c76", "ok": true, "attempt": 0, "sec": 11.3, "in": 3988, "out": 1319, "usd": 0.02914}
+{"at": "2026-12-27T07:36:30", "role": "transcribe", "tag": "第286页", "model": "sonnet", "key": "2a9d2087b9282675", "ok": true, "attempt": 0, "sec": 11.9, "in": 3988, "out": 1495, "usd": 0.0309}
+{"at": "2026-12-27T07:36:30", "role": "transcribe", "tag": "第289页", "model": "sonnet", "key": "6ba700cbe719358a", "ok": true, "attempt": 0, "sec": 9.2, "in": 3988, "out": 880, "usd": 0.02475}
+{"at": "2026-12-27T07:36:32", "role": "transcribe", "tag": "第288页", "model": "sonnet", "key": "0e4ccf451a7ab604", "ok": true, "attempt": 0, "sec": 10.7, "in": 3988, "out": 895, "usd": 0.0249}
+{"at": "2026-12-27T07:36:34", "role": "transcribe", "tag": "第290页", "model": "sonnet", "key": "8e300519e599e46e", "ok": true, "attempt": 0, "sec": 11.7, "in": 3988, "out": 1358, "usd": 0.02953}
+{"at": "2026-12-27T07:36:35", "role": "transcribe", "tag": "第293页", "model": "sonnet", "key": "aee0dbedfc7e2db7", "ok": true, "attempt": 0, "sec": 9.8, "in": 3988, "out": 1125, "usd": 0.0272}
+{"at": "2026-12-27T07:36:37", "role": "transcribe", "tag": "第292页", "model": "sonnet", "key": "1ffaf99cb4f04f7c", "ok": true, "attempt": 0, "sec": 12.5, "in": 3988, "out": 1296, "usd": 0.02891}
+{"at": "2026-12-27T07:36:37", "role": "transcribe", "tag": "第291页", "model": "sonnet", "key": "4b89c1d868116921", "ok": true, "attempt": 0, "sec": 14.4, "in": 3988, "out": 1719, "usd": 0.03314}
+{"at": "2026-12-27T07:36:40", "role": "transcribe", "tag": "第297页", "model": "sonnet", "key": "fc0f21a3de8ce93d", "ok": true, "attempt": 0, "sec": 8.1, "in": 3988, "out": 538, "usd": 0.02133}
+{"at": "2026-12-27T07:36:41", "role": "transcribe", "tag": "第294页", "model": "sonnet", "key": "4090b5cd3c8aae18", "ok": true, "attempt": 0, "sec": 11.5, "in": 3988, "out": 1097, "usd": 0.02692}
+{"at": "2026-12-27T07:36:42", "role": "transcribe", "tag": "第296页", "model": "sonnet", "key": "2a90a10ea7ca8fa6", "ok": true, "attempt": 0, "sec": 11.8, "in": 3988, "out": 1448, "usd": 0.03043}
+{"at": "2026-12-27T07:36:43", "role": "transcribe", "tag": "第295页", "model": "sonnet", "key": "489e21e627864376", "ok": true, "attempt": 0, "sec": 12.9, "in": 3988, "out": 1694, "usd": 0.03289}
+{"at": "2026-12-27T07:36:44", "role": "transcribe", "tag": "第298页", "model": "sonnet", "key": "0efd63a0804ecb72", "ok": true, "attempt": 0, "sec": 10.1, "in": 3988, "out": 1153, "usd": 0.02748}
+{"at": "2026-12-27T07:36:46", "role": "transcribe", "tag": "第299页", "model": "sonnet", "key": "cb6b302f44d48fdc", "ok": true, "attempt": 0, "sec": 11.0, "in": 3988, "out": 1470, "usd": 0.03065}
+{"at": "2026-12-27T07:36:49", "role": "transcribe", "tag": "第300页", "model": "sonnet", "key": "20bd665dfc5c1b32", "ok": true, "attempt": 0, "sec": 11.7, "in": 3988, "out": 1214, "usd": 0.02809}
+{"at": "2026-12-27T07:36:49", "role": "transcribe", "tag": "第302页", "model": "sonnet", "key": "1ef2a5f4544db144", "ok": true, "attempt": 0, "sec": 9.3, "in": 3988, "out": 854, "usd": 0.02449}
+{"at": "2026-12-27T07:36:51", "role": "transcribe", "tag": "第301页", "model": "sonnet", "key": "c3732155dadc7856", "ok": true, "attempt": 0, "sec": 13.4, "in": 3988, "out": 1673, "usd": 0.03268}
+{"at": "2026-12-27T07:36:54", "role": "transcribe", "tag": "第304页", "model": "sonnet", "key": "0efb37a177b42034", "ok": true, "attempt": 0, "sec": 10.7, "in": 3988, "out": 1366, "usd": 0.02961}
+{"at": "2026-12-27T07:36:54", "role": "transcribe", "tag": "第303页", "model": "sonnet", "key": "9eb391993361393d", "ok": true, "attempt": 0, "sec": 12.3, "in": 3988, "out": 1262, "usd": 0.02857}
+{"at": "2026-12-27T07:36:54", "role": "transcribe", "tag": "第305页", "model": "sonnet", "key": "697f64928f83f376", "ok": true, "attempt": 0, "sec": 10.8, "in": 3988, "out": 1345, "usd": 0.0294}
+{"at": "2026-12-27T07:36:57", "role": "transcribe", "tag": "第306页", "model": "sonnet", "key": "6ca5bbe66d4f5358", "ok": true, "attempt": 0, "sec": 13.0, "in": 3988, "out": 1303, "usd": 0.02898}
+{"at": "2026-12-27T07:37:00", "role": "transcribe", "tag": "第309页", "model": "sonnet", "key": "73b20a880fa9ddd4", "ok": true, "attempt": 0, "sec": 10.0, "in": 3988, "out": 1143, "usd": 0.02738}
+{"at": "2026-12-27T07:37:00", "role": "transcribe", "tag": "第307页", "model": "sonnet", "key": "2dfd824ee50e2311", "ok": true, "attempt": 0, "sec": 13.4, "in": 3988, "out": 1679, "usd": 0.03274}
+{"at": "2026-12-27T07:37:00", "role": "transcribe", "tag": "第308页", "model": "sonnet", "key": "da190a3c8424c64a", "ok": true, "attempt": 0, "sec": 11.2, "in": 3988, "out": 1112, "usd": 0.02707}
+{"at": "2026-12-27T07:37:01", "role": "transcribe", "tag": "第313页", "model": "sonnet", "key": "c51fb57d910227da", "ok": true, "attempt": 0, "sec": 6.9, "in": 3988, "out": 362, "usd": 0.01957}
+{"at": "2026-12-27T07:37:03", "role": "transcribe", "tag": "第310页", "model": "sonnet", "key": "045a0103804e1752", "ok": true, "attempt": 0, "sec": 12.2, "in": 3988, "out": 1280, "usd": 0.02875}
+{"at": "2026-12-27T07:37:06", "role": "transcribe", "tag": "第311页", "model": "sonnet", "key": "81f8fe4eb0f31c63", "ok": true, "attempt": 0, "sec": 11.6, "in": 3988, "out": 1443, "usd": 0.03038}
+{"at": "2026-12-27T07:37:06", "role": "transcribe", "tag": "第312页", "model": "sonnet", "key": "b43ad4b6e1d07281", "ok": true, "attempt": 0, "sec": 11.4, "in": 3988, "out": 1206, "usd": 0.02801}
+{"at": "2026-12-27T07:37:09", "role": "transcribe", "tag": "第314页", "model": "sonnet", "key": "19e3fa64ff763113", "ok": true, "attempt": 0, "sec": 11.5, "in": 3988, "out": 1340, "usd": 0.02935}
+{"at": "2026-12-27T07:37:10", "role": "transcribe", "tag": "第316页", "model": "sonnet", "key": "23653d88e65414d8", "ok": true, "attempt": 0, "sec": 9.3, "in": 3988, "out": 1061, "usd": 0.02656}
+{"at": "2026-12-27T07:37:10", "role": "transcribe", "tag": "第317页", "model": "sonnet", "key": "db6a15d600aaeacb", "ok": true, "attempt": 0, "sec": 9.2, "in": 3988, "out": 1035, "usd": 0.0263}
+{"at": "2026-12-27T07:37:13", "role": "transcribe", "tag": "第318页", "model": "sonnet", "key": "bf5ab94126345804", "ok": true, "attempt": 0, "sec": 10.9, "in": 3988, "out": 1271, "usd": 0.02866}
+{"at": "2026-12-27T07:37:13", "role": "transcribe", "tag": "第319页", "model": "sonnet", "key": "9e09238ca64e8b97", "ok": true, "attempt": 0, "sec": 9.5, "in": 3988, "out": 898, "usd": 0.02493}
+{"at": "2026-12-27T07:37:15", "role": "transcribe", "tag": "第315页", "model": "sonnet", "key": "e4213da2c9c87ae6", "ok": true, "attempt": 0, "sec": 15.0, "in": 3988, "out": 1717, "usd": 0.03312}
+{"at": "2026-12-27T07:37:16", "role": "transcribe", "tag": "第321页", "model": "sonnet", "key": "0a0909c9f6c33c89", "ok": true, "attempt": 0, "sec": 10.3, "in": 3988, "out": 1207, "usd": 0.02802}
+{"at": "2026-12-27T07:37:18", "role": "transcribe", "tag": "第320页", "model": "sonnet", "key": "218d6536683ac58b", "ok": true, "attempt": 0, "sec": 11.8, "in": 3988, "out": 1167, "usd": 0.02762}
+{"at": "2026-12-27T07:37:19", "role": "transcribe", "tag": "第322页", "model": "sonnet", "key": "d0c6a756b9f8f867", "ok": true, "attempt": 0, "sec": 9.7, "in": 3988, "out": 1265, "usd": 0.0286}
+{"at": "2026-12-27T07:37:20", "role": "transcribe", "tag": "第324页", "model": "sonnet", "key": "ef22428b7443427b", "ok": true, "attempt": 0, "sec": 9.6, "in": 3988, "out": 929, "usd": 0.02524}
+{"at": "2026-12-27T07:37:21", "role": "transcribe", "tag": "第323页", "model": "sonnet", "key": "c942b76a4770bc31", "ok": true, "attempt": 0, "sec": 11.1, "in": 3988, "out": 1337, "usd": 0.02932}
+{"at": "2026-12-27T07:37:23", "role": "transcribe", "tag": "第325页", "model": "sonnet", "key": "ff3280e84bb5fc86", "ok": true, "attempt": 0, "sec": 9.8, "in": 3988, "out": 851, "usd": 0.02446}
+{"at": "2026-12-27T07:37:25", "role": "transcribe", "tag": "第326页", "model": "sonnet", "key": "7f9c2d0f9e4d58ca", "ok": true, "attempt": 0, "sec": 11.2, "in": 3988, "out": 1287, "usd": 0.02882}
+{"at": "2026-12-27T07:37:26", "role": "transcribe", "tag": "第331页", "model": "sonnet", "key": "1a399c54a8e49cbd", "ok": true, "attempt": 0, "sec": 5.8, "in": 3988, "out": 274, "usd": 0.01869}
+{"at": "2026-12-27T07:37:27", "role": "transcribe", "tag": "第327页", "model": "sonnet", "key": "e07c1e3ca858b0b9", "ok": true, "attempt": 0, "sec": 12.1, "in": 3988, "out": 1216, "usd": 0.02811}
+{"at": "2026-12-27T07:37:27", "role": "transcribe", "tag": "第328页", "model": "sonnet", "key": "057ac48ded5ee55a", "ok": true, "attempt": 0, "sec": 10.8, "in": 3988, "out": 1358, "usd": 0.02953}
+{"at": "2026-12-27T07:37:28", "role": "transcribe", "tag": "第332页", "model": "sonnet", "key": "beeadd6f68d9d838", "ok": true, "attempt": 0, "sec": 6.6, "in": 3988, "out": 539, "usd": 0.02134}
+{"at": "2026-12-27T07:37:29", "role": "transcribe", "tag": "第329页", "model": "sonnet", "key": "4270e14a58aefec3", "ok": true, "attempt": 0, "sec": 10.5, "in": 3988, "out": 1226, "usd": 0.02821}
+{"at": "2026-12-27T07:37:31", "role": "transcribe", "tag": "第333页", "model": "sonnet", "key": "7c9fb0b6c271751d", "ok": true, "attempt": 0, "sec": 8.1, "in": 3988, "out": 675, "usd": 0.0227}
+{"at": "2026-12-27T07:37:33", "role": "transcribe", "tag": "第335页", "model": "sonnet", "key": "6eb97368b6f6a51d", "ok": true, "attempt": 0, "sec": 6.8, "in": 3988, "out": 603, "usd": 0.02198}
+{"at": "2026-12-27T07:37:33", "role": "transcribe", "tag": "第334页", "model": "sonnet", "key": "ba78a525b8c7f16e", "ok": true, "attempt": 0, "sec": 7.6, "in": 3988, "out": 640, "usd": 0.02235}
+{"at": "2026-12-27T07:37:34", "role": "transcribe", "tag": "第338页", "model": "sonnet", "key": "cae687ae5da4b223", "ok": true, "attempt": 0, "sec": 6.3, "in": 3988, "out": 429, "usd": 0.02024}
+{"at": "2026-12-27T07:37:34", "role": "transcribe", "tag": "第336页", "model": "sonnet", "key": "cedc4856d6832297", "ok": true, "attempt": 0, "sec": 6.8, "in": 3988, "out": 566, "usd": 0.02161}
+{"at": "2026-12-27T07:37:35", "role": "transcribe", "tag": "第337页", "model": "sonnet", "key": "cc3009572938acf6", "ok": true, "attempt": 0, "sec": 7.3, "in": 3988, "out": 652, "usd": 0.02247}
+{"at": "2026-12-27T07:37:36", "role": "transcribe", "tag": "第330页", "model": "sonnet", "key": "11ea4210a83e47c8", "ok": true, "attempt": 0, "sec": 16.7, "in": 3988, "out": 2198, "usd": 0.03793}
+{"at": "2026-12-27T07:37:40", "role": "transcribe", "tag": "第339页", "model": "sonnet", "key": "11e29b75164c55cb", "ok": true, "attempt": 0, "sec": 11.3, "in": 3988, "out": 1372, "usd": 0.02967}
+{"at": "2026-12-27T07:37:42", "role": "transcribe", "tag": "第344页", "model": "sonnet", "key": "3fdfdbc4539de649", "ok": true, "attempt": 0, "sec": 7.5, "in": 3988, "out": 794, "usd": 0.02389}
+{"at": "2026-12-27T07:37:43", "role": "transcribe", "tag": "第340页", "model": "sonnet", "key": "101d04a0a57142e0", "ok": true, "attempt": 0, "sec": 11.5, "in": 3988, "out": 1594, "usd": 0.03189}
+{"at": "2026-12-27T07:37:44", "role": "transcribe", "tag": "第345页", "model": "sonnet", "key": "37ecaedec6c369ad", "ok": true, "attempt": 0, "sec": 8.5, "in": 3988, "out": 692, "usd": 0.02287}
+{"at": "2026-12-27T07:37:44", "role": "transcribe", "tag": "第342页", "model": "sonnet", "key": "7e9b4f8581a0aa42", "ok": true, "attempt": 0, "sec": 11.5, "in": 3988, "out": 1394, "usd": 0.02989}
+{"at": "2026-12-27T07:37:46", "role": "transcribe", "tag": "第341页", "model": "sonnet", "key": "8609ca348935a855", "ok": true, "attempt": 0, "sec": 13.6, "in": 3988, "out": 1693, "usd": 0.03288}
+{"at": "2026-12-27T07:37:47", "role": "transcribe", "tag": "第346页", "model": "sonnet", "key": "2d97937c77c9e062", "ok": true, "attempt": 0, "sec": 9.8, "in": 3988, "out": 1163, "usd": 0.02758}
+{"at": "2026-12-27T07:37:47", "role": "transcribe", "tag": "第343页", "model": "sonnet", "key": "040ca2b97488663a", "ok": true, "attempt": 0, "sec": 12.6, "in": 3988, "out": 1194, "usd": 0.02789}
+{"at": "2026-12-27T07:37:47", "role": "transcribe", "tag": "第347页", "model": "sonnet", "key": "bd288092fbc477c4", "ok": true, "attempt": 0, "sec": 6.3, "in": 3988, "out": 497, "usd": 0.02092}
+{"at": "2026-12-27T08:57:34", "role": "transcribe", "tag": "第186页", "model": "sonnet", "key": "c6ef354b2cad9656", "ok": false, "sec": 8.0}
+{"at": "2026-12-27T08:57:46", "role": "transcribe", "tag": "第186页", "model": "sonnet", "key": "c6ef354b2cad9656", "ok": false, "sec": 7.1}
+{"at": "2026-12-27T08:58:09", "role": "transcribe", "tag": "第186页", "model": "sonnet", "key": "c6ef354b2cad9656", "ok": false, "sec": 7.5}
+{"at": "2026-12-27T08:58:53", "role": "transcribe", "tag": "第186页", "model": "sonnet", "key": "c6ef354b2cad9656", "ok": false, "sec": 7.8}
+{"at": "2026-12-27T08:59:05", "role": "transcribe", "tag": "第186页", "model": "sonnet", "key": "c6ef354b2cad9656", "ok": false, "sec": 7.6}
+{"at": "2026-12-27T08:59:28", "role": "transcribe", "tag": "第186页", "model": "sonnet", "key": "c6ef354b2cad9656", "ok": false, "sec": 7.7}
+{"at": "2026-12-27T09:00:21", "role": "transcribe", "tag": "第186页", "model": "sonnet", "key": "c6ef354b2cad9656", "ok": false, "sec": 7.7}
+{"at": "2026-12-27T09:09:06", "role": "plan", "tag": "模块划分", "model": "opus", "key": "2895abcccced255c", "ok": true, "attempt": 0, "sec": 45.6, "in": 10927, "out": 5864, "usd": 0.20469}
+{"at": "2026-12-27T09:10:08", "role": "plan", "tag": "模块划分", "model": "opus", "key": "69252ca526dadd3e", "ok": true, "attempt": 0, "sec": 47.0, "in": 11054, "out": 5926, "usd": 0.20694}
+{"at": "2026-12-27T09:11:01", "role": "verify", "tag": "抽取 m31.1", "model": "sonnet", "key": "07c5ff830d90ec0b", "ok": true, "attempt": 0, "sec": 43.0, "in": 10871, "out": 7227, "usd": 0.11575}
+{"at": "2026-12-27T09:11:04", "role": "verify", "tag": "抽取 m14.1", "model": "sonnet", "key": "fe3740f94a1c7393", "ok": true, "attempt": 0, "sec": 46.1, "in": 10133, "out": 7661, "usd": 0.11714}
+{"at": "2026-12-27T09:11:17", "role": "extract", "tag": "抽取 m31.1", "model": "opus", "key": "fb8f5f46c42e3588", "ok": true, "attempt": 0, "sec": 58.7, "in": 10865, "out": 7890, "usd": 0.24471}
+{"at": "2026-12-27T09:11:39", "role": "extract", "tag": "抽取 m14.1", "model": "opus", "key": "400cdb694303f71a", "ok": true, "attempt": 0, "sec": 81.3, "in": 10127, "out": 11230, "usd": 0.30561}
+{"at": "2026-12-27T09:14:08", "role": "extract", "tag": "抽取 m06.1", "model": "opus", "key": "11edf519cae35a84", "ok": true, "attempt": 0, "sec": 74.5, "in": 10263, "out": 10173, "usd": 0.28556}
+{"at": "2026-12-27T09:14:15", "role": "extract", "tag": "抽取 m07.1", "model": "opus", "key": "c86bde943e199946", "ok": true, "attempt": 0, "sec": 81.6, "in": 14202, "out": 11400, "usd": 0.34161}
+{"at": "2026-12-27T09:14:17", "role": "extract", "tag": "抽取 m05.1", "model": "opus", "key": "5f889376dbb08d77", "ok": true, "attempt": 0, "sec": 82.9, "in": 14398, "out": 11823, "usd": 0.35164}
+{"at": "2026-12-27T09:14:25", "role": "extract", "tag": "抽取 m08.1", "model": "opus", "key": "b35880a0c65a5262", "ok": true, "attempt": 0, "sec": 91.2, "in": 14632, "out": 12959, "usd": 0.37623}
+{"at": "2026-12-27T09:14:33", "role": "extract", "tag": "抽取 m01.1", "model": "opus", "key": "36135ac75f87e8bf", "ok": true, "attempt": 0, "sec": 98.9, "in": 15011, "out": 14110, "usd": 0.40228}
+{"at": "2026-12-27T09:14:34", "role": "extract", "tag": "抽取 m02.1", "model": "opus", "key": "9685c2426220af93", "ok": true, "attempt": 0, "sec": 100.5, "in": 12435, "out": 14427, "usd": 0.38801}
+{"at": "2026-12-27T09:14:36", "role": "extract", "tag": "抽取 m04.1", "model": "opus", "key": "233df8bd07e83ddc", "ok": true, "attempt": 0, "sec": 102.1, "in": 13043, "out": 14009, "usd": 0.38452}
+{"at": "2026-12-27T09:14:38", "role": "extract", "tag": "抽取 m03.1", "model": "opus", "key": "1b59f795027c03d5", "ok": true, "attempt": 0, "sec": 104.3, "in": 14713, "out": 14930, "usd": 0.4163}
+{"at": "2026-12-27T09:15:12", "role": "extract", "tag": "抽取 m11.1", "model": "opus", "key": "c9fa6c620e221d0d", "ok": true, "attempt": 0, "sec": 55.0, "in": 8689, "out": 7315, "usd": 0.2158}
+{"at": "2026-12-27T09:15:18", "role": "extract", "tag": "抽取 m10.1", "model": "opus", "key": "c26c4c5ea6de96af", "ok": true, "attempt": 0, "sec": 63.1, "in": 11779, "out": 8047, "usd": 0.25516}
+{"at": "2026-12-27T09:15:35", "role": "extract", "tag": "抽取 m09.1", "model": "opus", "key": "a3abbd0f4257f68e", "ok": true, "attempt": 0, "sec": 86.6, "in": 13404, "out": 12189, "usd": 0.351}
+{"at": "2026-12-27T09:15:37", "role": "extract", "tag": "抽取 m15.1", "model": "opus", "key": "2b2a22b8405e45a9", "ok": true, "attempt": 0, "sec": 62.6, "in": 10273, "out": 8321, "usd": 0.2486}
+{"at": "2026-12-27T09:15:42", "role": "extract", "tag": "抽取 m12.1", "model": "opus", "key": "e3d0226cfd73824b", "ok": true, "attempt": 0, "sec": 77.1, "in": 12060, "out": 10876, "usd": 0.31399}
+{"at": "2026-12-27T09:16:11", "role": "extract", "tag": "抽取 m13.1", "model": "opus", "key": "fbe08f4b3ee7c930", "ok": true, "attempt": 0, "sec": 98.0, "in": 17820, "out": 13686, "usd": 0.41627}
+{"at": "2026-12-27T09:16:15", "role": "extract", "tag": "抽取 m17.1", "model": "opus", "key": "62fc28a89c290000", "ok": true, "attempt": 0, "sec": 97.5, "in": 12106, "out": 13864, "usd": 0.37412}
+{"at": "2026-12-27T09:16:26", "role": "extract", "tag": "抽取 m16.1", "model": "opus", "key": "fb92a14878963c85", "ok": true, "attempt": 0, "sec": 109.9, "in": 16479, "out": 16107, "usd": 0.45396}
+{"at": "2026-12-27T09:16:32", "role": "extract", "tag": "抽取 m19.1", "model": "opus", "key": "f3c9042e819c9f2d", "ok": true, "attempt": 0, "sec": 73.0, "in": 10932, "out": 10160, "usd": 0.29065}
+{"at": "2026-12-27T09:16:44", "role": "extract", "tag": "抽取 m20.1", "model": "opus", "key": "743308bdd59dde09", "ok": true, "attempt": 0, "sec": 68.8, "in": 11559, "out": 9780, "usd": 0.28806}
+{"at": "2026-12-27T09:16:49", "role": "extract", "tag": "抽取 m22.1", "model": "opus", "key": "c7d75a623d3171d8", "ok": true, "attempt": 0, "sec": 66.8, "in": 12690, "out": 9327, "usd": 0.28805}
+{"at": "2026-12-27T09:16:56", "role": "extract", "tag": "抽取 m18.1", "model": "opus", "key": "e0b4481110675a94", "ok": true, "attempt": 0, "sec": 104.4, "in": 14712, "out": 15039, "usd": 0.41847}
+{"at": "2026-12-27T09:17:17", "role": "extract", "tag": "抽取 m21.1", "model": "opus", "key": "868f822c572dbd31", "ok": true, "attempt": 0, "sec": 99.7, "in": 10199, "out": 14395, "usd": 0.36948}
+{"at": "2026-12-27T09:17:20", "role": "extract", "tag": "抽取 m23.1", "model": "opus", "key": "f5506d08124e86e4", "ok": true, "attempt": 0, "sec": 69.6, "in": 11167, "out": 9194, "usd": 0.27321}
+{"at": "2026-12-27T09:17:28", "role": "extract", "tag": "抽取 m24.1", "model": "opus", "key": "7753236e11d7722f", "ok": true, "attempt": 0, "sec": 72.8, "in": 12187, "out": 10082, "usd": 0.29913}
+{"at": "2026-12-27T09:17:31", "role": "extract", "tag": "抽取 m26.1", "model": "opus", "key": "59165bb508b481bb", "ok": true, "attempt": 0, "sec": 59.3, "in": 12124, "out": 7877, "usd": 0.25452}
+{"at": "2026-12-27T09:17:51", "role": "extract", "tag": "抽取 m27.1", "model": "opus", "key": "25eefa760571aa7d", "ok": true, "attempt": 0, "sec": 66.9, "in": 10033, "out": 9249, "usd": 0.26524}
+{"at": "2026-12-27T09:17:59", "role": "extract", "tag": "抽取 m28.1", "model": "opus", "key": "302715f32950ce3d", "ok": true, "attempt": 0, "sec": 70.4, "in": 12850, "out": 9727, "usd": 0.29733}
+{"at": "2026-12-27T09:18:07", "role": "extract", "tag": "抽取 m29.1", "model": "opus", "key": "4641b21aa24da5d6", "ok": true, "attempt": 0, "sec": 71.1, "in": 12519, "out": 9706, "usd": 0.29426}
+{"at": "2026-12-27T09:18:10", "role": "extract", "tag": "抽取 m25.1", "model": "opus", "key": "42b24b5b2695e54b", "ok": true, "attempt": 0, "sec": 103.9, "in": 15380, "out": 14567, "usd": 0.41437}
+{"at": "2026-12-27T09:18:16", "role": "extract", "tag": "抽取 m34.1", "model": "opus", "key": "6009e9f6744b32b8", "ok": true, "attempt": 0, "sec": 44.7, "in": 8708, "out": 5677, "usd": 0.1832}
+{"at": "2026-12-27T09:18:45", "role": "extract", "tag": "抽取 m33.1", "model": "opus", "key": "0cf9d95d0a8d96c7", "ok": true, "attempt": 0, "sec": 76.7, "in": 12897, "out": 10662, "usd": 0.31641}
+{"at": "2026-12-27T09:18:47", "role": "extract", "tag": "抽取 m30.1", "model": "opus", "key": "2cc87c5a21836aa4", "ok": true, "attempt": 0, "sec": 90.5, "in": 14119, "out": 12822, "usd": 0.36938}
+{"at": "2026-12-27T09:18:58", "role": "extract", "tag": "抽取 m35.1", "model": "opus", "key": "22daba375af08081", "ok": true, "attempt": 0, "sec": 67.9, "in": 11754, "out": 9271, "usd": 0.27944}
+{"at": "2026-12-27T09:19:01", "role": "extract", "tag": "抽取 m32.1", "model": "opus", "key": "09245b3462646614", "ok": true, "attempt": 0, "sec": 100.5, "in": 17887, "out": 14056, "usd": 0.42421}
+{"at": "2026-12-27T09:19:04", "role": "extract", "tag": "抽取 m38.1", "model": "opus", "key": "53f4bf616b380274", "ok": true, "attempt": 0, "sec": 53.8, "in": 9218, "out": 7061, "usd": 0.21496}
+{"at": "2026-12-27T09:19:14", "role": "extract", "tag": "抽取 m39.1", "model": "opus", "key": "aaed81caebcc42ba", "ok": true, "attempt": 0, "sec": 57.9, "in": 10217, "out": 7711, "usd": 0.23595}
+{"at": "2026-12-27T09:19:24", "role": "extract", "tag": "抽取 m37.1", "model": "opus", "key": "ca1c3ac14b1fade9", "ok": true, "attempt": 0, "sec": 76.5, "in": 15103, "out": 10702, "usd": 0.33486}
+{"at": "2026-12-27T09:19:33", "role": "extract", "tag": "抽取 m36.1", "model": "opus", "key": "37de3dc99d277bc8", "ok": true, "attempt": 0, "sec": 94.1, "in": 11740, "out": 13559, "usd": 0.36509}
+{"at": "2026-12-27T09:19:46", "role": "extract", "tag": "抽取 m41.1", "model": "opus", "key": "58d18173571e38ce", "ok": true, "attempt": 0, "sec": 59.1, "in": 9098, "out": 7900, "usd": 0.23078}
+{"at": "2026-12-27T09:20:00", "role": "extract", "tag": "抽取 m43.1", "model": "opus", "key": "a057ff09cf94bad9", "ok": true, "attempt": 0, "sec": 59.1, "in": 11334, "out": 7487, "usd": 0.2404}
+{"at": "2026-12-27T09:20:03", "role": "extract", "tag": "抽取 m40.1", "model": "opus", "key": "2ecba4c64a831f66", "ok": true, "attempt": 0, "sec": 77.6, "in": 10574, "out": 10873, "usd": 0.30204}
+{"at": "2026-12-27T09:20:48", "role": "extract", "tag": "抽取 m44.1", "model": "opus", "key": "e73c192a3589fc2c", "ok": true, "attempt": 0, "sec": 104.6, "in": 12103, "out": 15389, "usd": 0.4046}
+{"at": "2026-12-27T09:20:49", "role": "extract", "tag": "抽取 m42.1", "model": "opus", "key": "dee8bd4e226c954f", "ok": true, "attempt": 0, "sec": 110.7, "in": 12385, "out": 15591, "usd": 0.41089}
+{"at": "2026-12-27T09:21:05", "role": "extract", "tag": "抽取 m45.1", "model": "opus", "key": "53f8b8427952eea8", "ok": true, "attempt": 0, "sec": 111.9, "in": 13469, "out": 16460, "usd": 0.43694}
+{"at": "2026-12-27T09:21:16", "role": "audit", "tag": "查漏 m07", "model": "opus", "key": "8949662691968185", "ok": true, "attempt": 0, "sec": 10.4, "in": 14146, "out": 571, "usd": 0.12458}
+{"at": "2026-12-27T09:21:18", "role": "audit", "tag": "查漏 m04", "model": "opus", "key": "e4a17d98eba69a95", "ok": true, "attempt": 0, "sec": 12.8, "in": 13637, "out": 1059, "usd": 0.13027}
+{"at": "2026-12-27T09:21:18", "role": "audit", "tag": "查漏 m05", "model": "opus", "key": "6c97fef233e9aadd", "ok": true, "attempt": 0, "sec": 12.9, "in": 14460, "out": 933, "usd": 0.13433}
+{"at": "2026-12-27T09:21:21", "role": "audit", "tag": "查漏 m03", "model": "opus", "key": "fe860441a3d80c71", "ok": true, "attempt": 0, "sec": 15.3, "in": 15545, "out": 1233, "usd": 0.14901}
+{"at": "2026-12-27T09:21:26", "role": "audit", "tag": "查漏 m08", "model": "opus", "key": "3fa00e8a73d53b89", "ok": true, "attempt": 0, "sec": 20.2, "in": 15363, "out": 1992, "usd": 0.16274}
+{"at": "2026-12-27T09:21:26", "role": "audit", "tag": "查漏 m02", "model": "opus", "key": "8bc9d9f7a8d6f202", "ok": true, "attempt": 0, "sec": 20.8, "in": 14081, "out": 1806, "usd": 0.14876}
+{"at": "2026-12-27T09:21:29", "role": "audit", "tag": "查漏 m11", "model": "opus", "key": "13769f17ffaef787", "ok": true, "attempt": 0, "sec": 10.4, "in": 8317, "out": 716, "usd": 0.08085}
+{"at": "2026-12-27T09:21:29", "role": "audit", "tag": "查漏 m06", "model": "opus", "key": "e3c1d4d124a03afc", "ok": true, "attempt": 0, "sec": 23.9, "in": 10022, "out": 2519, "usd": 0.13055}
+{"at": "2026-12-27T09:21:30", "role": "audit", "tag": "查漏 m10", "model": "opus", "key": "4bca33bd6efae80b", "ok": true, "attempt": 0, "sec": 11.5, "in": 11253, "out": 784, "usd": 0.1057}
+{"at": "2026-12-27T09:21:30", "role": "audit", "tag": "查漏 m01", "model": "opus", "key": "c72b8c7e37a99449", "ok": true, "attempt": 0, "sec": 24.5, "in": 15453, "out": 2457, "usd": 0.17276}
+{"at": "2026-12-27T09:21:31", "role": "audit", "tag": "查漏 m12", "model": "opus", "key": "197f01e76f7c2f2c", "ok": true, "attempt": 0, "sec": 10.6, "in": 12409, "out": 762, "usd": 0.1145}
+{"at": "2026-12-27T09:21:37", "role": "audit", "tag": "查漏 m14", "model": "opus", "key": "b6589db223cd62a2", "ok": true, "attempt": 0, "sec": 10.6, "in": 10239, "out": 714, "usd": 0.09618}
+{"at": "2026-12-27T09:21:38", "role": "audit", "tag": "查漏 m15", "model": "opus", "key": "b2b99779576343e4", "ok": true, "attempt": 0, "sec": 8.9, "in": 9723, "out": 490, "usd": 0.08758}
+{"at": "2026-12-27T09:21:41", "role": "audit", "tag": "查漏 m18", "model": "opus", "key": "27c02ffe7e132391", "ok": true, "attempt": 0, "sec": 10.8, "in": 15637, "out": 629, "usd": 0.13767}
+{"at": "2026-12-27T09:21:41", "role": "audit", "tag": "查漏 m19", "model": "opus", "key": "5dc9477fedece485", "ok": true, "attempt": 0, "sec": 9.8, "in": 10815, "out": 653, "usd": 0.09957}
+{"at": "2026-12-27T09:21:41", "role": "audit", "tag": "查漏 m09", "model": "opus", "key": "ad899d1cfb81abab", "ok": true, "attempt": 0, "sec": 25.3, "in": 14033, "out": 2841, "usd": 0.16908}
+{"at": "2026-12-27T09:21:43", "role": "audit", "tag": "查漏 m17", "model": "opus", "key": "bfa0d013a087dd8b", "ok": true, "attempt": 0, "sec": 12.9, "in": 12410, "out": 875, "usd": 0.11677}
+{"at": "2026-12-27T09:21:44", "role": "audit", "tag": "查漏 m13", "model": "opus", "key": "294f01dd6d82e63c", "ok": true, "attempt": 0, "sec": 17.9, "in": 18676, "out": 1519, "usd": 0.17978}
+{"at": "2026-12-27T09:21:47", "role": "audit", "tag": "查漏 m20", "model": "opus", "key": "71b1537fdc6b60bb", "ok": true, "attempt": 0, "sec": 10.2, "in": 11432, "out": 598, "usd": 0.10341}
+{"at": "2026-12-27T09:21:47", "role": "audit", "tag": "查漏 m16", "model": "opus", "key": "8006aef4779fb9fa", "ok": true, "attempt": 0, "sec": 17.8, "in": 17701, "out": 1615, "usd": 0.1739}
+{"at": "2026-12-27T09:21:49", "role": "audit", "tag": "查漏 m24", "model": "opus", "key": "fe95d1114c9258bd", "ok": true, "attempt": 0, "sec": 8.2, "in": 11598, "out": 476, "usd": 0.1023}
+{"at": "2026-12-27T09:21:50", "role": "audit", "tag": "查漏 m26", "model": "opus", "key": "c27179b00658f90b", "ok": true, "attempt": 0, "sec": 6.2, "in": 11457, "out": 422, "usd": 0.10009}
+{"at": "2026-12-27T09:21:50", "role": "audit", "tag": "查漏 m23", "model": "opus", "key": "cae06ac5c7003f92", "ok": true, "attempt": 0, "sec": 9.1, "in": 10917, "out": 627, "usd": 0.09987}
+{"at": "2026-12-27T09:21:53", "role": "audit", "tag": "查漏 m25", "model": "opus", "key": "ae76d213fb57fb86", "ok": true, "attempt": 0, "sec": 10.3, "in": 15604, "out": 774, "usd": 0.1403}
+{"at": "2026-12-27T09:21:53", "role": "audit", "tag": "查漏 m21", "model": "opus", "key": "dbd8292066557fb4", "ok": true, "attempt": 0, "sec": 15.4, "in": 10785, "out": 1151, "usd": 0.10929}
+{"at": "2026-12-27T09:21:58", "role": "audit", "tag": "查漏 m31", "model": "opus", "key": "fd9370a2c10009ec", "ok": true, "attempt": 0, "sec": 8.0, "in": 10122, "out": 534, "usd": 0.09165}
+{"at": "2026-12-27T09:21:59", "role": "audit", "tag": "查漏 m29", "model": "opus", "key": "bc7cc280af370013", "ok": true, "attempt": 0, "sec": 9.9, "in": 12397, "out": 735, "usd": 0.11387}
+{"at": "2026-12-27T09:22:00", "role": "audit", "tag": "查漏 m22", "model": "opus", "key": "54acb7d438591629", "ok": true, "attempt": 0, "sec": 19.1, "in": 12684, "out": 1867, "usd": 0.1388}
+{"at": "2026-12-27T09:22:03", "role": "audit", "tag": "查漏 m27", "model": "opus", "key": "ad67f9a680fdca45", "ok": true, "attempt": 0, "sec": 16.1, "in": 9521, "out": 1363, "usd": 0.10342}
+{"at": "2026-12-27T09:22:04", "role": "audit", "tag": "查漏 m30", "model": "opus", "key": "235e11c251609712", "ok": true, "attempt": 0, "sec": 14.6, "in": 13794, "out": 1156, "usd": 0.13346}
+{"at": "2026-12-27T09:22:05", "role": "audit", "tag": "查漏 m33", "model": "opus", "key": "b663ecf7070d668c", "ok": true, "attempt": 0, "sec": 11.7, "in": 12644, "out": 722, "usd": 0.11558}
+{"at": "2026-12-27T09:22:05", "role": "audit", "tag": "查漏 m28", "model": "opus", "key": "be8412bd8295a047", "ok": true, "attempt": 0, "sec": 17.9, "in": 12970, "out": 1744, "usd": 0.13863}
+{"at": "2026-12-27T09:22:07", "role": "audit", "tag": "查漏 m34", "model": "opus", "key": "eb7e72f5f312f558", "ok": true, "attempt": 0, "sec": 8.4, "in": 7994, "out": 575, "usd": 0.07544}
+{"at": "2026-12-27T09:22:09", "role": "audit", "tag": "查漏 m36", "model": "opus", "key": "cb5edffc61dea05f", "ok": true, "attempt": 0, "sec": 9.3, "in": 12028, "out": 699, "usd": 0.1102}
+{"at": "2026-12-27T09:22:12", "role": "audit", "tag": "查漏 m40", "model": "opus", "key": "ff7506787416c7e3", "ok": true, "attempt": 0, "sec": 6.7, "in": 10206, "out": 414, "usd": 0.08992}
+{"at": "2026-12-27T09:22:12", "role": "audit", "tag": "查漏 m32", "model": "opus", "key": "438a2404c213a116", "ok": true, "attempt": 0, "sec": 19.5, "in": 18363, "out": 2075, "usd": 0.1884}
+{"at": "2026-12-27T09:22:14", "role": "audit", "tag": "查漏 m37", "model": "opus", "key": "066d82114a87f62e", "ok": true, "attempt": 0, "sec": 10.5, "in": 15034, "out": 834, "usd": 0.13694}
+{"at": "2026-12-27T09:22:14", "role": "audit", "tag": "查漏 m38", "model": "opus", "key": "2906cfa7d222bea1", "ok": true, "attempt": 0, "sec": 9.3, "in": 8297, "out": 726, "usd": 0.08089}
+{"at": "2026-12-27T09:22:16", "role": "audit", "tag": "查漏 m35", "model": "opus", "key": "95becbb68b6cc111", "ok": true, "attempt": 0, "sec": 16.4, "in": 11147, "out": 1542, "usd": 0.12001}
+{"at": "2026-12-27T09:22:16", "role": "audit", "tag": "查漏 m41", "model": "opus", "key": "635765d0b68dac53", "ok": true, "attempt": 0, "sec": 9.7, "in": 8240, "out": 541, "usd": 0.07673}
+{"at": "2026-12-27T09:22:17", "role": "audit", "tag": "查漏 m39", "model": "opus", "key": "14deb2f6203b68cc", "ok": true, "attempt": 0, "sec": 12.0, "in": 9466, "out": 821, "usd": 0.09214}
+{"at": "2026-12-27T09:22:24", "role": "audit", "tag": "查漏 m43", "model": "opus", "key": "e5f0186ad46ba331", "ok": true, "attempt": 0, "sec": 12.7, "in": 11127, "out": 1024, "usd": 0.10949}
+{"at": "2026-12-27T09:22:25", "role": "audit", "tag": "查漏 m45", "model": "opus", "key": "42f6c178a0100064", "ok": true, "attempt": 0, "sec": 11.2, "in": 14331, "out": 823, "usd": 0.1311}
+{"at": "2026-12-27T09:22:25", "role": "audit", "tag": "查漏 m42", "model": "opus", "key": "12f5817fc03e2ea4", "ok": true, "attempt": 0, "sec": 16.4, "in": 13080, "out": 1259, "usd": 0.12981}
+{"at": "2026-12-27T09:22:29", "role": "audit", "tag": "查漏 m44", "model": "opus", "key": "53233a936e533619", "ok": true, "attempt": 0, "sec": 16.6, "in": 13001, "out": 1400, "usd": 0.132}
+{"at": "2026-12-27T09:22:47", "role": "resolve", "tag": "别名排查", "model": "opus", "key": "cd4797a3ee5d3575", "ok": true, "attempt": 0, "sec": 14.8, "in": 25287, "out": 1452, "usd": 0.23133}
+{"at": "2026-12-27T09:22:59", "role": "resolve", "tag": "消歧", "model": "opus", "key": "d5d525138f47a721", "ok": true, "attempt": 0, "sec": 12.0, "in": 7597, "out": 1219, "usd": 0.08515}
+{"at": "2026-12-27T09:22:59", "role": "resolve", "tag": "消歧", "model": "opus", "key": "a3ced1e8daeb5fc7", "ok": true, "attempt": 0, "sec": 12.1, "in": 7808, "out": 1200, "usd": 0.08646}
+{"at": "2026-12-27T09:22:59", "role": "resolve", "tag": "消歧", "model": "opus", "key": "ca6074f516ead9f3", "ok": true, "attempt": 0, "sec": 12.4, "in": 6471, "out": 1234, "usd": 0.07644}
+{"at": "2026-12-27T09:22:59", "role": "resolve", "tag": "消歧", "model": "opus", "key": "afb4b0e15617ae02", "ok": true, "attempt": 0, "sec": 12.6, "in": 6555, "out": 1160, "usd": 0.07563}
+{"at": "2026-12-27T09:23:00", "role": "resolve", "tag": "消歧", "model": "opus", "key": "bc1cf6b6472ff6af", "ok": true, "attempt": 0, "sec": 12.9, "in": 7271, "out": 1224, "usd": 0.08264}
+{"at": "2026-12-27T09:23:00", "role": "resolve", "tag": "消歧", "model": "opus", "key": "8fc49794fb2506f8", "ok": true, "attempt": 0, "sec": 13.4, "in": 6751, "out": 1217, "usd": 0.07834}
+{"at": "2026-12-27T09:23:04", "role": "resolve", "tag": "消歧", "model": "opus", "key": "dfa5b37ffc6fab7f", "ok": true, "attempt": 0, "sec": 17.6, "in": 6500, "out": 1700, "usd": 0.08599}
+{"at": "2026-12-27T09:23:09", "role": "resolve", "tag": "消歧", "model": "opus", "key": "06986241475807e8", "ok": true, "attempt": 0, "sec": 22.1, "in": 6287, "out": 1878, "usd": 0.08785}
+{"at": "2026-12-27T09:24:05", "role": "relate", "tag": "关系 m06", "model": "opus", "key": "57511b2b2356bd1c", "ok": true, "attempt": 0, "sec": 55.3, "in": 18413, "out": 6563, "usd": 0.27856}
+{"at": "2026-12-27T09:24:12", "role": "relate", "tag": "关系 m07", "model": "opus", "key": "7ac8e5207d256fab", "ok": true, "attempt": 0, "sec": 62.6, "in": 19169, "out": 7383, "usd": 0.301}
+{"at": "2026-12-27T09:24:12", "role": "relate", "tag": "关系 m08", "model": "opus", "key": "0a6886912c61b660", "ok": true, "attempt": 0, "sec": 62.8, "in": 18282, "out": 7651, "usd": 0.29927}
+{"at": "2026-12-27T09:24:20", "role": "relate", "tag": "关系 m02", "model": "opus", "key": "e941fbf56f5f51e2", "ok": true, "attempt": 0, "sec": 70.2, "in": 20691, "out": 8401, "usd": 0.33354}
+{"at": "2026-12-27T09:24:30", "role": "relate", "tag": "关系 m05", "model": "opus", "key": "a0edc3c39827a471", "ok": true, "attempt": 0, "sec": 80.9, "in": 18746, "out": 9615, "usd": 0.34226}
+{"at": "2026-12-27T09:24:39", "role": "relate", "tag": "关系 m10", "model": "opus", "key": "f26be316fd97ed35", "ok": true, "attempt": 0, "sec": 26.4, "in": 16563, "out": 2732, "usd": 0.18714}
+{"at": "2026-12-27T09:24:45", "role": "relate", "tag": "关系 m04", "model": "opus", "key": "b54bc75050c75d20", "ok": true, "attempt": 0, "sec": 95.2, "in": 21374, "out": 12034, "usd": 0.41166}
+{"at": "2026-12-27T09:24:49", "role": "relate", "tag": "关系 m01", "model": "opus", "key": "6b460dc78f97cc27", "ok": true, "attempt": 0, "sec": 99.9, "in": 24853, "out": 12667, "usd": 0.45216}
+{"at": "2026-12-27T09:24:58", "role": "relate", "tag": "关系 m03", "model": "opus", "key": "61d5653cd879c782", "ok": true, "attempt": 0, "sec": 108.4, "in": 22578, "out": 13729, "usd": 0.4552}
+{"at": "2026-12-27T09:25:02", "role": "relate", "tag": "关系 m11", "model": "opus", "key": "09f9bf24713e3e3a", "ok": true, "attempt": 0, "sec": 49.9, "in": 16845, "out": 5676, "usd": 0.24827}
+{"at": "2026-12-27T09:25:10", "role": "relate", "tag": "关系 m09", "model": "opus", "key": "d40abf604729163c", "ok": true, "attempt": 0, "sec": 64.9, "in": 19651, "out": 7842, "usd": 0.31404}
+{"at": "2026-12-27T09:25:20", "role": "relate", "tag": "关系 m13", "model": "opus", "key": "3406a266a80310a2", "ok": true, "attempt": 0, "sec": 49.9, "in": 17108, "out": 5756, "usd": 0.25198}
+{"at": "2026-12-27T09:25:22", "role": "relate", "tag": "关系 m12", "model": "opus", "key": "c0c0b660924d1c3c", "ok": true, "attempt": 0, "sec": 62.5, "in": 18753, "out": 7459, "usd": 0.2992}
+{"at": "2026-12-27T09:25:28", "role": "relate", "tag": "关系 m07", "model": "opus", "key": "f5c56ffbddd4eb38", "ok": true, "attempt": 0, "sec": 58.1, "in": 19144, "out": 6859, "usd": 0.29032}
+{"at": "2026-12-27T09:25:34", "role": "relate", "tag": "关系 m15", "model": "opus", "key": "470d676ad982ba00", "ok": true, "attempt": 0, "sec": 48.8, "in": 17758, "out": 5822, "usd": 0.2585}
+{"at": "2026-12-27T09:25:34", "role": "relate", "tag": "关系 m08", "model": "opus", "key": "c63f4100849fa68f", "ok": true, "attempt": 0, "sec": 64.3, "in": 18257, "out": 7703, "usd": 0.30011}
+{"at": "2026-12-27T09:25:36", "role": "relate", "tag": "关系 m06", "model": "opus", "key": "3d8002b5444c29f7", "ok": true, "attempt": 0, "sec": 65.6, "in": 18388, "out": 8050, "usd": 0.3081}
+{"at": "2026-12-27T09:25:42", "role": "relate", "tag": "关系 m14", "model": "opus", "key": "370a6c29944aca60", "ok": true, "attempt": 0, "sec": 63.8, "in": 19401, "out": 7668, "usd": 0.30856}
+{"at": "2026-12-27T09:25:47", "role": "relate", "tag": "关系 m05", "model": "opus", "key": "6b8543c94c16c71f", "ok": true, "attempt": 0, "sec": 77.0, "in": 18721, "out": 9085, "usd": 0.33146}
+{"at": "2026-12-27T09:25:53", "role": "relate", "tag": "关系 m02", "model": "opus", "key": "a04459eab8e622f3", "ok": true, "attempt": 0, "sec": 83.2, "in": 20666, "out": 10190, "usd": 0.36912}
+{"at": "2026-12-27T09:25:59", "role": "relate", "tag": "关系 m04", "model": "opus", "key": "812c2c128f69de69", "ok": true, "attempt": 0, "sec": 88.8, "in": 21349, "out": 11168, "usd": 0.39414}
+{"at": "2026-12-27T09:26:01", "role": "relate", "tag": "关系 m19", "model": "opus", "key": "fa1f5909036407e1", "ok": true, "attempt": 0, "sec": 51.2, "in": 18446, "out": 6126, "usd": 0.27008}
+{"at": "2026-12-27T09:26:02", "role": "relate", "tag": "关系 m10", "model": "opus", "key": "d8d6abcef43b5f7a", "ok": true, "attempt": 0, "sec": 27.4, "in": 16538, "out": 2979, "usd": 0.19188}
+{"at": "2026-12-27T09:26:06", "role": "relate", "tag": "关系 m18", "model": "opus", "key": "35e5852bf8bd7fe0", "ok": true, "attempt": 0, "sec": 64.2, "in": 18456, "out": 7514, "usd": 0.29792}
+{"at": "2026-12-27T09:26:09", "role": "relate", "tag": "关系 m03", "model": "opus", "key": "0b4c0c643e818f1e", "ok": true, "attempt": 0, "sec": 99.0, "in": 22553, "out": 12773, "usd": 0.43588}
+{"at": "2026-12-27T09:26:14", "role": "relate", "tag": "关系 m20", "model": "opus", "key": "7143a2ba35052115", "ok": true, "attempt": 0, "sec": 53.5, "in": 17346, "out": 6326, "usd": 0.26528}
+{"at": "2026-12-27T09:26:14", "role": "relate", "tag": "关系 m01", "model": "opus", "key": "b696569f25769083", "ok": true, "attempt": 0, "sec": 104.1, "in": 25279, "out": 13723, "usd": 0.47668}
+{"at": "2026-12-27T09:26:20", "role": "relate", "tag": "关系 m17", "model": "opus", "key": "beaa58ac8e393038", "ok": true, "attempt": 0, "sec": 81.9, "in": 18762, "out": 10271, "usd": 0.35551}
+{"at": "2026-12-27T09:26:28", "role": "relate", "tag": "关系 m11", "model": "opus", "key": "ca916d68259c271e", "ok": true, "attempt": 0, "sec": 52.3, "in": 16820, "out": 5899, "usd": 0.25253}
+{"at": "2026-12-27T09:26:32", "role": "relate", "tag": "关系 m09", "model": "opus", "key": "b899962b437b5e35", "ok": true, "attempt": 0, "sec": 63.5, "in": 19626, "out": 7799, "usd": 0.31298}
+{"at": "2026-12-27T09:26:41", "role": "relate", "tag": "关系 m13", "model": "opus", "key": "5911045fb7c76528", "ok": true, "attempt": 0, "sec": 47.4, "in": 17083, "out": 5521, "usd": 0.24708}
+{"at": "2026-12-27T09:26:47", "role": "relate", "tag": "关系 m22", "model": "opus", "key": "f1b7677ecd399773", "ok": true, "attempt": 0, "sec": 73.0, "in": 18102, "out": 8896, "usd": 0.32273}
+{"at": "2026-12-27T09:26:47", "role": "relate", "tag": "关系 m12", "model": "opus", "key": "f381970f3e924e99", "ok": true, "attempt": 0, "sec": 60.1, "in": 18728, "out": 7703, "usd": 0.30388}
+{"at": "2026-12-27T09:26:47", "role": "relate", "tag": "关系 m24", "model": "opus", "key": "7b4a1e2eb52e3bca", "ok": true, "attempt": 0, "sec": 46.3, "in": 17199, "out": 5443, "usd": 0.24644}
+{"at": "2026-12-27T09:26:50", "role": "relate", "tag": "关系 m26", "model": "opus", "key": "a7180689982de4fe", "ok": true, "attempt": 0, "sec": 35.8, "in": 16501, "out": 3977, "usd": 0.21154}
+{"at": "2026-12-27T09:26:58", "role": "relate", "tag": "关系 m15", "model": "opus", "key": "94d3db4c1e641c87", "ok": true, "attempt": 0, "sec": 55.9, "in": 17733, "out": 6599, "usd": 0.27384}
+{"at": "2026-12-27T09:27:02", "role": "relate", "tag": "关系 m23", "model": "opus", "key": "697296b3e548fba2", "ok": true, "attempt": 0, "sec": 79.7, "in": 18900, "out": 9780, "usd": 0.34679}
+{"at": "2026-12-27T09:27:04", "role": "relate", "tag": "关系 m16", "model": "opus", "key": "fb0dff5dbdf52d97", "ok": true, "attempt": 0, "sec": 134.7, "in": 25600, "out": 17860, "usd": 0.56199}
+{"at": "2026-12-27T09:27:08", "role": "relate", "tag": "关系 m27", "model": "opus", "key": "de48c3b3be273678", "ok": true, "attempt": 0, "sec": 47.9, "in": 18991, "out": 5610, "usd": 0.26412}
+{"at": "2026-12-27T09:27:08", "role": "relate", "tag": "关系 m14", "model": "opus", "key": "3477c7168bce9f6f", "ok": true, "attempt": 0, "sec": 69.3, "in": 19376, "out": 8203, "usd": 0.31906}
+{"at": "2026-12-27T09:27:09", "role": "relate", "tag": "关系 m25", "model": "opus", "key": "12c6d50145d01442", "ok": true, "attempt": 0, "sec": 62.3, "in": 18534, "out": 7598, "usd": 0.30022}
+{"at": "2026-12-27T09:27:17", "role": "relate", "tag": "关系 m21", "model": "opus", "key": "80aeba909a497829", "ok": true, "attempt": 0, "sec": 115.0, "in": 25624, "out": 15366, "usd": 0.5123}
+{"at": "2026-12-27T09:27:28", "role": "relate", "tag": "关系 m19", "model": "opus", "key": "e116d3ba4532b603", "ok": true, "attempt": 0, "sec": 56.6, "in": 18421, "out": 6805, "usd": 0.28346}
+{"at": "2026-12-27T09:27:35", "role": "relate", "tag": "关系 m20", "model": "opus", "key": "078dc5f855e6ae69", "ok": true, "attempt": 0, "sec": 53.9, "in": 17321, "out": 6172, "usd": 0.262}
+{"at": "2026-12-27T09:27:35", "role": "relate", "tag": "关系 m18", "model": "opus", "key": "121f41b814b49caf", "ok": true, "attempt": 0, "sec": 67.1, "in": 18431, "out": 8414, "usd": 0.31572}
+{"at": "2026-12-27T09:27:42", "role": "relate", "tag": "关系 m29", "model": "opus", "key": "e7b87ace0c4d2782", "ok": true, "attempt": 0, "sec": 54.5, "in": 18024, "out": 6303, "usd": 0.27024}
+{"at": "2026-12-27T09:27:44", "role": "relate", "tag": "关系 m28", "model": "opus", "key": "34e0de421842f087", "ok": true, "attempt": 0, "sec": 57.1, "in": 17161, "out": 6663, "usd": 0.27054}
+{"at": "2026-12-27T09:27:47", "role": "relate", "tag": "关系 m17", "model": "opus", "key": "91f5df9b3b67db3f", "ok": true, "attempt": 0, "sec": 92.5, "in": 18751, "out": 11349, "usd": 0.37698}
+{"at": "2026-12-27T09:27:49", "role": "relate", "tag": "关系 m34", "model": "opus", "key": "6b9ff4db1f4ef950", "ok": true, "attempt": 0, "sec": 40.2, "in": 16659, "out": 4231, "usd": 0.21788}
+{"at": "2026-12-27T09:27:50", "role": "relate", "tag": "关系 m31", "model": "opus", "key": "40cf9aac1923e380", "ok": true, "attempt": 0, "sec": 47.5, "in": 17027, "out": 5479, "usd": 0.24579}
+{"at": "2026-12-27T09:28:04", "role": "relate", "tag": "关系 m33", "model": "opus", "key": "5c6da5cf1ee6495c", "ok": true, "attempt": 0, "sec": 56.0, "in": 17454, "out": 6444, "usd": 0.2685}
+{"at": "2026-12-27T09:28:05", "role": "relate", "tag": "关系 m16", "model": "opus", "key": "95ba0aa39bfa361e", "ok": true, "attempt": 0, "sec": 115.9, "in": 25971, "out": 15193, "usd": 0.51162}
+{"at": "2026-12-27T09:28:10", "role": "relate", "tag": "关系 m22", "model": "opus", "key": "c77a9401c822acd3", "ok": true, "attempt": 0, "sec": 72.1, "in": 18077, "out": 8896, "usd": 0.32253}
+{"at": "2026-12-27T09:28:11", "role": "relate", "tag": "关系 m26", "model": "opus", "key": "d660cc63b248aa82", "ok": true, "attempt": 0, "sec": 36.0, "in": 16476, "out": 3953, "usd": 0.21086}
+{"at": "2026-12-27T09:28:16", "role": "relate", "tag": "关系 m32", "model": "opus", "key": "db2c12ab5fb873ad", "ok": true, "attempt": 0, "sec": 71.7, "in": 19331, "out": 8816, "usd": 0.33096}
+{"at": "2026-12-27T09:28:16", "role": "relate", "tag": "关系 m30", "model": "opus", "key": "60185a29205b7e15", "ok": true, "attempt": 0, "sec": 86.7, "in": 20987, "out": 11537, "usd": 0.39863}
+{"at": "2026-12-27T09:28:17", "role": "relate", "tag": "关系 m41", "model": "opus", "key": "b6be279b0c08ca22", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:28:17", "role": "relate", "tag": "关系 m42", "model": "opus", "key": "bb43214d5689b133", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:28:18", "role": "relate", "tag": "关系 m24", "model": "opus", "key": "fd2d691bca9946c1", "ok": true, "attempt": 0, "sec": 49.5, "in": 17174, "out": 5732, "usd": 0.25202}
+{"at": "2026-12-27T09:28:18", "role": "relate", "tag": "关系 m23", "model": "opus", "key": "ce3730d17ddeffe4", "ok": true, "attempt": 0, "sec": 70.0, "in": 18875, "out": 8880, "usd": 0.32859}
+{"at": "2026-12-27T09:28:18", "role": "relate", "tag": "关系 m35", "model": "opus", "key": "78c830e6bd42ab15", "ok": true, "attempt": 0, "sec": 61.0, "in": 19655, "out": 7277, "usd": 0.30277}
+{"at": "2026-12-27T09:28:19", "role": "relate", "tag": "关系 m31", "model": "opus", "key": "f92e54293896f01b", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:28:19", "role": "relate", "tag": "关系 m32", "model": "opus", "key": "ce62c5a064de7b1c", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:28:19", "role": "relate", "tag": "关系 m43", "model": "opus", "key": "535d861649f790bc", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:28:23", "role": "relate", "tag": "关系 m41", "model": "opus", "key": "b6be279b0c08ca22", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:28:23", "role": "relate", "tag": "关系 m42", "model": "opus", "key": "bb43214d5689b133", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:28:25", "role": "relate", "tag": "关系 m31", "model": "opus", "key": "f92e54293896f01b", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:28:25", "role": "relate", "tag": "关系 m32", "model": "opus", "key": "ce62c5a064de7b1c", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:28:25", "role": "relate", "tag": "关系 m43", "model": "opus", "key": "535d861649f790bc", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:28:28", "role": "relate", "tag": "关系 m38", "model": "opus", "key": "68f038c233809d0b", "ok": true, "attempt": 0, "sec": 39.5, "in": 17204, "out": 4881, "usd": 0.23524}
+{"at": "2026-12-27T09:28:29", "role": "relate", "tag": "关系 m44", "model": "opus", "key": "b876f49239ef3d00", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:28:35", "role": "relate", "tag": "关系 m44", "model": "opus", "key": "b876f49239ef3d00", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:28:38", "role": "relate", "tag": "关系 m25", "model": "opus", "key": "1c9c14589f699dfc", "ok": true, "attempt": 0, "sec": 63.5, "in": 18509, "out": 8235, "usd": 0.31276}
+{"at": "2026-12-27T09:28:38", "role": "relate", "tag": "关系 m41", "model": "opus", "key": "b6be279b0c08ca22", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:28:39", "role": "relate", "tag": "关系 m33", "model": "opus", "key": "e2c24c19c1684f88", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:28:39", "role": "relate", "tag": "关系 m42", "model": "opus", "key": "bb43214d5689b133", "ok": false, "sec": 1.0}
+{"at": "2026-12-27T09:28:39", "role": "relate", "tag": "关系 m39", "model": "opus", "key": "1ebc20b719879ded", "ok": true, "attempt": 0, "sec": 49.6, "in": 17715, "out": 6321, "usd": 0.26813}
+{"at": "2026-12-27T09:28:40", "role": "relate", "tag": "关系 m45", "model": "opus", "key": "bdfe5659f651b510", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:28:40", "role": "relate", "tag": "关系 m21", "model": "opus", "key": "e63623f94cf9a7a3", "ok": true, "attempt": 0, "sec": 113.2, "in": 25599, "out": 15312, "usd": 0.51102}
+{"at": "2026-12-27T09:28:40", "role": "relate", "tag": "关系 m31", "model": "opus", "key": "f92e54293896f01b", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:28:41", "role": "relate", "tag": "关系 m32", "model": "opus", "key": "ce62c5a064de7b1c", "ok": false, "sec": 1.0}
+{"at": "2026-12-27T09:28:41", "role": "relate", "tag": "关系 m43", "model": "opus", "key": "535d861649f790bc", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:28:41", "role": "relate", "tag": "关系 m34", "model": "opus", "key": "d8c2d7e879168697", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:28:42", "role": "relate", "tag": "关系 m27", "model": "opus", "key": "4326a79efc63cfc0", "ok": true, "attempt": 0, "sec": 55.4, "in": 18966, "out": 7047, "usd": 0.29266}
+{"at": "2026-12-27T09:28:43", "role": "relate", "tag": "关系 m35", "model": "opus", "key": "7e66805d3fda4bcb", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:28:45", "role": "relate", "tag": "关系 m33", "model": "opus", "key": "e2c24c19c1684f88", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:28:46", "role": "relate", "tag": "关系 m45", "model": "opus", "key": "bdfe5659f651b510", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:28:47", "role": "relate", "tag": "关系 m34", "model": "opus", "key": "d8c2d7e879168697", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:28:47", "role": "relate", "tag": "关系 m36", "model": "opus", "key": "a0aecc007fb26150", "ok": true, "attempt": 0, "sec": 65.2, "in": 18233, "out": 8624, "usd": 0.31834}
+{"at": "2026-12-27T09:28:49", "role": "relate", "tag": "关系 m35", "model": "opus", "key": "7e66805d3fda4bcb", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:28:51", "role": "relate", "tag": "关系 m44", "model": "opus", "key": "b876f49239ef3d00", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:28:59", "role": "relate", "tag": "关系 m28", "model": "opus", "key": "2538021f9694b7ac", "ok": true, "attempt": 0, "sec": 54.4, "in": 17136, "out": 6621, "usd": 0.2695}
+{"at": "2026-12-27T09:29:00", "role": "relate", "tag": "关系 m36", "model": "opus", "key": "ab92bad02f9bf550", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:29:01", "role": "relate", "tag": "关系 m33", "model": "opus", "key": "e2c24c19c1684f88", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:29:01", "role": "relate", "tag": "关系 m37", "model": "opus", "key": "c852ad68b4518908", "ok": true, "attempt": 0, "sec": 77.2, "in": 20858, "out": 10217, "usd": 0.3712}
+{"at": "2026-12-27T09:29:02", "role": "relate", "tag": "关系 m45", "model": "opus", "key": "bdfe5659f651b510", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:29:03", "role": "relate", "tag": "关系 m34", "model": "opus", "key": "d8c2d7e879168697", "ok": false, "sec": 0.7}
+{"at": "2026-12-27T09:29:05", "role": "relate", "tag": "关系 m35", "model": "opus", "key": "7e66805d3fda4bcb", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:29:06", "role": "relate", "tag": "关系 m36", "model": "opus", "key": "ab92bad02f9bf550", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:29:07", "role": "relate", "tag": "关系 m29", "model": "opus", "key": "ba71cfdcf29b99ff", "ok": true, "attempt": 0, "sec": 57.3, "in": 17999, "out": 7119, "usd": 0.28636}
+{"at": "2026-12-27T09:29:08", "role": "relate", "tag": "关系 m37", "model": "opus", "key": "65e17d0d16b82388", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:29:11", "role": "relate", "tag": "关系 m40", "model": "opus", "key": "15dd0e3a248947e7", "ok": true, "attempt": 0, "sec": 67.6, "in": 19483, "out": 8520, "usd": 0.32626}
+{"at": "2026-12-27T09:29:14", "role": "relate", "tag": "关系 m37", "model": "opus", "key": "65e17d0d16b82388", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:29:22", "role": "relate", "tag": "关系 m36", "model": "opus", "key": "ab92bad02f9bf550", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:29:24", "role": "relate", "tag": "关系 m41", "model": "opus", "key": "b6be279b0c08ca22", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:29:25", "role": "relate", "tag": "关系 m42", "model": "opus", "key": "bb43214d5689b133", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:29:26", "role": "relate", "tag": "关系 m31", "model": "opus", "key": "f92e54293896f01b", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:29:27", "role": "relate", "tag": "关系 m32", "model": "opus", "key": "ce62c5a064de7b1c", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:29:27", "role": "relate", "tag": "关系 m43", "model": "opus", "key": "535d861649f790bc", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:29:27", "role": "relate", "tag": "关系 m38", "model": "opus", "key": "be5db87e486a443c", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:29:27", "role": "relate", "tag": "关系 m39", "model": "opus", "key": "868a0d72373f8560", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:29:30", "role": "relate", "tag": "关系 m37", "model": "opus", "key": "65e17d0d16b82388", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:29:33", "role": "relate", "tag": "关系 m38", "model": "opus", "key": "be5db87e486a443c", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:29:33", "role": "relate", "tag": "关系 m39", "model": "opus", "key": "868a0d72373f8560", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:29:37", "role": "relate", "tag": "关系 m44", "model": "opus", "key": "b876f49239ef3d00", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:29:46", "role": "relate", "tag": "关系 m33", "model": "opus", "key": "e2c24c19c1684f88", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:29:47", "role": "relate", "tag": "关系 m40", "model": "opus", "key": "4314b23288cc78f3", "ok": false, "sec": 1.1}
+{"at": "2026-12-27T09:29:48", "role": "relate", "tag": "关系 m45", "model": "opus", "key": "bdfe5659f651b510", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:29:49", "role": "relate", "tag": "关系 m34", "model": "opus", "key": "d8c2d7e879168697", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:29:49", "role": "relate", "tag": "关系 m38", "model": "opus", "key": "be5db87e486a443c", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:29:49", "role": "relate", "tag": "关系 m39", "model": "opus", "key": "868a0d72373f8560", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:29:49", "role": "relate", "tag": "关系 m41", "model": "opus", "key": "d5089bfb19c680b4", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:29:50", "role": "relate", "tag": "关系 m30", "model": "opus", "key": "b8ef83da2c70a67f", "ok": true, "attempt": 0, "sec": 99.0, "in": 20962, "out": 13002, "usd": 0.42773}
+{"at": "2026-12-27T09:29:50", "role": "relate", "tag": "关系 m35", "model": "opus", "key": "7e66805d3fda4bcb", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:29:51", "role": "relate", "tag": "关系 m42", "model": "opus", "key": "02ae01c892394e85", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:29:51", "role": "relate", "tag": "关系 m43", "model": "opus", "key": "88cf879999050088", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:29:53", "role": "relate", "tag": "关系 m40", "model": "opus", "key": "4314b23288cc78f3", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:29:55", "role": "relate", "tag": "关系 m41", "model": "opus", "key": "d5089bfb19c680b4", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:29:57", "role": "relate", "tag": "关系 m42", "model": "opus", "key": "02ae01c892394e85", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:29:57", "role": "relate", "tag": "关系 m43", "model": "opus", "key": "88cf879999050088", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:30:08", "role": "relate", "tag": "关系 m36", "model": "opus", "key": "ab92bad02f9bf550", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:30:09", "role": "relate", "tag": "关系 m44", "model": "opus", "key": "b1da9d3521ca02b4", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:30:09", "role": "relate", "tag": "关系 m40", "model": "opus", "key": "4314b23288cc78f3", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:30:11", "role": "relate", "tag": "关系 m41", "model": "opus", "key": "d5089bfb19c680b4", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:30:13", "role": "relate", "tag": "关系 m42", "model": "opus", "key": "02ae01c892394e85", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:30:13", "role": "relate", "tag": "关系 m43", "model": "opus", "key": "88cf879999050088", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:30:15", "role": "relate", "tag": "关系 m44", "model": "opus", "key": "b1da9d3521ca02b4", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:30:15", "role": "relate", "tag": "关系 m37", "model": "opus", "key": "65e17d0d16b82388", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:30:16", "role": "relate", "tag": "关系 m45", "model": "opus", "key": "e06a543bb661f768", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:30:22", "role": "relate", "tag": "关系 m45", "model": "opus", "key": "e06a543bb661f768", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:30:30", "role": "relate", "tag": "关系 m44", "model": "opus", "key": "b1da9d3521ca02b4", "ok": false, "sec": 1.0}
+{"at": "2026-12-27T09:30:35", "role": "relate", "tag": "关系 m38", "model": "opus", "key": "be5db87e486a443c", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:30:35", "role": "relate", "tag": "关系 m39", "model": "opus", "key": "868a0d72373f8560", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:30:38", "role": "relate", "tag": "关系 m45", "model": "opus", "key": "e06a543bb661f768", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:30:55", "role": "relate", "tag": "关系 m40", "model": "opus", "key": "4314b23288cc78f3", "ok": false, "sec": 1.0}
+{"at": "2026-12-27T09:30:57", "role": "relate", "tag": "关系 m41", "model": "opus", "key": "d5089bfb19c680b4", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:30:58", "role": "relate", "tag": "关系 m42", "model": "opus", "key": "02ae01c892394e85", "ok": false, "sec": 0.8}
+{"at": "2026-12-27T09:30:59", "role": "relate", "tag": "关系 m43", "model": "opus", "key": "88cf879999050088", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:31:16", "role": "relate", "tag": "关系 m44", "model": "opus", "key": "b1da9d3521ca02b4", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T09:31:24", "role": "relate", "tag": "关系 m45", "model": "opus", "key": "e06a543bb661f768", "ok": false, "sec": 0.9}
+{"at": "2026-12-27T22:29:09", "role": "relate", "tag": "关系 m34", "model": "opus", "key": "d8c2d7e879168697", "ok": true, "attempt": 0, "sec": 35.6, "in": 16634, "out": 3900, "usd": 0.21106}
+{"at": "2026-12-27T22:29:15", "role": "relate", "tag": "关系 m38", "model": "opus", "key": "be5db87e486a443c", "ok": true, "attempt": 0, "sec": 41.8, "in": 17179, "out": 4627, "usd": 0.22996}
+{"at": "2026-12-27T22:29:16", "role": "relate", "tag": "关系 m31", "model": "opus", "key": "f92e54293896f01b", "ok": true, "attempt": 0, "sec": 42.4, "in": 17002, "out": 4887, "usd": 0.23375}
+{"at": "2026-12-27T22:29:29", "role": "relate", "tag": "关系 m35", "model": "opus", "key": "7e66805d3fda4bcb", "ok": true, "attempt": 0, "sec": 55.5, "in": 19630, "out": 6840, "usd": 0.29383}
+{"at": "2026-12-27T22:29:29", "role": "relate", "tag": "关系 m33", "model": "opus", "key": "e2c24c19c1684f88", "ok": true, "attempt": 0, "sec": 55.8, "in": 17429, "out": 6536, "usd": 0.27014}
+{"at": "2026-12-27T22:29:43", "role": "relate", "tag": "关系 m37", "model": "opus", "key": "65e17d0d16b82388", "ok": true, "attempt": 0, "sec": 69.3, "in": 20833, "out": 8688, "usd": 0.34042}
+{"at": "2026-12-27T22:29:43", "role": "relate", "tag": "关系 m32", "model": "opus", "key": "ce62c5a064de7b1c", "ok": true, "attempt": 0, "sec": 69.5, "in": 19306, "out": 8743, "usd": 0.3293}
+{"at": "2026-12-27T22:29:54", "role": "relate", "tag": "关系 m36", "model": "opus", "key": "ab92bad02f9bf550", "ok": true, "attempt": 0, "sec": 80.7, "in": 18208, "out": 9686, "usd": 0.33938}
+{"at": "2026-12-27T22:29:57", "role": "relate", "tag": "关系 m39", "model": "opus", "key": "868a0d72373f8560", "ok": true, "attempt": 0, "sec": 47.4, "in": 17690, "out": 5620, "usd": 0.25391}
+{"at": "2026-12-27T22:29:59", "role": "relate", "tag": "关系 m41", "model": "opus", "key": "d5089bfb19c680b4", "ok": true, "attempt": 0, "sec": 43.0, "in": 16416, "out": 5187, "usd": 0.23506}
+{"at": "2026-12-27T22:30:11", "role": "relate", "tag": "关系 m43", "model": "opus", "key": "88cf879999050088", "ok": true, "attempt": 0, "sec": 41.7, "in": 16546, "out": 4589, "usd": 0.22414}
+{"at": "2026-12-27T22:30:19", "role": "relate", "tag": "关系 m40", "model": "opus", "key": "4314b23288cc78f3", "ok": true, "attempt": 0, "sec": 63.5, "in": 19458, "out": 7664, "usd": 0.30894}
+{"at": "2026-12-27T22:30:51", "role": "relate", "tag": "关系 m42", "model": "opus", "key": "02ae01c892394e85", "ok": true, "attempt": 0, "sec": 81.7, "in": 20704, "out": 9882, "usd": 0.36326}
+{"at": "2026-12-27T22:31:05", "role": "relate", "tag": "关系 m45", "model": "opus", "key": "e06a543bb661f768", "ok": true, "attempt": 0, "sec": 81.8, "in": 18020, "out": 9980, "usd": 0.34375}
+{"at": "2026-12-27T22:31:15", "role": "relate", "tag": "关系 m44", "model": "opus", "key": "b1da9d3521ca02b4", "ok": true, "attempt": 0, "sec": 92.6, "in": 21037, "out": 11597, "usd": 0.40023}
+{"at": "2026-12-27T22:31:31", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "4f6f83d9f539d7dc", "ok": true, "attempt": 0, "sec": 15.5, "in": 5025, "out": 1815, "usd": 0.03825}
+{"at": "2026-12-27T22:31:31", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "70937d6fb65097f0", "ok": true, "attempt": 0, "sec": 15.8, "in": 5315, "out": 1488, "usd": 0.03614}
+{"at": "2026-12-27T22:31:32", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "57cae0f6c2b6e7e8", "ok": true, "attempt": 0, "sec": 16.3, "in": 5122, "out": 1998, "usd": 0.04046}
+{"at": "2026-12-27T22:31:32", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "17529fdc65a9ea88", "ok": true, "attempt": 0, "sec": 16.3, "in": 5116, "out": 2116, "usd": 0.04162}
+{"at": "2026-12-27T22:31:32", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "b83a39de92e91b1a", "ok": true, "attempt": 0, "sec": 16.4, "in": 4915, "out": 1784, "usd": 0.0375}
+{"at": "2026-12-27T22:31:32", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "5ae20dd7c66b55c9", "ok": true, "attempt": 0, "sec": 16.7, "in": 5242, "out": 2071, "usd": 0.04167}
+{"at": "2026-12-27T22:31:33", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "2a413dd37902dc1b", "ok": true, "attempt": 0, "sec": 17.5, "in": 4879, "out": 2015, "usd": 0.03966}
+{"at": "2026-12-27T22:31:37", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "1be29b4a4157dc2d", "ok": true, "attempt": 0, "sec": 21.4, "in": 4988, "out": 2664, "usd": 0.04659}
+{"at": "2026-12-27T22:31:47", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "dcda62e851739920", "ok": true, "attempt": 0, "sec": 15.7, "in": 5221, "out": 1681, "usd": 0.03769}
+{"at": "2026-12-27T22:31:49", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "a8e375e2e686b0e1", "ok": true, "attempt": 0, "sec": 16.7, "in": 5764, "out": 1708, "usd": 0.04013}
+{"at": "2026-12-27T22:31:49", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "9a252d2046a6104e", "ok": true, "attempt": 0, "sec": 17.6, "in": 5400, "out": 1849, "usd": 0.04009}
+{"at": "2026-12-27T22:31:50", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "e6a33903c3c0ae68", "ok": true, "attempt": 0, "sec": 16.7, "in": 5086, "out": 1753, "usd": 0.03787}
+{"at": "2026-12-27T22:31:50", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "bea3859f523b8c53", "ok": true, "attempt": 0, "sec": 17.6, "in": 4939, "out": 2254, "usd": 0.04229}
+{"at": "2026-12-27T22:31:52", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "72fbec5f39b618e4", "ok": true, "attempt": 0, "sec": 20.3, "in": 5435, "out": 2305, "usd": 0.04479}
+{"at": "2026-12-27T22:31:52", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "87abe2ab681f49fa", "ok": true, "attempt": 0, "sec": 20.3, "in": 5028, "out": 2216, "usd": 0.04227}
+{"at": "2026-12-27T22:31:57", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "24797ff2cd56bf6b", "ok": true, "attempt": 0, "sec": 19.7, "in": 5403, "out": 1983, "usd": 0.04144}
+{"at": "2026-12-27T22:32:06", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "9982bbf246213e86", "ok": true, "attempt": 0, "sec": 16.1, "in": 5367, "out": 1928, "usd": 0.04074}
+{"at": "2026-12-27T22:32:06", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "e321b8c91093c257", "ok": true, "attempt": 0, "sec": 19.4, "in": 5060, "out": 2095, "usd": 0.04119}
+{"at": "2026-12-27T22:32:07", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "53a6196e8c73cb2c", "ok": true, "attempt": 0, "sec": 17.0, "in": 5181, "out": 2042, "usd": 0.04114}
+{"at": "2026-12-27T22:32:07", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "ad69cab1776a3331", "ok": true, "attempt": 0, "sec": 18.2, "in": 5146, "out": 1911, "usd": 0.03969}
+{"at": "2026-12-27T22:32:08", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "f201c25c59b0bb08", "ok": true, "attempt": 0, "sec": 15.7, "in": 5025, "out": 1693, "usd": 0.03703}
+{"at": "2026-12-27T22:32:08", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "344a0f8a3e796381", "ok": true, "attempt": 0, "sec": 16.9, "in": 5004, "out": 1705, "usd": 0.03706}
+{"at": "2026-12-27T22:32:08", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "1b505dd4f0820588", "ok": true, "attempt": 0, "sec": 18.8, "in": 5319, "out": 2203, "usd": 0.0433}
+{"at": "2026-12-27T22:32:14", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "1f32a7f92b094597", "ok": true, "attempt": 0, "sec": 17.6, "in": 5013, "out": 2189, "usd": 0.04194}
+{"at": "2026-12-27T22:32:22", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "fee5e7e85ed2b6e9", "ok": true, "attempt": 0, "sec": 16.9, "in": 5452, "out": 1952, "usd": 0.04132}
+{"at": "2026-12-27T22:32:24", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "4dd2672f26f44dd9", "ok": true, "attempt": 0, "sec": 17.0, "in": 5529, "out": 2040, "usd": 0.04251}
+{"at": "2026-12-27T22:32:24", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "75613208e399c4f9", "ok": true, "attempt": 0, "sec": 15.2, "in": 5490, "out": 1836, "usd": 0.04032}
+{"at": "2026-12-27T22:32:25", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "2b8c94702d3434fe", "ok": true, "attempt": 0, "sec": 17.6, "in": 5033, "out": 2157, "usd": 0.0417}
+{"at": "2026-12-27T22:32:26", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "147693f04537f84e", "ok": true, "attempt": 0, "sec": 19.7, "in": 5241, "out": 2190, "usd": 0.04286}
+{"at": "2026-12-27T22:32:27", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "1670c3b5d0680ce6", "ok": true, "attempt": 0, "sec": 20.1, "in": 5591, "out": 1975, "usd": 0.04211}
+{"at": "2026-12-27T22:32:27", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "6810fca332aba9ce", "ok": true, "attempt": 0, "sec": 18.5, "in": 5323, "out": 2105, "usd": 0.04234}
+{"at": "2026-12-27T22:32:29", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "37970fd6393149ac", "ok": true, "attempt": 0, "sec": 15.2, "in": 5408, "out": 1534, "usd": 0.03697}
+{"at": "2026-12-27T22:32:38", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "1817102fc746f5eb", "ok": true, "attempt": 0, "sec": 15.9, "in": 5733, "out": 1684, "usd": 0.03977}
+{"at": "2026-12-27T22:32:42", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "9f0e0d0bd06d3c28", "ok": true, "attempt": 0, "sec": 17.9, "in": 5170, "out": 1902, "usd": 0.0397}
+{"at": "2026-12-27T22:32:42", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "675666b421dd4b32", "ok": true, "attempt": 0, "sec": 16.3, "in": 4974, "out": 1730, "usd": 0.03719}
+{"at": "2026-12-27T22:32:43", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "5cbfebe83b302bff", "ok": true, "attempt": 0, "sec": 19.7, "in": 5262, "out": 2021, "usd": 0.04125}
+{"at": "2026-12-27T22:32:44", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "bfdeeb717a0e68d9", "ok": true, "attempt": 0, "sec": 18.5, "in": 5251, "out": 2138, "usd": 0.04238}
+{"at": "2026-12-27T22:32:47", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "19a786b7a58ef1de", "ok": true, "attempt": 0, "sec": 20.3, "in": 5055, "out": 2381, "usd": 0.04403}
+{"at": "2026-12-27T22:32:48", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "a4dddd510248a862", "ok": true, "attempt": 0, "sec": 21.2, "in": 5424, "out": 2376, "usd": 0.04545}
+{"at": "2026-12-27T22:32:49", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "fc3abec2df8acb1c", "ok": true, "attempt": 0, "sec": 19.7, "in": 5191, "out": 2466, "usd": 0.04542}
+{"at": "2026-12-27T22:32:52", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "1197a83d8c38787d", "ok": true, "attempt": 0, "sec": 13.6, "in": 5037, "out": 1529, "usd": 0.03543}
+{"at": "2026-12-27T22:32:58", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "5110b5fbc7dee8e4", "ok": true, "attempt": 0, "sec": 16.6, "in": 5842, "out": 1916, "usd": 0.04252}
+{"at": "2026-12-27T22:32:59", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "6df84ca2e0e8600e", "ok": true, "attempt": 0, "sec": 15.4, "in": 5575, "out": 1710, "usd": 0.0394}
+{"at": "2026-12-27T22:33:01", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "a4db004f1af86178", "ok": true, "attempt": 0, "sec": 19.2, "in": 5210, "out": 1917, "usd": 0.04001}
+{"at": "2026-12-27T22:33:02", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "f91e788ef255502e", "ok": true, "attempt": 0, "sec": 18.5, "in": 5518, "out": 1888, "usd": 0.04095}
+{"at": "2026-12-27T22:33:05", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "b42828d9645f4a59", "ok": true, "attempt": 0, "sec": 16.6, "in": 5373, "out": 1935, "usd": 0.04084}
+{"at": "2026-12-27T22:33:06", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "7b18062273d1483c", "ok": true, "attempt": 0, "sec": 18.3, "in": 5465, "out": 2205, "usd": 0.04391}
+{"at": "2026-12-27T22:33:07", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "f2601ceccf7161b2", "ok": true, "attempt": 0, "sec": 17.8, "in": 5507, "out": 1984, "usd": 0.04186}
+{"at": "2026-12-27T22:33:07", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "7304052b75044867", "ok": true, "attempt": 0, "sec": 15.1, "in": 5313, "out": 1787, "usd": 0.03912}
+{"at": "2026-12-27T22:33:15", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "88c975f6082bad57", "ok": true, "attempt": 0, "sec": 16.7, "in": 5244, "out": 1980, "usd": 0.04077}
+{"at": "2026-12-27T22:33:18", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "f808350cb07fa1bc", "ok": true, "attempt": 0, "sec": 19.7, "in": 5258, "out": 2169, "usd": 0.04272}
+{"at": "2026-12-27T22:33:19", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "311ff40fe0407eaa", "ok": true, "attempt": 0, "sec": 16.7, "in": 5324, "out": 1890, "usd": 0.04019}
+{"at": "2026-12-27T22:33:21", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "a7a6386ca8d78c24", "ok": true, "attempt": 0, "sec": 15.4, "in": 4936, "out": 1789, "usd": 0.03763}
+{"at": "2026-12-27T22:33:21", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "5a78b92c463d6c9e", "ok": true, "attempt": 0, "sec": 20.1, "in": 5347, "out": 2222, "usd": 0.0436}
+{"at": "2026-12-27T22:33:23", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "8d069ecdad58b46a", "ok": true, "attempt": 0, "sec": 18.1, "in": 5208, "out": 2144, "usd": 0.04227}
+{"at": "2026-12-27T22:33:23", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "b61a99fca6375233", "ok": true, "attempt": 0, "sec": 16.0, "in": 5650, "out": 1877, "usd": 0.04137}
+{"at": "2026-12-27T22:33:25", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "ed464939408f489d", "ok": true, "attempt": 0, "sec": 18.3, "in": 5130, "out": 1750, "usd": 0.03802}
+{"at": "2026-12-27T22:33:31", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "65b479abbc65afca", "ok": true, "attempt": 0, "sec": 15.1, "in": 5089, "out": 1572, "usd": 0.03607}
+{"at": "2026-12-27T22:33:34", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "7c0ce4dafeddd23c", "ok": true, "attempt": 0, "sec": 15.8, "in": 5111, "out": 1715, "usd": 0.03759}
+{"at": "2026-12-27T22:33:34", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "27a533a69a228a5d", "ok": true, "attempt": 0, "sec": 15.2, "in": 5581, "out": 1608, "usd": 0.0384}
+{"at": "2026-12-27T22:33:36", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "456a1059c11dbe6b", "ok": true, "attempt": 0, "sec": 14.7, "in": 4979, "out": 1750, "usd": 0.03741}
+{"at": "2026-12-27T22:33:38", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "c60496592ba141fc", "ok": true, "attempt": 0, "sec": 16.8, "in": 5300, "out": 1973, "usd": 0.04093}
+{"at": "2026-12-27T22:33:40", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "1066fc7ff4b347e1", "ok": true, "attempt": 0, "sec": 16.7, "in": 5383, "out": 1758, "usd": 0.03911}
+{"at": "2026-12-27T22:33:40", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "ff392de1f3ac46cc", "ok": true, "attempt": 0, "sec": 17.7, "in": 5066, "out": 1756, "usd": 0.03782}
+{"at": "2026-12-27T22:33:43", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "1e357a2c00d58140", "ok": true, "attempt": 0, "sec": 17.9, "in": 5137, "out": 1828, "usd": 0.03882}
+{"at": "2026-12-27T22:33:49", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "92274aa9f5de455b", "ok": true, "attempt": 0, "sec": 18.8, "in": 5135, "out": 2237, "usd": 0.04291}
+{"at": "2026-12-27T22:33:50", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "c52af78e2de2b6bc", "ok": true, "attempt": 0, "sec": 16.8, "in": 4949, "out": 2106, "usd": 0.04085}
+{"at": "2026-12-27T22:33:52", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "6ca8eb3ca6437cb0", "ok": true, "attempt": 0, "sec": 17.7, "in": 5426, "out": 1898, "usd": 0.04068}
+{"at": "2026-12-27T22:33:52", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "daf85408d220ece7", "ok": true, "attempt": 0, "sec": 16.3, "in": 5277, "out": 1945, "usd": 0.04055}
+{"at": "2026-12-27T22:33:57", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "6e19cd155fecc428", "ok": true, "attempt": 0, "sec": 17.3, "in": 5854, "out": 1918, "usd": 0.04259}
+{"at": "2026-12-27T22:34:00", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "99049661fbdd9d6d", "ok": true, "attempt": 0, "sec": 22.0, "in": 5558, "out": 2492, "usd": 0.04715}
+{"at": "2026-12-27T22:34:02", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "a2e6cf2b29f51162", "ok": true, "attempt": 0, "sec": 18.6, "in": 5142, "out": 2195, "usd": 0.04251}
+{"at": "2026-12-27T22:34:03", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "990079256d1d3904", "ok": true, "attempt": 0, "sec": 22.5, "in": 5506, "out": 2489, "usd": 0.04691}
+{"at": "2026-12-27T22:34:06", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "4a07cd3469bccb72", "ok": true, "attempt": 0, "sec": 14.0, "in": 5136, "out": 1673, "usd": 0.03727}
+{"at": "2026-12-27T22:34:09", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "369e0bac745ffa68", "ok": true, "attempt": 0, "sec": 16.1, "in": 5299, "out": 2012, "usd": 0.04131}
+{"at": "2026-12-27T22:34:09", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "f135ff6d553d3603", "ok": true, "attempt": 0, "sec": 19.7, "in": 5473, "out": 2055, "usd": 0.04244}
+{"at": "2026-12-27T22:34:11", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "6bd6c38f6709edbd", "ok": true, "attempt": 0, "sec": 20.8, "in": 5342, "out": 2263, "usd": 0.04399}
+{"at": "2026-12-27T22:34:16", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "c2f0325dca73b2ed", "ok": true, "attempt": 0, "sec": 18.5, "in": 5518, "out": 2109, "usd": 0.04316}
+{"at": "2026-12-27T22:34:20", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "ed2b8814e01b7481", "ok": true, "attempt": 0, "sec": 20.0, "in": 5294, "out": 2273, "usd": 0.0439}
+{"at": "2026-12-27T22:34:21", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "4fea69836f80d6bc", "ok": true, "attempt": 0, "sec": 17.7, "in": 5027, "out": 1871, "usd": 0.03881}
+{"at": "2026-12-27T22:34:21", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "71b7eeaadb928edb", "ok": true, "attempt": 0, "sec": 19.3, "in": 5309, "out": 1851, "usd": 0.03974}
+{"at": "2026-12-27T22:34:23", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "1c971c776891c2e3", "ok": true, "attempt": 0, "sec": 16.8, "in": 5060, "out": 1792, "usd": 0.03816}
+{"at": "2026-12-27T22:34:25", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "0e6999b910f493fc", "ok": true, "attempt": 0, "sec": 16.4, "in": 5182, "out": 1803, "usd": 0.03875}
+{"at": "2026-12-27T22:34:26", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "3e505659309dbea7", "ok": true, "attempt": 0, "sec": 17.5, "in": 4909, "out": 1868, "usd": 0.03831}
+{"at": "2026-12-27T22:34:26", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "da709e8005d1e686", "ok": true, "attempt": 0, "sec": 15.1, "in": 5240, "out": 1488, "usd": 0.03584}
+{"at": "2026-12-27T22:34:32", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "1a282e17ab98f8ff", "ok": true, "attempt": 0, "sec": 16.4, "in": 5529, "out": 1904, "usd": 0.04115}
+{"at": "2026-12-27T22:34:37", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "1dd106ca3167f338", "ok": true, "attempt": 0, "sec": 17.0, "in": 5108, "out": 1935, "usd": 0.03978}
+{"at": "2026-12-27T22:34:39", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "04277a14d3de5da4", "ok": true, "attempt": 0, "sec": 13.0, "in": 5168, "out": 1630, "usd": 0.03697}
+{"at": "2026-12-27T22:34:39", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "cf7effcddfc7b6b2", "ok": true, "attempt": 0, "sec": 16.2, "in": 5007, "out": 1708, "usd": 0.0371}
+{"at": "2026-12-27T22:34:39", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "bc88d407f0d6f3f3", "ok": true, "attempt": 0, "sec": 18.6, "in": 5322, "out": 1719, "usd": 0.03847}
+{"at": "2026-12-27T22:34:40", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "f14fa55c3e43071f", "ok": true, "attempt": 0, "sec": 19.5, "in": 4959, "out": 2286, "usd": 0.04269}
+{"at": "2026-12-27T22:34:41", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "14d8ad666e02550c", "ok": true, "attempt": 0, "sec": 15.6, "in": 4971, "out": 1748, "usd": 0.03736}
+{"at": "2026-12-27T22:34:46", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "2f2f08d70c2d91d4", "ok": true, "attempt": 0, "sec": 19.6, "in": 5234, "out": 2182, "usd": 0.04275}
+{"at": "2026-12-27T22:34:50", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "f0b4d2cf99da94ef", "ok": true, "attempt": 0, "sec": 18.2, "in": 5344, "out": 2118, "usd": 0.04255}
+{"at": "2026-12-27T22:34:53", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "3d93d9b8ad09827a", "ok": true, "attempt": 0, "sec": 15.9, "in": 5215, "out": 1932, "usd": 0.04018}
+{"at": "2026-12-27T22:34:56", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "d50ef33073ae48bc", "ok": true, "attempt": 0, "sec": 15.0, "in": 5238, "out": 1675, "usd": 0.0377}
+{"at": "2026-12-27T22:34:57", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "3535f1ac80cae9da", "ok": true, "attempt": 0, "sec": 17.8, "in": 5436, "out": 1974, "usd": 0.04148}
+{"at": "2026-12-27T22:34:57", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "7d9d76dd32077205", "ok": true, "attempt": 0, "sec": 18.3, "in": 5394, "out": 1985, "usd": 0.04142}
+{"at": "2026-12-27T22:34:58", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "bbcc17b001cbdd21", "ok": true, "attempt": 0, "sec": 17.5, "in": 5242, "out": 1728, "usd": 0.03824}
+{"at": "2026-12-27T22:35:01", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "8fdc0cca80434d36", "ok": true, "attempt": 0, "sec": 21.3, "in": 5201, "out": 2361, "usd": 0.04441}
+{"at": "2026-12-27T22:35:03", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "3adbb5eebbd3d0ea", "ok": true, "attempt": 0, "sec": 17.5, "in": 5376, "out": 2053, "usd": 0.04203}
+{"at": "2026-12-27T22:35:05", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "e2733421bd268ad7", "ok": true, "attempt": 0, "sec": 15.0, "in": 4998, "out": 1811, "usd": 0.0381}
+{"at": "2026-12-27T22:35:10", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "55f0d5471052a58d", "ok": true, "attempt": 0, "sec": 16.8, "in": 5263, "out": 1894, "usd": 0.03999}
+{"at": "2026-12-27T22:35:12", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "aa53106e450e4b7f", "ok": true, "attempt": 0, "sec": 16.3, "in": 5561, "out": 1774, "usd": 0.03998}
+{"at": "2026-12-27T22:35:15", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "b9f4cd58ce42d873", "ok": true, "attempt": 0, "sec": 16.8, "in": 5504, "out": 1966, "usd": 0.04167}
+{"at": "2026-12-27T22:35:15", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "e7aad39948baa512", "ok": true, "attempt": 0, "sec": 17.9, "in": 5085, "out": 2196, "usd": 0.0423}
+{"at": "2026-12-27T22:35:17", "role": "verify", "tag": "盲审", "model": "sonnet", "key": "ac2e9189916a28f6", "ok": true, "attempt": 0, "sec": 19.8, "in": 4966, "out": 2330, "usd": 0.04316}
+{"at": "2026-12-27T22:35:29", "role": "relate", "tag": "仲裁", "model": "opus", "key": "6edcc766c41a3ad6", "ok": true, "attempt": 0, "sec": 12.5, "in": 5556, "out": 1061, "usd": 0.06566}
+{"at": "2026-12-27T22:35:30", "role": "relate", "tag": "仲裁", "model": "opus", "key": "928046840f8e2c96", "ok": true, "attempt": 0, "sec": 13.0, "in": 6835, "out": 1108, "usd": 0.07683}
+{"at": "2026-12-27T22:35:30", "role": "relate", "tag": "仲裁", "model": "opus", "key": "c94c6c8134ad0fce", "ok": true, "attempt": 0, "sec": 13.6, "in": 7011, "out": 1131, "usd": 0.0787}
+{"at": "2026-12-27T22:35:31", "role": "relate", "tag": "仲裁", "model": "opus", "key": "d7ff2432487ffa71", "ok": true, "attempt": 0, "sec": 13.9, "in": 5926, "out": 1092, "usd": 0.06924}
+{"at": "2026-12-27T22:35:31", "role": "relate", "tag": "仲裁", "model": "opus", "key": "e785f545f393ff1f", "ok": true, "attempt": 0, "sec": 14.1, "in": 6527, "out": 1086, "usd": 0.07393}
+{"at": "2026-12-27T22:35:38", "role": "relate", "tag": "仲裁", "model": "opus", "key": "7ed1f24a1fada83f", "ok": true, "attempt": 0, "sec": 21.4, "in": 6126, "out": 1891, "usd": 0.08682}
+{"at": "2026-12-27T22:35:39", "role": "relate", "tag": "仲裁", "model": "opus", "key": "d0830a0276a6be36", "ok": true, "attempt": 0, "sec": 22.2, "in": 5825, "out": 2246, "usd": 0.09151}
+{"at": "2026-12-27T22:35:39", "role": "relate", "tag": "仲裁", "model": "opus", "key": "1d5dd836fa9c6392", "ok": true, "attempt": 0, "sec": 22.2, "in": 6741, "out": 2057, "usd": 0.09506}
+{"at": "2026-12-27T22:35:42", "role": "relate", "tag": "仲裁", "model": "opus", "key": "3c0b60a6f29da66a", "ok": true, "attempt": 0, "sec": 12.9, "in": 5915, "out": 1048, "usd": 0.06827}
+{"at": "2026-12-27T22:35:52", "role": "relate", "tag": "仲裁", "model": "opus", "key": "2e15433478268e59", "ok": true, "attempt": 0, "sec": 22.9, "in": 6788, "out": 2103, "usd": 0.09636}
+{"at": "2026-12-27T22:35:54", "role": "relate", "tag": "仲裁", "model": "opus", "key": "40f3b444f194ba74", "ok": true, "attempt": 0, "sec": 23.6, "in": 7654, "out": 2137, "usd": 0.10396}
+{"at": "2026-12-27T22:35:56", "role": "relate", "tag": "仲裁", "model": "opus", "key": "a772f4b63486e4e4", "ok": true, "attempt": 0, "sec": 25.6, "in": 6544, "out": 2316, "usd": 0.09866}
+{"at": "2026-12-27T22:35:57", "role": "relate", "tag": "仲裁", "model": "opus", "key": "c9df20582c49e1f9", "ok": true, "attempt": 0, "sec": 26.6, "in": 6629, "out": 2400, "usd": 0.10102}
+{"at": "2026-12-27T22:36:02", "role": "relate", "tag": "仲裁", "model": "opus", "key": "6207088a24ab437b", "ok": true, "attempt": 0, "sec": 23.9, "in": 7182, "out": 2375, "usd": 0.10495}
+{"at": "2026-12-27T22:36:02", "role": "relate", "tag": "仲裁", "model": "opus", "key": "098ef9a070037ddc", "ok": true, "attempt": 0, "sec": 23.4, "in": 6746, "out": 2159, "usd": 0.09714}
+{"at": "2026-12-27T22:36:05", "role": "relate", "tag": "仲裁", "model": "opus", "key": "fc8e24d5e41d1ab7", "ok": true, "attempt": 0, "sec": 22.3, "in": 6677, "out": 2066, "usd": 0.09473}
+{"at": "2026-12-27T22:36:06", "role": "relate", "tag": "仲裁", "model": "opus", "key": "ca355a99ac70fb82", "ok": true, "attempt": 0, "sec": 14.1, "in": 6819, "out": 1131, "usd": 0.07716}
+{"at": "2026-12-27T22:36:08", "role": "relate", "tag": "仲裁", "model": "opus", "key": "c8d59fc8f1903aed", "ok": true, "attempt": 0, "sec": 29.0, "in": 7225, "out": 2952, "usd": 0.11683}
+{"at": "2026-12-27T22:36:08", "role": "relate", "tag": "仲裁", "model": "opus", "key": "72b1c599a74b65d5", "ok": true, "attempt": 0, "sec": 11.6, "in": 6468, "out": 1027, "usd": 0.07228}
+{"at": "2026-12-27T22:36:18", "role": "relate", "tag": "仲裁", "model": "opus", "key": "c5c03c0e3b370978", "ok": true, "attempt": 0, "sec": 15.6, "in": 3963, "out": 1248, "usd": 0.05666}
+{"at": "2026-12-27T22:36:20", "role": "relate", "tag": "仲裁", "model": "opus", "key": "718dbd178511559c", "ok": true, "attempt": 0, "sec": 25.5, "in": 7100, "out": 2263, "usd": 0.10205}
+{"at": "2026-12-27T22:36:22", "role": "relate", "tag": "仲裁", "model": "opus", "key": "c515d95873977291", "ok": true, "attempt": 0, "sec": 26.2, "in": 7146, "out": 2375, "usd": 0.10466}
+{"at": "2026-12-27T22:36:26", "role": "relate", "tag": "仲裁", "model": "opus", "key": "4a6fda611b8c643e", "ok": true, "attempt": 0, "sec": 23.9, "in": 6306, "out": 2357, "usd": 0.09758}
+{"at": "2026-12-27T22:36:48", "role": "judge", "tag": "评价·索引", "model": "sonnet", "key": "ceeb52fbddfd3ca9", "ok": true, "attempt": 0, "sec": 6.8, "in": 5983, "out": 320, "usd": 0.02713}
+{"at": "2026-12-27T22:36:50", "role": "judge", "tag": "评价·索引", "model": "sonnet", "key": "54301be58ca09dcf", "ok": true, "attempt": 0, "sec": 8.3, "in": 20752, "out": 961, "usd": 0.09261}
+{"at": "2026-12-27T22:36:51", "role": "judge", "tag": "评价·索引", "model": "sonnet", "key": "e4cb39499108a48b", "ok": true, "attempt": 0, "sec": 9.6, "in": 19257, "out": 1095, "usd": 0.08797}
+{"at": "2026-12-27T22:36:53", "role": "judge", "tag": "评价·索引", "model": "sonnet", "key": "3281cc36bf14652f", "ok": true, "attempt": 0, "sec": 11.1, "in": 18568, "out": 1177, "usd": 0.08604}
+{"at": "2026-12-27T22:36:53", "role": "judge", "tag": "评价·索引", "model": "sonnet", "key": "8a3a541e14f799ba", "ok": true, "attempt": 0, "sec": 11.7, "in": 18100, "out": 1343, "usd": 0.08583}
+{"at": "2026-12-27T22:37:05", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "c8792a021630e441", "ok": true, "attempt": 0, "sec": 11.6, "in": 6338, "out": 1128, "usd": 0.03663}
+{"at": "2026-12-27T22:37:05", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "4238075bec562873", "ok": true, "attempt": 0, "sec": 12.0, "in": 5791, "out": 1276, "usd": 0.03592}
+{"at": "2026-12-27T22:37:05", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "ce90b4e96c04089e", "ok": true, "attempt": 0, "sec": 12.1, "in": 5638, "out": 1219, "usd": 0.03474}
+{"at": "2026-12-27T22:37:06", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "23a49fe5a4141c58", "ok": true, "attempt": 0, "sec": 12.4, "in": 6268, "out": 1440, "usd": 0.03947}
+{"at": "2026-12-27T22:37:07", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "7d487b37b0d76271", "ok": true, "attempt": 0, "sec": 14.0, "in": 6155, "out": 1469, "usd": 0.03931}
+{"at": "2026-12-27T22:37:08", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "1e2dec038a3856c1", "ok": true, "attempt": 0, "sec": 15.1, "in": 6653, "out": 1634, "usd": 0.04295}
+{"at": "2026-12-27T22:37:09", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "2048f47881e4bba0", "ok": true, "attempt": 0, "sec": 16.1, "in": 6484, "out": 1804, "usd": 0.04397}
+{"at": "2026-12-27T22:37:11", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "e533459ca36cde3e", "ok": true, "attempt": 0, "sec": 18.2, "in": 5743, "out": 2050, "usd": 0.04347}
+{"at": "2026-12-27T22:37:18", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "30ef8a1cfa3b45c2", "ok": true, "attempt": 0, "sec": 13.5, "in": 7713, "out": 1325, "usd": 0.0441}
+{"at": "2026-12-27T22:37:20", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "d0ca89309a7298d0", "ok": true, "attempt": 0, "sec": 12.6, "in": 6115, "out": 1095, "usd": 0.03541}
+{"at": "2026-12-27T22:37:20", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "f79d9ccc204ff8a9", "ok": true, "attempt": 0, "sec": 14.6, "in": 7284, "out": 1550, "usd": 0.04463}
+{"at": "2026-12-27T22:37:21", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "d4cc3163386e1073", "ok": true, "attempt": 0, "sec": 11.2, "in": 3376, "out": 828, "usd": 0.02178}
+{"at": "2026-12-27T22:37:21", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "28678c11ac6ff387", "ok": true, "attempt": 0, "sec": 12.8, "in": 5423, "out": 1495, "usd": 0.03664}
+{"at": "2026-12-27T22:37:21", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "112e2020a0917370", "ok": true, "attempt": 0, "sec": 16.2, "in": 5755, "out": 1459, "usd": 0.03761}
+{"at": "2026-12-27T22:37:23", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "7ec55007dce49dd2", "ok": true, "attempt": 0, "sec": 17.5, "in": 6217, "out": 1998, "usd": 0.04484}
+{"at": "2026-12-27T22:37:34", "role": "judge", "tag": "评价·关系", "model": "sonnet", "key": "8b314fd009708136", "ok": true, "attempt": 0, "sec": 10.5, "in": 4605, "out": 904, "usd": 0.02746}
+{"at": "2026-12-27T22:37:34", "role": "judge", "tag": "评价·关系", "model": "sonnet", "key": "cbf8259b2f118367", "ok": true, "attempt": 0, "sec": 10.7, "in": 4180, "out": 1285, "usd": 0.02957}
+{"at": "2026-12-27T22:37:34", "role": "judge", "tag": "评价·关系", "model": "sonnet", "key": "76fe34ecacb003f2", "ok": true, "attempt": 0, "sec": 11.4, "in": 4287, "out": 1243, "usd": 0.02957}
+{"at": "2026-12-27T22:37:35", "role": "judge", "tag": "评价·关系", "model": "sonnet", "key": "fa704b7f3a88bee8", "ok": true, "attempt": 0, "sec": 11.7, "in": 4284, "out": 1070, "usd": 0.02783}
+{"at": "2026-12-27T22:37:35", "role": "judge", "tag": "评价·关系", "model": "sonnet", "key": "0f2540994d3ec5be", "ok": true, "attempt": 0, "sec": 12.4, "in": 4351, "out": 1389, "usd": 0.03129}
+{"at": "2026-12-27T22:37:37", "role": "judge", "tag": "评价·关系", "model": "sonnet", "key": "75fed130004e7a6a", "ok": true, "attempt": 0, "sec": 13.6, "in": 4197, "out": 1319, "usd": 0.02997}
+{"at": "2026-12-27T22:37:37", "role": "judge", "tag": "评价·关系", "model": "sonnet", "key": "d07ad633ae47f825", "ok": true, "attempt": 0, "sec": 14.2, "in": 3840, "out": 1516, "usd": 0.03052}
+{"at": "2026-12-27T22:37:39", "role": "judge", "tag": "评价·关系", "model": "sonnet", "key": "82fca102e559d627", "ok": true, "attempt": 0, "sec": 15.7, "in": 4179, "out": 1682, "usd": 0.03353}
+{"at": "2026-12-27T22:37:44", "role": "judge", "tag": "评价·关系", "model": "sonnet", "key": "e36e0676aeb70f78", "ok": true, "attempt": 0, "sec": 10.7, "in": 4175, "out": 1221, "usd": 0.02891}
+{"at": "2026-12-27T22:37:46", "role": "judge", "tag": "评价·关系", "model": "sonnet", "key": "aa97796f3c61034b", "ok": true, "attempt": 0, "sec": 12.5, "in": 3034, "out": 1176, "usd": 0.02389}
+{"at": "2026-12-27T22:38:42", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "72fd2adf1b47db67", "ok": true, "attempt": 0, "sec": 8.3, "in": 16563, "out": 938, "usd": 0.07563}
+{"at": "2026-12-27T22:38:43", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "08d51abba4130e87", "ok": true, "attempt": 0, "sec": 10.1, "in": 16009, "out": 1112, "usd": 0.07515}
+{"at": "2026-12-27T22:38:43", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "55c18bc9736d0e91", "ok": true, "attempt": 0, "sec": 10.3, "in": 16418, "out": 1028, "usd": 0.07595}
+{"at": "2026-12-27T22:38:44", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "d64a74bac1a8fa33", "ok": true, "attempt": 0, "sec": 10.7, "in": 16613, "out": 1082, "usd": 0.07727}
+{"at": "2026-12-27T22:38:44", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "549488be2d60edea", "ok": true, "attempt": 0, "sec": 10.7, "in": 15259, "out": 989, "usd": 0.07092}
+{"at": "2026-12-27T22:38:44", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "840367aaefcbd4e2", "ok": true, "attempt": 0, "sec": 11.1, "in": 16936, "out": 1038, "usd": 0.07812}
+{"at": "2026-12-27T22:38:45", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "09ef171063244d6a", "ok": true, "attempt": 0, "sec": 11.9, "in": 16917, "out": 1237, "usd": 0.08003}
+{"at": "2026-12-27T22:38:48", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "5bba258fe3f87c34", "ok": true, "attempt": 0, "sec": 14.4, "in": 14647, "out": 1560, "usd": 0.07418}
+{"at": "2026-12-27T22:38:52", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "a6e7721d0cb73197", "ok": true, "attempt": 0, "sec": 8.6, "in": 15296, "out": 812, "usd": 0.0693}
+{"at": "2026-12-27T22:38:53", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "26c37d8edad63803", "ok": true, "attempt": 0, "sec": 11.9, "in": 16041, "out": 1354, "usd": 0.0777}
+{"at": "2026-12-27T22:38:54", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "f4619149c19c5be7", "ok": true, "attempt": 0, "sec": 9.5, "in": 17291, "out": 1050, "usd": 0.07966}
+{"at": "2026-12-27T22:38:54", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "c9af8f1702000a9c", "ok": true, "attempt": 0, "sec": 10.7, "in": 17998, "out": 1196, "usd": 0.08395}
+{"at": "2026-12-27T22:38:55", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "4d3cb27b09d6e5b1", "ok": true, "attempt": 0, "sec": 10.7, "in": 17589, "out": 1100, "usd": 0.08135}
+{"at": "2026-12-27T22:38:55", "role": "verify", "tag": "实验 m26", "model": "sonnet", "key": "a7aa2b90091b3e6f", "ok": true, "attempt": 0, "sec": 40.2, "in": 12130, "out": 6513, "usd": 0.11365}
+{"at": "2026-12-27T22:38:56", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "6e1c3eebdae5ed10", "ok": true, "attempt": 0, "sec": 10.6, "in": 17874, "out": 1246, "usd": 0.08395}
+{"at": "2026-12-27T22:38:57", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "c345b4bac30ba936", "ok": true, "attempt": 0, "sec": 13.9, "in": 15991, "out": 1502, "usd": 0.07898}
+{"at": "2026-12-27T22:38:58", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "fc36664552d4b586", "ok": true, "attempt": 0, "sec": 10.3, "in": 17766, "out": 1071, "usd": 0.08177}
+{"at": "2026-12-27T22:39:00", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "55f491e40b5f4d34", "ok": true, "attempt": 0, "sec": 5.8, "in": 13604, "out": 605, "usd": 0.06046}
+{"at": "2026-12-27T22:39:03", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "e25d843aec408146", "ok": true, "attempt": 0, "sec": 10.9, "in": 17006, "out": 1280, "usd": 0.08082}
+{"at": "2026-12-27T22:39:03", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "aabbea12aa2c5fad", "ok": true, "attempt": 0, "sec": 9.5, "in": 16697, "out": 950, "usd": 0.07628}
+{"at": "2026-12-27T22:39:04", "role": "verify", "tag": "实验 m29", "model": "sonnet", "key": "31763925ff196694", "ok": true, "attempt": 0, "sec": 49.2, "in": 12525, "out": 8274, "usd": 0.13284}
+{"at": "2026-12-27T22:39:19", "role": "extract", "tag": "实验 m26", "model": "opus", "key": "5fb131e334336dc3", "ok": true, "attempt": 0, "sec": 64.7, "in": 12124, "out": 8629, "usd": 0.26956}
+{"at": "2026-12-27T22:39:24", "role": "extract", "tag": "实验 m29", "model": "opus", "key": "11deb863a381ca47", "ok": true, "attempt": 0, "sec": 69.5, "in": 12519, "out": 9551, "usd": 0.29116}
+{"at": "2026-12-27T22:39:27", "role": "verify", "tag": "实验 m42", "model": "sonnet", "key": "9f1fc320da8b39eb", "ok": true, "attempt": 0, "sec": 72.6, "in": 12391, "out": 12468, "usd": 0.17424}
+{"at": "2026-12-27T22:39:31", "role": "extract", "tag": "实验 m24", "model": "opus", "key": "793c6bf10fd61eeb", "ok": true, "attempt": 0, "sec": 76.6, "in": 12187, "out": 10693, "usd": 0.31135}
+{"at": "2026-12-27T22:39:35", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "fbaeee3824eed46c", "ok": true, "attempt": 0, "sec": 9.2, "in": 17715, "out": 1086, "usd": 0.08172}
+{"at": "2026-12-27T22:39:36", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "cf297129a7780519", "ok": true, "attempt": 0, "sec": 10.7, "in": 17825, "out": 1224, "usd": 0.08354}
+{"at": "2026-12-27T22:39:37", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "cbabb9f8541a7e46", "ok": true, "attempt": 0, "sec": 11.4, "in": 16001, "out": 1248, "usd": 0.07648}
+{"at": "2026-12-27T22:39:37", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "1a0c3dc440f61ddd", "ok": true, "attempt": 0, "sec": 11.5, "in": 17354, "out": 1190, "usd": 0.08131}
+{"at": "2026-12-27T22:39:37", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "7a37586c9c451693", "ok": true, "attempt": 0, "sec": 11.8, "in": 16851, "out": 1334, "usd": 0.08074}
+{"at": "2026-12-27T22:39:38", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "b72232c913b2df7b", "ok": true, "attempt": 0, "sec": 12.1, "in": 17795, "out": 1474, "usd": 0.08592}
+{"at": "2026-12-27T22:39:38", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "628ab0715825746e", "ok": true, "attempt": 0, "sec": 12.8, "in": 13776, "out": 1531, "usd": 0.07041}
+{"at": "2026-12-27T22:39:39", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "4730ce3f909d8a94", "ok": true, "attempt": 0, "sec": 13.9, "in": 19828, "out": 1472, "usd": 0.09403}
+{"at": "2026-12-27T22:39:46", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "388be782197806c9", "ok": true, "attempt": 0, "sec": 10.9, "in": 17010, "out": 1158, "usd": 0.07962}
+{"at": "2026-12-27T22:39:47", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "1b934cd97e883837", "ok": true, "attempt": 0, "sec": 9.9, "in": 15341, "out": 1179, "usd": 0.07315}
+{"at": "2026-12-27T22:39:47", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "4af97c56a369e6c3", "ok": true, "attempt": 0, "sec": 10.1, "in": 17654, "out": 1210, "usd": 0.08271}
+{"at": "2026-12-27T22:39:49", "role": "verify", "tag": "实验 m24", "model": "sonnet", "key": "ee201e29878e069b", "ok": true, "attempt": 0, "sec": 53.9, "in": 12193, "out": 9372, "usd": 0.14249}
+{"at": "2026-12-27T22:39:49", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "8c4d64b7f36417fd", "ok": true, "attempt": 0, "sec": 12.7, "in": 17105, "out": 1418, "usd": 0.0826}
+{"at": "2026-12-27T22:39:50", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "cbad72a22c94db70", "ok": true, "attempt": 0, "sec": 11.9, "in": 16396, "out": 1291, "usd": 0.07849}
+{"at": "2026-12-27T22:39:50", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "ae3e7601c0c57f19", "ok": true, "attempt": 0, "sec": 11.1, "in": 19480, "out": 1473, "usd": 0.09265}
+{"at": "2026-12-27T22:39:51", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "2756d556df5687e3", "ok": true, "attempt": 0, "sec": 14.5, "in": 16999, "out": 1491, "usd": 0.0829}
+{"at": "2026-12-27T22:39:53", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "ce1165f9d0bbe116", "ok": true, "attempt": 0, "sec": 15.4, "in": 16113, "out": 1933, "usd": 0.08378}
+{"at": "2026-12-27T22:39:55", "role": "extract", "tag": "实验 m42", "model": "opus", "key": "2dbf7d6054b9683e", "ok": true, "attempt": 0, "sec": 100.4, "in": 12385, "out": 14010, "usd": 0.37927}
+{"at": "2026-12-27T22:39:57", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "289087151760f825", "ok": true, "attempt": 0, "sec": 11.3, "in": 18139, "out": 1305, "usd": 0.0856}
+{"at": "2026-12-27T22:39:57", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "212ae753e21dd206", "ok": true, "attempt": 0, "sec": 10.4, "in": 18552, "out": 1200, "usd": 0.0862}
+{"at": "2026-12-27T22:40:00", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "e645e3dc3957ad1b", "ok": true, "attempt": 0, "sec": 12.5, "in": 18171, "out": 1591, "usd": 0.08859}
+{"at": "2026-12-27T22:40:01", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "f12328d1c7c9426c", "ok": true, "attempt": 0, "sec": 10.8, "in": 19709, "out": 1267, "usd": 0.0915}
+{"at": "2026-12-27T22:40:02", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "d51e8fee3bbc238c", "ok": true, "attempt": 0, "sec": 12.7, "in": 19245, "out": 1434, "usd": 0.09132}
+{"at": "2026-12-27T22:40:02", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "661690f5cd267a38", "ok": true, "attempt": 0, "sec": 10.4, "in": 18314, "out": 1266, "usd": 0.08591}
+{"at": "2026-12-27T22:40:04", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "10b8edb6ce49d4dd", "ok": true, "attempt": 0, "sec": 13.6, "in": 17930, "out": 1554, "usd": 0.08726}
+{"at": "2026-12-27T22:40:06", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "f82ca3d655de995a", "ok": true, "attempt": 0, "sec": 13.3, "in": 18860, "out": 1626, "usd": 0.0917}
+{"at": "2026-12-27T22:40:09", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "284954a65e536a54", "ok": true, "attempt": 0, "sec": 11.5, "in": 17284, "out": 1420, "usd": 0.08333}
+{"at": "2026-12-27T22:40:10", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "3204ade5c880cb7b", "ok": true, "attempt": 0, "sec": 12.8, "in": 17890, "out": 1503, "usd": 0.08659}
+{"at": "2026-12-27T22:40:10", "role": "judge", "tag": "比较·星光→自主", "model": "sonnet", "key": "bcb6661a1d948ccb", "ok": true, "attempt": 0, "sec": 10.1, "in": 18096, "out": 1177, "usd": 0.08415}
+{"at": "2026-12-27T22:40:22", "role": "judge", "tag": "评价·索引", "model": "sonnet", "key": "712ac0155ff54029", "ok": true, "attempt": 0, "sec": 9.6, "in": 13007, "out": 911, "usd": 0.06113}
+{"at": "2026-12-27T22:40:23", "role": "judge", "tag": "评价·索引", "model": "sonnet", "key": "863d8c47a9c1ae4d", "ok": true, "attempt": 0, "sec": 10.7, "in": 11556, "out": 1147, "usd": 0.05769}
+{"at": "2026-12-27T22:40:23", "role": "judge", "tag": "评价·索引", "model": "sonnet", "key": "67af9ef48106d7e3", "ok": true, "attempt": 0, "sec": 11.3, "in": 12088, "out": 1213, "usd": 0.06048}
+{"at": "2026-12-27T22:40:24", "role": "judge", "tag": "评价·索引", "model": "sonnet", "key": "f15ece75261207e4", "ok": true, "attempt": 0, "sec": 11.7, "in": 12027, "out": 1159, "usd": 0.05969}
+{"at": "2026-12-27T22:40:24", "role": "judge", "tag": "评价·索引", "model": "sonnet", "key": "4223145a0f2a1492", "ok": true, "attempt": 0, "sec": 11.6, "in": 12783, "out": 1244, "usd": 0.06357}
+{"at": "2026-12-27T22:40:24", "role": "judge", "tag": "评价·索引", "model": "sonnet", "key": "b4b770916b84a8ce", "ok": true, "attempt": 0, "sec": 11.9, "in": 13538, "out": 1242, "usd": 0.06657}
+{"at": "2026-12-27T22:40:24", "role": "judge", "tag": "评价·索引", "model": "sonnet", "key": "a6768b54c4bdf590", "ok": true, "attempt": 0, "sec": 12.0, "in": 8977, "out": 1195, "usd": 0.04785}
+{"at": "2026-12-27T22:40:24", "role": "judge", "tag": "评价·索引", "model": "sonnet", "key": "b94dfa850cc0c8da", "ok": true, "attempt": 0, "sec": 12.1, "in": 12201, "out": 1299, "usd": 0.06179}
+{"at": "2026-12-27T22:40:35", "role": "judge", "tag": "比较·先修", "model": "sonnet", "key": "52778df700a248fe", "ok": true, "attempt": 0, "sec": 11.2, "in": 5774, "out": 1491, "usd": 0.038}
+{"at": "2026-12-27T22:40:36", "role": "judge", "tag": "比较·先修", "model": "sonnet", "key": "7bd0d9bb29c14cf2", "ok": true, "attempt": 0, "sec": 12.0, "in": 5372, "out": 1279, "usd": 0.03427}
+{"at": "2026-12-27T22:40:37", "role": "judge", "tag": "比较·先修", "model": "sonnet", "key": "89af1ab1f7046e95", "ok": true, "attempt": 0, "sec": 12.3, "in": 5395, "out": 1421, "usd": 0.03579}
+{"at": "2026-12-27T22:40:39", "role": "judge", "tag": "比较·先修", "model": "sonnet", "key": "4ad889bb5c95a608", "ok": true, "attempt": 0, "sec": 14.7, "in": 5922, "out": 1741, "usd": 0.04109}
+{"at": "2026-12-27T22:40:39", "role": "judge", "tag": "比较·先修", "model": "sonnet", "key": "5082bcff2ea16936", "ok": true, "attempt": 0, "sec": 14.8, "in": 5686, "out": 1619, "usd": 0.03893}
+{"at": "2026-12-27T22:40:40", "role": "extract", "tag": "实验 直抽", "model": "opus", "key": "c7e6e39be5fcd561", "ok": true, "attempt": 0, "sec": 145.4, "in": 62609, "out": 21791, "usd": 0.93668}
+{"at": "2026-12-27T22:40:41", "role": "judge", "tag": "比较·先修", "model": "sonnet", "key": "01918d1f0108b28f", "ok": true, "attempt": 0, "sec": 16.5, "in": 5532, "out": 1931, "usd": 0.04143}
+{"at": "2026-12-27T22:40:41", "role": "judge", "tag": "比较·先修", "model": "sonnet", "key": "b56ceba90cba6ce9", "ok": true, "attempt": 0, "sec": 16.9, "in": 5655, "out": 2151, "usd": 0.04413}
+{"at": "2026-12-27T22:40:43", "role": "judge", "tag": "比较·先修", "model": "sonnet", "key": "136b0b2bc90b3a18", "ok": true, "attempt": 0, "sec": 18.4, "in": 5459, "out": 2450, "usd": 0.04633}
+{"at": "2026-12-27T22:40:46", "role": "judge", "tag": "比较·先修", "model": "sonnet", "key": "7f608abd7acf3543", "ok": true, "attempt": 0, "sec": 10.4, "in": 5619, "out": 1189, "usd": 0.03436}
+{"at": "2026-12-27T22:40:50", "role": "judge", "tag": "比较·先修", "model": "sonnet", "key": "51b14e9912ca87a9", "ok": true, "attempt": 0, "sec": 13.3, "in": 5729, "out": 1491, "usd": 0.03782}
+{"at": "2026-12-27T22:41:01", "role": "relate", "tag": "比较·先修", "model": "opus", "key": "28f5be4bfc31d383", "ok": true, "attempt": 0, "sec": 11.1, "in": 5366, "out": 956, "usd": 0.06204}
+{"at": "2026-12-27T22:41:01", "role": "relate", "tag": "比较·先修", "model": "opus", "key": "091c38ec1b686017", "ok": true, "attempt": 0, "sec": 11.5, "in": 5526, "out": 968, "usd": 0.06356}
+{"at": "2026-12-27T22:41:01", "role": "relate", "tag": "比较·先修", "model": "opus", "key": "33caae8003435505", "ok": true, "attempt": 0, "sec": 11.7, "in": 5768, "out": 975, "usd": 0.06564}
+{"at": "2026-12-27T22:41:01", "role": "relate", "tag": "比较·先修", "model": "opus", "key": "96fb9f1defc96e72", "ok": true, "attempt": 0, "sec": 11.8, "in": 5453, "out": 1081, "usd": 0.06524}
+{"at": "2026-12-27T22:41:02", "role": "relate", "tag": "比较·先修", "model": "opus", "key": "0c0f0647b95220cb", "ok": true, "attempt": 0, "sec": 12.6, "in": 5680, "out": 1101, "usd": 0.06745}
+{"at": "2026-12-27T22:41:03", "role": "relate", "tag": "比较·先修", "model": "opus", "key": "b70224844ffeec18", "ok": true, "attempt": 0, "sec": 13.5, "in": 5389, "out": 1041, "usd": 0.06392}
+{"at": "2026-12-27T22:41:04", "role": "relate", "tag": "比较·先修", "model": "opus", "key": "b8a0785e29cb2cb9", "ok": true, "attempt": 0, "sec": 14.8, "in": 5649, "out": 1305, "usd": 0.07128}
+{"at": "2026-12-27T22:41:07", "role": "relate", "tag": "比较·先修", "model": "opus", "key": "8e9c29e30dad5426", "ok": true, "attempt": 0, "sec": 17.2, "in": 5916, "out": 1490, "usd": 0.07712}
+{"at": "2026-12-27T22:41:11", "role": "relate", "tag": "比较·先修", "model": "opus", "key": "ab73f8b9169e8bfe", "ok": true, "attempt": 0, "sec": 9.7, "in": 5723, "out": 888, "usd": 0.06354}
+{"at": "2026-12-27T22:41:14", "role": "relate", "tag": "比较·先修", "model": "opus", "key": "3e07ac9f8d60c3d4", "ok": true, "attempt": 0, "sec": 13.0, "in": 5613, "out": 910, "usd": 0.0631}
+{"at": "2026-12-27T22:41:33", "role": "judge", "tag": "比较·真题", "model": "sonnet", "key": "555d617d857cbae5", "ok": true, "attempt": 0, "sec": 13.6, "in": 10596, "out": 1083, "usd": 0.05321}
+{"at": "2026-12-27T22:41:33", "role": "judge", "tag": "比较·真题", "model": "sonnet", "key": "55b5d1698c01fe81", "ok": true, "attempt": 0, "sec": 14.1, "in": 10489, "out": 1252, "usd": 0.05447}
+{"at": "2026-12-27T22:41:34", "role": "judge", "tag": "比较·真题", "model": "sonnet", "key": "22765134abb2e9d4", "ok": true, "attempt": 0, "sec": 14.5, "in": 10658, "out": 1363, "usd": 0.05626}
+{"at": "2026-12-27T22:41:34", "role": "judge", "tag": "比较·真题", "model": "sonnet", "key": "4bbbcea8de0a615e", "ok": true, "attempt": 0, "sec": 15.1, "in": 10670, "out": 1395, "usd": 0.05663}
+{"at": "2026-12-27T22:41:35", "role": "judge", "tag": "比较·真题", "model": "sonnet", "key": "ec4354c07aa0a544", "ok": true, "attempt": 0, "sec": 15.6, "in": 10377, "out": 1825, "usd": 0.05975}
+{"at": "2026-12-27T22:41:35", "role": "judge", "tag": "比较·真题", "model": "sonnet", "key": "2d52b76470f7ac6f", "ok": true, "attempt": 0, "sec": 16.0, "in": 10543, "out": 1564, "usd": 0.05781}
+{"at": "2026-12-27T22:41:37", "role": "judge", "tag": "比较·真题", "model": "sonnet", "key": "adb95b4b4113a832", "ok": true, "attempt": 0, "sec": 18.0, "in": 10286, "out": 1656, "usd": 0.0577}
+{"at": "2026-12-27T22:41:38", "role": "judge", "tag": "比较·真题", "model": "sonnet", "key": "f51ebb2a3fc14075", "ok": true, "attempt": 0, "sec": 18.4, "in": 10544, "out": 1489, "usd": 0.05706}
+{"at": "2026-12-27T22:41:48", "role": "judge", "tag": "比较·真题", "model": "sonnet", "key": "7e81e1db326157dd", "ok": true, "attempt": 0, "sec": 14.9, "in": 10789, "out": 1576, "usd": 0.05891}
+{"at": "2026-12-27T22:41:52", "role": "judge", "tag": "比较·真题", "model": "sonnet", "key": "9cec011635883943", "ok": true, "attempt": 0, "sec": 19.0, "in": 10608, "out": 2045, "usd": 0.06288}
+{"at": "2026-12-27T22:42:29", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "77db96689ad0e438", "ok": true, "attempt": 0, "sec": 11.8, "in": 5789, "out": 1296, "usd": 0.03611}
+{"at": "2026-12-27T22:42:30", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "b4fbbb05f2f8060e", "ok": true, "attempt": 0, "sec": 12.1, "in": 6336, "out": 1193, "usd": 0.03727}
+{"at": "2026-12-27T22:42:30", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "1fd1e94599238d4a", "ok": true, "attempt": 0, "sec": 12.3, "in": 6153, "out": 1296, "usd": 0.03757}
+{"at": "2026-12-27T22:42:30", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "b342184b905c5238", "ok": true, "attempt": 0, "sec": 12.7, "in": 5636, "out": 1438, "usd": 0.03692}
+{"at": "2026-12-27T22:42:30", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "d3eb8726e41002a3", "ok": true, "attempt": 0, "sec": 12.9, "in": 6266, "out": 1309, "usd": 0.03815}
+{"at": "2026-12-27T22:42:31", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "cdbdc7010a806400", "ok": true, "attempt": 0, "sec": 13.7, "in": 6482, "out": 1527, "usd": 0.04119}
+{"at": "2026-12-27T22:42:34", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "6bfce1a65711dc3f", "ok": true, "attempt": 0, "sec": 16.2, "in": 6651, "out": 1603, "usd": 0.04263}
+{"at": "2026-12-27T22:42:35", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "c3fcf88725b78ede", "ok": true, "attempt": 0, "sec": 17.2, "in": 5741, "out": 2019, "usd": 0.04315}
+{"at": "2026-12-27T22:42:41", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "3e621507fc403a33", "ok": true, "attempt": 0, "sec": 11.1, "in": 7282, "out": 1172, "usd": 0.04084}
+{"at": "2026-12-27T22:42:42", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "2a601088cc5cec99", "ok": true, "attempt": 0, "sec": 12.5, "in": 7639, "out": 1144, "usd": 0.04199}
+{"at": "2026-12-27T22:42:43", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "8cd9d3c8d80fc506", "ok": true, "attempt": 0, "sec": 13.1, "in": 5753, "out": 1316, "usd": 0.03617}
+{"at": "2026-12-27T22:42:43", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "5b817ed539c023a6", "ok": true, "attempt": 0, "sec": 12.8, "in": 6215, "out": 1498, "usd": 0.03984}
+{"at": "2026-12-27T22:42:43", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "81b9141a210ddc96", "ok": true, "attempt": 0, "sec": 12.9, "in": 6113, "out": 1117, "usd": 0.03562}
+{"at": "2026-12-27T22:42:44", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "73387d4d511a43ee", "ok": true, "attempt": 0, "sec": 10.5, "in": 3374, "out": 912, "usd": 0.02261}
+{"at": "2026-12-27T22:42:44", "role": "judge", "tag": "评价·节点", "model": "sonnet", "key": "e98135c8839c0581", "ok": true, "attempt": 0, "sec": 13.2, "in": 5421, "out": 1294, "usd": 0.03462}
+{"at": "2026-12-27T22:43:13", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "f0f19a4a5f4e4a2d", "ok": true, "attempt": 0, "sec": 10.3, "in": 15744, "out": 886, "usd": 0.07183}
+{"at": "2026-12-27T22:43:14", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "afd495b140e3a2c8", "ok": true, "attempt": 0, "sec": 10.4, "in": 15893, "out": 1090, "usd": 0.07447}
+{"at": "2026-12-27T22:43:15", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "4141dee5c0b69eca", "ok": true, "attempt": 0, "sec": 11.5, "in": 16795, "out": 1373, "usd": 0.08091}
+{"at": "2026-12-27T22:43:15", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "a7444c0a3658a2bd", "ok": true, "attempt": 0, "sec": 11.6, "in": 17133, "out": 1052, "usd": 0.07905}
+{"at": "2026-12-27T22:43:15", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "18550218259e8ea4", "ok": true, "attempt": 0, "sec": 12.3, "in": 16772, "out": 1182, "usd": 0.0789}
+{"at": "2026-12-27T22:43:15", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "ecb1b11c42cbee1d", "ok": true, "attempt": 0, "sec": 12.3, "in": 16491, "out": 1417, "usd": 0.08013}
+{"at": "2026-12-27T22:43:17", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "912deb46977dc9e7", "ok": true, "attempt": 0, "sec": 13.5, "in": 15660, "out": 1443, "usd": 0.07707}
+{"at": "2026-12-27T22:43:18", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "87e6e285b2bdcf5f", "ok": true, "attempt": 0, "sec": 14.6, "in": 14823, "out": 1668, "usd": 0.07597}
+{"at": "2026-12-27T22:43:22", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "f5e159f23398de95", "ok": true, "attempt": 0, "sec": 8.9, "in": 14995, "out": 963, "usd": 0.06961}
+{"at": "2026-12-27T22:43:24", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "b8a3446da3a45597", "ok": true, "attempt": 0, "sec": 8.8, "in": 17338, "out": 1050, "usd": 0.07985}
+{"at": "2026-12-27T22:43:25", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "48bcd1301400c69d", "ok": true, "attempt": 0, "sec": 11.9, "in": 16602, "out": 1167, "usd": 0.07807}
+{"at": "2026-12-27T22:43:26", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "591da52ce1472384", "ok": true, "attempt": 0, "sec": 10.2, "in": 17704, "out": 1048, "usd": 0.08129}
+{"at": "2026-12-27T22:43:27", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "84b9c0f0c1343cc7", "ok": true, "attempt": 0, "sec": 11.9, "in": 16795, "out": 1251, "usd": 0.07969}
+{"at": "2026-12-27T22:43:27", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "544abad8fb75a2be", "ok": true, "attempt": 0, "sec": 10.7, "in": 18511, "out": 1086, "usd": 0.0849}
+{"at": "2026-12-27T22:43:27", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "a19de3a83ccc4cbe", "ok": true, "attempt": 0, "sec": 9.7, "in": 17102, "out": 938, "usd": 0.07778}
+{"at": "2026-12-27T22:43:29", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "7eb59f92775287c2", "ok": true, "attempt": 0, "sec": 14.0, "in": 18189, "out": 1362, "usd": 0.08637}
+{"at": "2026-12-27T22:43:33", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "db2f08c040da1cb6", "ok": true, "attempt": 0, "sec": 8.4, "in": 16962, "out": 844, "usd": 0.07628}
+{"at": "2026-12-27T22:43:34", "role": "judge", "tag": "比较·自主→星光", "model": "sonnet", "key": "167608211800ce84", "ok": true, "attempt": 0, "sec": 11.6, "in": 17212, "out": 1256, "usd": 0.0814}
+{"at": "2026-12-27T22:44:08", "role": "judge", "tag": "评价·索引", "model": "sonnet", "key": "c5bee9487657015c", "ok": true, "attempt": 0, "sec": 9.8, "in": 9473, "out": 786, "usd": 0.04575}
+{"at": "2026-12-27T22:44:09", "role": "judge", "tag": "评价·索引", "model": "sonnet", "key": "16f1c0cc33988e10", "ok": true, "attempt": 0, "sec": 10.4, "in": 12044, "out": 1226, "usd": 0.06043}
+{"at": "2026-12-27T22:44:09", "role": "judge", "tag": "评价·索引", "model": "sonnet", "key": "802381bbd1da182d", "ok": true, "attempt": 0, "sec": 10.8, "in": 12492, "out": 1161, "usd": 0.06157}
+{"at": "2026-12-27T22:44:09", "role": "judge", "tag": "评价·索引", "model": "sonnet", "key": "68c5331e5905f23f", "ok": true, "attempt": 0, "sec": 11.0, "in": 11264, "out": 1126, "usd": 0.05631}
+{"at": "2026-12-27T22:44:10", "role": "judge", "tag": "评价·索引", "model": "sonnet", "key": "651715e2178a8305", "ok": true, "attempt": 0, "sec": 11.1, "in": 12712, "out": 1109, "usd": 0.06193}
+{"at": "2026-12-27T22:44:10", "role": "judge", "tag": "评价·索引", "model": "sonnet", "key": "2f56096f930857c7", "ok": true, "attempt": 0, "sec": 11.5, "in": 13113, "out": 1292, "usd": 0.06537}
+{"at": "2026-12-27T22:44:12", "role": "judge", "tag": "评价·索引", "model": "sonnet", "key": "ba3976252480d818", "ok": true, "attempt": 0, "sec": 13.2, "in": 13279, "out": 1424, "usd": 0.06735}
+{"at": "2026-12-27T22:44:24", "role": "extract", "tag": "实验 直抽", "model": "opus", "key": "7e9ad824efb80f6f", "ok": true, "attempt": 0, "sec": 172.2, "in": 62630, "out": 26198, "usd": 1.02499}
+{"at": "2026-12-27T22:44:30", "role": "judge", "tag": "比较·真题", "model": "sonnet", "key": "93b88c34053e1e37", "ok": true, "attempt": 0, "sec": 12.3, "in": 10309, "out": 1075, "usd": 0.05198}
+{"at": "2026-12-27T22:44:30", "role": "judge", "tag": "比较·真题", "model": "sonnet", "key": "ac29de4a8ed31707", "ok": true, "attempt": 0, "sec": 12.6, "in": 10389, "out": 1264, "usd": 0.05419}
+{"at": "2026-12-27T22:44:31", "role": "judge", "tag": "比较·真题", "model": "sonnet", "key": "8807bba0efb61391", "ok": true, "attempt": 0, "sec": 12.8, "in": 10482, "out": 1397, "usd": 0.05589}
+{"at": "2026-12-27T22:44:31", "role": "judge", "tag": "比较·真题", "model": "sonnet", "key": "eb405cc64605fa69", "ok": true, "attempt": 0, "sec": 13.2, "in": 10524, "out": 1364, "usd": 0.05573}
+{"at": "2026-12-27T22:44:32", "role": "judge", "tag": "比较·真题", "model": "sonnet", "key": "ba0ee84dd517b755", "ok": true, "attempt": 0, "sec": 14.6, "in": 10126, "out": 1370, "usd": 0.0542}
+{"at": "2026-12-27T22:44:33", "role": "judge", "tag": "比较·真题", "model": "sonnet", "key": "6625f2072fdbdc1d", "ok": true, "attempt": 0, "sec": 15.3, "in": 10468, "out": 1466, "usd": 0.05653}
+{"at": "2026-12-27T22:44:33", "role": "judge", "tag": "比较·真题", "model": "sonnet", "key": "a8c52ee35da77af1", "ok": true, "attempt": 0, "sec": 15.6, "in": 10567, "out": 1430, "usd": 0.05656}
+{"at": "2026-12-27T22:44:34", "role": "judge", "tag": "比较·真题", "model": "sonnet", "key": "1d8e592c6bbfc5f2", "ok": true, "attempt": 0, "sec": 16.4, "in": 10216, "out": 1668, "usd": 0.05754}
+{"at": "2026-12-27T22:44:42", "role": "judge", "tag": "比较·真题", "model": "sonnet", "key": "03ce2809c5464e09", "ok": true, "attempt": 0, "sec": 12.2, "in": 10614, "out": 1321, "usd": 0.05566}
+{"at": "2026-12-27T22:44:49", "role": "judge", "tag": "比较·真题", "model": "sonnet", "key": "c3e744d44b4ea339", "ok": true, "attempt": 0, "sec": 19.0, "in": 10477, "out": 1877, "usd": 0.06067}

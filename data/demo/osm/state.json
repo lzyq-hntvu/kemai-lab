@@ -1,0 +1,107 @@
+{
+ "stages": {
+  "pages": {
+   "status": "done",
+   "started": "2026-12-27T09:19:04",
+   "failures": [],
+   "done": 93,
+   "total": 93,
+   "finished": "2026-12-27T09:21:24",
+   "sec": 139.2,
+   "usd": 2.2873,
+   "error": null
+  },
+  "layout": {
+   "status": "done",
+   "started": "2026-12-27T09:21:24",
+   "failures": [],
+   "done": 0,
+   "total": 0,
+   "finished": "2026-12-27T09:31:35",
+   "sec": 611.3,
+   "usd": 0.0,
+   "error": null
+  },
+  "book": {
+   "status": "done",
+   "started": "2026-12-27T22:28:33",
+   "failures": [],
+   "done": 0,
+   "total": 0,
+   "finished": "2026-12-27T22:28:33",
+   "sec": 0.2,
+   "usd": 0.0,
+   "error": null
+  },
+  "plan": {
+   "status": "done",
+   "started": "2026-12-27T22:28:33",
+   "failures": [],
+   "done": 0,
+   "total": 0,
+   "finished": "2026-12-27T22:28:47",
+   "sec": 13.9,
+   "usd": 0.0496,
+   "error": null
+  },
+  "extract": {
+   "status": "done",
+   "started": "2026-12-27T22:30:02",
+   "failures": [],
+   "done": 12,
+   "total": 12,
+   "finished": "2026-12-27T22:32:19",
+   "sec": 137.4,
+   "usd": 2.3153,
+   "error": null
+  },
+  "audit": {
+   "status": "done",
+   "started": "2026-12-27T22:32:19",
+   "failures": [],
+   "done": 11,
+   "total": 11,
+   "finished": "2026-12-27T22:32:45",
+   "sec": 25.6,
+   "usd": 0.8062,
+   "error": null
+  },
+  "resolve": {
+   "status": "done",
+   "started": "2026-12-27T22:32:45",
+   "failures": [],
+   "done": 1,
+   "total": 1,
+   "finished": "2026-12-27T22:33:07",
+   "sec": 21.9,
+   "usd": 0.1345,
+   "error": null
+  },
+  "relate": {
+   "status": "done",
+   "started": "2026-12-27T22:33:07",
+   "failures": [],
+   "done": 6,
+   "total": 6,
+   "finished": "2026-12-27T22:36:38",
+   "sec": 211.5,
+   "usd": 2.9554,
+   "error": null
+  },
+  "assemble": {
+   "status": "done",
+   "started": "2026-12-27T22:36:38",
+   "failures": [],
+   "done": 0,
+   "total": 0,
+   "finished": "2026-12-27T22:36:38",
+   "sec": 0.0,
+   "usd": 0.0,
+   "error": null
+  },
+  "evaluate": {
+   "done": 10,
+   "total": 10
+  }
+ }
+}

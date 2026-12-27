@@ -8,6 +8,11 @@ import unittest
 import urllib.error
 import urllib.request
 
+from pathlib import Path as _P
+
+if not (_P(__file__).resolve().parents[1] / "data/raw/knowledge_graph_GRAPH.json").exists():
+    raise unittest.SkipTest("缺少私有数据资产，见 data/README.md")
+
 os.environ["KEMAI_VAR"] = tempfile.mkdtemp(prefix="kemai-test-")
 for k in ("KEMAI_LLM_BASE", "KEMAI_LLM_MODEL", "KEMAI_LLM_KEY"):
     os.environ.pop(k, None)

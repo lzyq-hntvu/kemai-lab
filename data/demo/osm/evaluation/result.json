@@ -1,0 +1,2784 @@
+{
+ "graph": {
+  "problems": [],
+  "nodes": 114,
+  "accepted": 309,
+  "disputed": 2,
+  "rejected": 30,
+  "by_type": {
+   "concept": 51,
+   "method": 25,
+   "structure": 9,
+   "application": 6,
+   "algorithm": 19,
+   "theorem": 4
+  },
+  "edges_by_type": {
+   "contrasts": 25,
+   "uses": 58,
+   "implements": 13,
+   "applies_to": 40,
+   "is_a": 15,
+   "prerequisite": 155,
+   "derives": 3
+  },
+  "cross_chapter": 26,
+  "cross_module": 140,
+  "nodes_with_source": 114,
+  "inferred_nodes": 4,
+  "edges_with_source": 127,
+  "isolated": []
+ },
+ "digitization": {
+  "body_pages": 70,
+  "second_median": 1.0,
+  "second_p5": 0.988,
+  "second_min": 0.966,
+  "native_median": 0.991,
+  "flagged_missing": 1,
+  "flagged_unsupported": 0
+ },
+ "quotes": {
+  "exact": 613
+ },
+ "order": {
+  "prerequisites": 155,
+  "against_text_order": 5,
+  "same_as_hierarchy": 13,
+  "nodes_with_prerequisite": 94,
+  "nodes": 114
+ },
+ "index": null,
+ "panel": {
+  "nodes": {
+   "sample": 114,
+   "full": 0.9386,
+   "partial": 0.0614,
+   "none": 0.0,
+   "grain": {
+    "ok": 108,
+    "fine": 6
+   },
+   "name_vague": 0.0,
+   "controls": 22,
+   "controls_caught": 1.0
+  },
+  "edges": {
+   "sample": 121,
+   "valid": 0.9339,
+   "useful": 0.9339,
+   "by_type": {
+    "applies_to": [
+     13,
+     16
+    ],
+    "contrasts": [
+     9,
+     10
+    ],
+    "derives": [
+     1,
+     1
+    ],
+    "implements": [
+     5,
+     5
+    ],
+    "is_a": [
+     6,
+     6
+    ],
+    "prerequisite": [
+     57,
+     60
+    ],
+    "uses": [
+     22,
+     23
+    ]
+   },
+   "controls": 24,
+   "controls_caught": 0.875
+  },
+  "rows": {
+   "nodes": [
+    {
+     "name": "Microsoft Windows priority-boost scheduling",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Wait queue",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Running thread state",
+     "fake": false,
+     "support": "full",
+     "grain": "fine",
+     "name_ok": null,
+     "why": "应并入线程状态（可运行、等待、运行）知识点",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Thread priority",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Niceness of a thread",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Cache memory",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Decay usage scheduling",
+     "fake": false,
+     "support": "partial",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "“通用计算中常见”原文未提；漏了指数衰减",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Proportional-share scheduling",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Fixed-priority scheduling",
+     "fake": false,
+     "support": "partial",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "原文称手动指定是最简单方式，非“通常”",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Urgency of a task (scheduling goal)",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Interleaving threads to keep the processor and I/O devices busy",
+     "fake": false,
+     "support": "partial",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "“以吞吐量为导向”在所给原文中未提及",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Relative niceness property of CFS",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Priority-ordered run queue",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Resource accounting for shared server threads",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Multithreaded Web Server",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Thread switching",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Preemptive multitasking",
+     "fake": true,
+     "support": "none",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "定义描述的是中断，并非抢占式多任务",
+     "name_clear": "vague"
+    },
+    {
+     "name": "Responsiveness as a Goal of Concurrent Threads",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "POSIX threads (pthreads) API",
+     "fake": true,
+     "support": "none",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "定义讲的是多线程程序，与 pthreads API 不符",
+     "name_clear": "vague"
+    },
+    {
+     "name": "Scheduling policy and scheduling mechanism",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Processor resource allocation (scheduling goal)",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Busy waiting",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "POSIX threads (pthreads) API",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Denial of service (DoS) attack",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Thread dispatching",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Throughput (computer system performance)",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Per-user thread limit",
+     "fake": false,
+     "support": "full",
+     "grain": "fine",
+     "name_ok": null,
+     "why": "仅为一句话的防御措施，宜并入拒绝服务攻击防范",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Lottery scheduling",
+     "fake": true,
+     "support": "none",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "定义讲的是CFS规则，与彩票调度不符",
+     "name_clear": "vague"
+    },
+    {
+     "name": "yield thread procedure",
+     "fake": true,
+     "support": "none",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "定义讲的是线程控制块，与yield不符",
+     "name_clear": "vague"
+    },
+    {
+     "name": "Completely Fair Scheduler",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Modularization as a Reason for Concurrent Threads",
+     "fake": false,
+     "support": "partial",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "引文未指明前两个理由是响应性与资源利用",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Fair-share scheduling",
+     "fake": true,
+     "support": "none",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "定义讲用户控制目标与优先级，非公平份额调度",
+     "name_clear": "vague"
+    },
+    {
+     "name": "Shortest Job First scheduling",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Stack pointer",
+     "fake": true,
+     "support": "none",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "定义实为程序计数器；栈指针指示栈顶",
+     "name_clear": "vague"
+    },
+    {
+     "name": "Hard-real-time system",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Interleaving of concurrent threads on one processor",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Concurrent Execution of Disk-Intensive and Processor-Intensive Tasks",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Thread",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Rate-monotonic scheduling",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Java thread API",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Response time (computer system performance)",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Priority-ordered run queue",
+     "fake": true,
+     "support": "none",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "Definition describes round-robin, not the priority-ordered queue structure in the passage.",
+     "name_clear": "vague"
+    },
+    {
+     "name": "Hierarchical proportional-share scheduling",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Group scheduling",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Access control on thread scheduling parameters",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Optimality of Earliest Deadline First scheduling",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Thread execution status",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Importance of a task (scheduling goal)",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Total processor time versus elapsed time",
+     "fake": false,
+     "support": "full",
+     "grain": "fine",
+     "name_ok": null,
+     "why": "Exercise detail; merge into processor-time or performance measurement.",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Hardware Resource Utilization as a Goal of Concurrent Threads",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Base priority of a thread",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Hard-real-time system",
+     "fake": true,
+     "support": "none",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "Definition describes thread priority, not a hard-real-time system.",
+     "name_clear": "vague"
+    },
+    {
+     "name": "Processor affinity",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Weighted round-robin scheduling",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Program counter",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Resource accounting for shared server threads",
+     "fake": true,
+     "support": "none",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "Definition covers processor versus elapsed time, not server-thread accounting.",
+     "name_clear": "vague"
+    },
+    {
+     "name": "Interrupt-driven thread preemption",
+     "fake": true,
+     "support": "partial",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "Omits the interrupt mechanism; \"no switches in code\" is not in the excerpt.",
+     "name_clear": "ok"
+    },
+    {
+     "name": "yield thread procedure",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Priority-based dispatching and preemption",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Waking a waiting thread from an interrupt handler",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Stack pointer",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Runnable thread state",
+     "fake": false,
+     "support": "full",
+     "grain": "fine",
+     "name_ok": null,
+     "why": "仅为线程状态列表中的一项，宜并入线程状态",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Thread lifetime",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Thread control block (TCB)",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Interrupt-driven thread preemption",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Restricting privileged scheduling priorities",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Lottery scheduling",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Multithreaded Web Browser",
+     "fake": true,
+     "support": "none",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "定义讲线程协调，原文讲浏览器用多线程保持响应",
+     "name_clear": "vague"
+    },
+    {
+     "name": "Turnaround time",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Single-threaded program",
+     "fake": false,
+     "support": "full",
+     "grain": "fine",
+     "name_ok": null,
+     "why": "宜并入线程概念",
+     "name_clear": "ok"
+    },
+    {
+     "name": "CFS virtual runtime adjustment for new and waking threads",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Hardware interrupt",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Prioritizing threads based on past processor bursts",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Moving a thread from the run queue to a wait queue",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Waiting thread state",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Proactive Memory Zeroing by an Operating System Thread",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Niceness of a thread",
+     "fake": true,
+     "support": "none",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "Definition describes proportional sharing, not niceness.",
+     "name_clear": "vague"
+    },
+    {
+     "name": "Higher-level resource manager for processor allocation",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Thread Synchronization",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Unwanted interactions between threads",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Thread API",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Round-robin policy for equal-priority threads",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Optimality of Earliest Deadline First scheduling",
+     "fake": true,
+     "support": "partial",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "Defines EDF; omits optimality.",
+     "name_clear": "vague"
+    },
+    {
+     "name": "Resource container",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Frequent switching between runnable threads using time slices",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Processor scheduler",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Denial of service (DoS) attack",
+     "fake": true,
+     "support": "none",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "Definition is not DoS attack.",
+     "name_clear": "vague"
+    },
+    {
+     "name": "FIFO policy for equal-priority threads",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "CFS weight-based time slice calculation",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Monopolization of the computer by threads",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Feasibility test for fixed-priority real-time schedules",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Preemptive multitasking",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Group scheduling",
+     "fake": true,
+     "support": "none",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "定义讲的是紧迫性，与群组调度完全不符",
+     "name_clear": "vague"
+    },
+    {
+     "name": "Optimality theorem of rate-monotonic scheduling",
+     "fake": false,
+     "support": "partial",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "所给原文未提截止期等于周期及单处理器无交互假设",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Run queue",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Concurrent threads",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Fixed-priority scheduling",
+     "fake": true,
+     "support": "none",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "定义实为同优先级轮转，与固定优先级调度不符",
+     "name_clear": "vague"
+    },
+    {
+     "name": "Multithreaded program",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "switchFromTo thread-switching procedure",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Multilevel feedback queue scheduler",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Security issues of multithreading",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Runnable thread state",
+     "fake": true,
+     "support": "none",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "Runnable means not yet running.",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Spawning a child thread",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Minimum-virtual-runtime thread selection in CFS",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Thread states",
+     "fake": true,
+     "support": "none",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "Defines only the running state.",
+     "name_clear": "vague"
+    },
+    {
+     "name": "Fair-share scheduling",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Shortest Job First scheduling",
+     "fake": true,
+     "support": "none",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "Defines response time, not SJF.",
+     "name_clear": "vague"
+    },
+    {
+     "name": "Multithreaded Web Browser",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Interrupt handler",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Processor burst of a thread",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Per-thread stacks",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Multiprocessor proportional-share scheduling",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Denial of service by competing threads",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Thread niceness in Linux",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Unwanted interactions between threads",
+     "fake": true,
+     "support": "none",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "Definition describes preemptive multitasking, not unwanted thread interactions.",
+     "name_clear": "vague"
+    },
+    {
+     "name": "Dynamic-priority scheduling",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Processor scheduler",
+     "fake": true,
+     "support": "none",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "A scheduler chooses which thread runs; it is not a data structure.",
+     "name_clear": "vague"
+    },
+    {
+     "name": "Earliest Deadline First scheduling",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Virtual runtime in CFS",
+     "fake": false,
+     "support": "partial",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "\"Faster than real time\" holds only for weights below niceness 0's.",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Interrupt handler",
+     "fake": true,
+     "support": "none",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "Definition describes preemptive multitasking, not the interrupt handler procedure.",
+     "name_clear": "vague"
+    },
+    {
+     "name": "Cache coherence protocol",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Cooperative multitasking",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Time slice",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Worst-case simultaneous-start theorem for periodic threads",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "User-control scheduling goals",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Process as a Protection Environment",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Trade-off between throughput and response time",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Context-switching overhead",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Recent processor usage and its exponential decay",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "CFS red-black tree run queue",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Timer-interrupt check of the time-ordered wait queue",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Experimental tuning of scheduler parameters",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Achieving proportional shares through decay usage base priorities",
+     "fake": false,
+     "support": "full",
+     "grain": "fine",
+     "name_ok": null,
+     "why": "A limitation of decay usage scheduling, not a standalone method; merge it there.",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Thread states",
+     "fake": false,
+     "support": "partial",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "The excerpt cuts off before the state list; \"runnable but not running\" is not shown.",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Weighted fair queuing",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    },
+    {
+     "name": "Gantt chart for thread scheduling",
+     "fake": false,
+     "support": "full",
+     "grain": "ok",
+     "name_ok": null,
+     "why": "",
+     "name_clear": "ok"
+    }
+   ],
+   "edges": [
+    {
+     "from": "CFS weight-based time slice calculation",
+     "type": "derives",
+     "to": "Relative niceness property of CFS",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Decay usage scheduling",
+     "type": "is_a",
+     "to": "Dynamic-priority scheduling",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Time slice",
+     "type": "prerequisite",
+     "to": "CFS virtual runtime adjustment for new and waking threads",
+     "fake": true,
+     "basis": "textbook",
+     "valid": "no",
+     "useful": "no",
+     "why": "核心是虚拟运行时间调整，时间片并非直接前提"
+    },
+    {
+     "from": "Multithreaded program",
+     "type": "uses",
+     "to": "Thread",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Time slice",
+     "type": "prerequisite",
+     "to": "Minimum-virtual-runtime thread selection in CFS",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Interrupt-driven thread preemption",
+     "type": "implements",
+     "to": "Preemptive multitasking",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Per-thread stacks",
+     "type": "prerequisite",
+     "to": "Stack pointer",
+     "fake": true,
+     "basis": "inferred",
+     "valid": "no",
+     "useful": "no",
+     "why": "方向反了：理解每线程栈需先懂栈指针"
+    },
+    {
+     "from": "Processor scheduler",
+     "type": "prerequisite",
+     "to": "Runnable thread state",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Hierarchical proportional-share scheduling",
+     "type": "prerequisite",
+     "to": "Resource accounting for shared server threads",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "no",
+     "useful": "no",
+     "why": "该问题只需按用户分配资源，不必先学层次化调度"
+    },
+    {
+     "from": "Decay usage scheduling",
+     "type": "applies_to",
+     "to": "Response time (computer system performance)",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Proportional-share scheduling",
+     "type": "is_a",
+     "to": "Lottery scheduling",
+     "fake": true,
+     "basis": "inferred",
+     "valid": "no",
+     "useful": "no",
+     "why": "方向反了：彩票调度是比例份额调度的一种"
+    },
+    {
+     "from": "Run queue",
+     "type": "prerequisite",
+     "to": "Completely Fair Scheduler",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Concurrent threads",
+     "type": "prerequisite",
+     "to": "Hardware Resource Utilization as a Goal of Concurrent Threads",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Thread niceness in Linux",
+     "type": "prerequisite",
+     "to": "CFS weight-based time slice calculation",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Interrupt handler",
+     "type": "prerequisite",
+     "to": "Timer-interrupt check of the time-ordered wait queue",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Interrupt-driven thread preemption",
+     "type": "prerequisite",
+     "to": "Minimum-virtual-runtime thread selection in CFS",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Proportional-share scheduling",
+     "type": "prerequisite",
+     "to": "Hierarchical proportional-share scheduling",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Per-thread stacks",
+     "type": "prerequisite",
+     "to": "switchFromTo thread-switching procedure",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Thread priority",
+     "type": "prerequisite",
+     "to": "Priority-ordered run queue",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Thread priority",
+     "type": "prerequisite",
+     "to": "Round-robin policy for equal-priority threads",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Thread switching",
+     "type": "prerequisite",
+     "to": "Time slice",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Proportional-share scheduling",
+     "type": "prerequisite",
+     "to": "Group scheduling",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "switchFromTo thread-switching procedure",
+     "type": "uses",
+     "to": "Thread control block (TCB)",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Round-robin policy for equal-priority threads",
+     "type": "uses",
+     "to": "Time slice",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Processor affinity",
+     "type": "applies_to",
+     "to": "Throughput (computer system performance)",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Preemptive multitasking",
+     "type": "applies_to",
+     "to": "Hardware Resource Utilization as a Goal of Concurrent Threads",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "no",
+     "useful": "no",
+     "why": "抢占主要防独占、保响应，并非为提高硬件利用率"
+    },
+    {
+     "from": "Round-robin policy for equal-priority threads",
+     "type": "prerequisite",
+     "to": "Weighted fair queuing",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "no",
+     "useful": "no",
+     "why": "同优先级轮转属优先级调度，非WFQ的必要先修"
+    },
+    {
+     "from": "Thread",
+     "type": "prerequisite",
+     "to": "Priority-based dispatching and preemption",
+     "fake": true,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Minimum-virtual-runtime thread selection in CFS",
+     "type": "prerequisite",
+     "to": "Time slice",
+     "fake": true,
+     "basis": "inferred",
+     "valid": "no",
+     "useful": "no",
+     "why": "方向颠倒，时间片才是CFS选择规则的先修"
+    },
+    {
+     "from": "Single-threaded program",
+     "type": "uses",
+     "to": "Thread",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "switchFromTo thread-switching procedure",
+     "type": "prerequisite",
+     "to": "Thread control block (TCB)",
+     "fake": true,
+     "basis": "inferred",
+     "valid": "no",
+     "useful": "no",
+     "why": "方向反了：切换过程以TCB为前提"
+    },
+    {
+     "from": "Cache memory",
+     "type": "prerequisite",
+     "to": "Processor affinity",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Weighted round-robin scheduling",
+     "type": "contrasts",
+     "to": "Weighted fair queuing",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Single-threaded program",
+     "type": "contrasts",
+     "to": "Multithreaded program",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Frequent switching between runnable threads using time slices",
+     "type": "uses",
+     "to": "Time slice",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Thread",
+     "type": "prerequisite",
+     "to": "Waiting thread state",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Thread states",
+     "type": "prerequisite",
+     "to": "Thread priority",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Thread switching",
+     "type": "prerequisite",
+     "to": "Interleaving threads to keep the processor and I/O devices busy",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Earliest Deadline First scheduling",
+     "type": "contrasts",
+     "to": "Decay usage scheduling",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Runnable thread state",
+     "type": "prerequisite",
+     "to": "Frequent switching between runnable threads using time slices",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Processor scheduler",
+     "type": "prerequisite",
+     "to": "Processor affinity",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Multithreaded Web Browser",
+     "type": "uses",
+     "to": "Thread Synchronization",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "no",
+     "useful": "no",
+     "why": "浏览器定义未用到线程同步概念"
+    },
+    {
+     "from": "Priority-based dispatching and preemption",
+     "type": "uses",
+     "to": "Waiting thread state",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Preemptive multitasking",
+     "type": "uses",
+     "to": "Hardware interrupt",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Fixed-priority scheduling",
+     "type": "prerequisite",
+     "to": "Gantt chart for thread scheduling",
+     "fake": true,
+     "basis": "inferred",
+     "valid": "no",
+     "useful": "no",
+     "why": "甘特图是通用表示法，不依赖固定优先级调度"
+    },
+    {
+     "from": "Earliest Deadline First scheduling",
+     "type": "applies_to",
+     "to": "Urgency of a task (scheduling goal)",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Fixed-priority scheduling",
+     "type": "prerequisite",
+     "to": "Worst-case simultaneous-start theorem for periodic threads",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "switchFromTo thread-switching procedure",
+     "type": "uses",
+     "to": "Stack pointer",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Unwanted interactions between threads",
+     "type": "is_a",
+     "to": "Security issues of multithreading",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Decay usage scheduling",
+     "type": "uses",
+     "to": "Base priority of a thread",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Waiting thread state",
+     "type": "prerequisite",
+     "to": "CFS virtual runtime adjustment for new and waking threads",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Prioritizing threads based on past processor bursts",
+     "type": "uses",
+     "to": "Processor burst of a thread",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Throughput (computer system performance)",
+     "type": "prerequisite",
+     "to": "Interleaving threads to keep the processor and I/O devices busy",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Decay usage scheduling",
+     "type": "applies_to",
+     "to": "Frequent switching between runnable threads using time slices",
+     "fake": true,
+     "basis": "textbook",
+     "valid": "no",
+     "useful": "no",
+     "why": "时间片切换是策略而非问题，两者是替代或配合关系"
+    },
+    {
+     "from": "Thread switching",
+     "type": "prerequisite",
+     "to": "Processor scheduler",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Group scheduling",
+     "type": "implements",
+     "to": "Hierarchical proportional-share scheduling",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Run queue",
+     "type": "prerequisite",
+     "to": "Moving a thread from the run queue to a wait queue",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Restricting privileged scheduling priorities",
+     "type": "applies_to",
+     "to": "Denial of service by competing threads",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Recent processor usage and its exponential decay",
+     "type": "prerequisite",
+     "to": "Decay usage scheduling",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Interleaving of concurrent threads on one processor",
+     "type": "implements",
+     "to": "Concurrent threads",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Processor scheduler",
+     "type": "prerequisite",
+     "to": "Scheduling policy and scheduling mechanism",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Thread execution status",
+     "type": "prerequisite",
+     "to": "Thread control block (TCB)",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Moving a thread from the run queue to a wait queue",
+     "type": "uses",
+     "to": "Run queue",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Thread",
+     "type": "prerequisite",
+     "to": "Gantt chart for thread scheduling",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Hierarchical proportional-share scheduling",
+     "type": "applies_to",
+     "to": "Denial of service (DoS) attack",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Multithreaded program",
+     "type": "uses",
+     "to": "Spawning a child thread",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Rate-monotonic scheduling",
+     "type": "prerequisite",
+     "to": "Optimality of Earliest Deadline First scheduling",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Fair-share scheduling",
+     "type": "applies_to",
+     "to": "Processor resource allocation (scheduling goal)",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "CFS red-black tree run queue",
+     "type": "implements",
+     "to": "Minimum-virtual-runtime thread selection in CFS",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Monopolization of the computer by threads",
+     "type": "prerequisite",
+     "to": "Denial of service by competing threads",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Thread states",
+     "type": "prerequisite",
+     "to": "Recent processor usage and its exponential decay",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Thread switching",
+     "type": "applies_to",
+     "to": "Interleaving of concurrent threads on one processor",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "no",
+     "useful": "no",
+     "why": "交错执行不是待解决的问题，而是线程切换实现的效果"
+    },
+    {
+     "from": "Preemptive multitasking",
+     "type": "prerequisite",
+     "to": "Frequent switching between runnable threads using time slices",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Thread control block (TCB)",
+     "type": "prerequisite",
+     "to": "switchFromTo thread-switching procedure",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Time slice",
+     "type": "prerequisite",
+     "to": "Weighted fair queuing",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Niceness of a thread",
+     "type": "applies_to",
+     "to": "Processor resource allocation (scheduling goal)",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Proportional-share scheduling",
+     "type": "prerequisite",
+     "to": "Achieving proportional shares through decay usage base priorities",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Higher-level resource manager for processor allocation",
+     "type": "contrasts",
+     "to": "Proportional-share scheduling",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Microsoft Windows priority-boost scheduling",
+     "type": "uses",
+     "to": "Base priority of a thread",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Spawning a child thread",
+     "type": "prerequisite",
+     "to": "POSIX threads (pthreads) API",
+     "fake": true,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Priority-ordered run queue",
+     "type": "prerequisite",
+     "to": "Thread priority",
+     "fake": true,
+     "basis": "inferred",
+     "valid": "no",
+     "useful": "no",
+     "why": "方向反了：应先懂线程优先级，才能理解按优先级排序的运行队列"
+    },
+    {
+     "from": "Preemptive multitasking",
+     "type": "uses",
+     "to": "Thread switching",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Runnable thread state",
+     "type": "contrasts",
+     "to": "Running thread state",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Waiting thread state",
+     "type": "prerequisite",
+     "to": "Microsoft Windows priority-boost scheduling",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Time slice",
+     "type": "prerequisite",
+     "to": "Frequent switching between runnable threads using time slices",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Hardware interrupt",
+     "type": "uses",
+     "to": "Interrupt handler",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Thread priority",
+     "type": "contrasts",
+     "to": "Niceness of a thread",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "CFS weight-based time slice calculation",
+     "type": "uses",
+     "to": "Thread niceness in Linux",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Priority-based dispatching and preemption",
+     "type": "prerequisite",
+     "to": "Earliest Deadline First scheduling",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Prioritizing threads based on past processor bursts",
+     "type": "contrasts",
+     "to": "Frequent switching between runnable threads using time slices",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Interrupt-driven thread preemption",
+     "type": "prerequisite",
+     "to": "CFS virtual runtime adjustment for new and waking threads",
+     "fake": true,
+     "basis": "inferred",
+     "valid": "no",
+     "useful": "no",
+     "why": "虚拟运行时间的调整规则不以中断抢占机制为前提"
+    },
+    {
+     "from": "Round-robin policy for equal-priority threads",
+     "type": "prerequisite",
+     "to": "Time slice",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "no",
+     "useful": "no",
+     "why": "方向反了：时间片是理解轮转的基础"
+    },
+    {
+     "from": "Thread priority",
+     "type": "prerequisite",
+     "to": "Dynamic-priority scheduling",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Hardware interrupt",
+     "type": "prerequisite",
+     "to": "Interrupt handler",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Program counter",
+     "type": "prerequisite",
+     "to": "switchFromTo thread-switching procedure",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Minimum-virtual-runtime thread selection in CFS",
+     "type": "uses",
+     "to": "Virtual runtime in CFS",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Dynamic-priority scheduling",
+     "type": "prerequisite",
+     "to": "Earliest Deadline First scheduling",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "CFS virtual runtime adjustment for new and waking threads",
+     "type": "contrasts",
+     "to": "Decay usage scheduling",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "no",
+     "useful": "no",
+     "why": "一为局部修正规则，一为整套优先级策略，层次不对等"
+    },
+    {
+     "from": "Denial of service by competing threads",
+     "type": "prerequisite",
+     "to": "Per-user thread limit",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Frequent switching between runnable threads using time slices",
+     "type": "applies_to",
+     "to": "Response time (computer system performance)",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "switchFromTo thread-switching procedure",
+     "type": "prerequisite",
+     "to": "yield thread procedure",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Spawning a child thread",
+     "type": "prerequisite",
+     "to": "Java thread API",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Minimum-virtual-runtime thread selection in CFS",
+     "type": "uses",
+     "to": "CFS virtual runtime adjustment for new and waking threads",
+     "fake": true,
+     "basis": "textbook",
+     "valid": "no",
+     "useful": "no",
+     "why": "选择规则的定义与步骤未用到该调整策略"
+    },
+    {
+     "from": "Completely Fair Scheduler",
+     "type": "uses",
+     "to": "Weighted round-robin scheduling",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Resource container",
+     "type": "applies_to",
+     "to": "Resource accounting for shared server threads",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Waiting thread state",
+     "type": "prerequisite",
+     "to": "Interleaving threads to keep the processor and I/O devices busy",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Dynamic-priority scheduling",
+     "type": "prerequisite",
+     "to": "Multilevel feedback queue scheduler",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Time slice",
+     "type": "prerequisite",
+     "to": "Thread switching",
+     "fake": true,
+     "basis": "inferred",
+     "valid": "no",
+     "useful": "no",
+     "why": "方向颠倒：时间片以线程切换为基础"
+    },
+    {
+     "from": "Thread switching",
+     "type": "prerequisite",
+     "to": "Cooperative multitasking",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Response time (computer system performance)",
+     "type": "prerequisite",
+     "to": "Trade-off between throughput and response time",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Throughput (computer system performance)",
+     "type": "prerequisite",
+     "to": "Cache coherence protocol",
+     "fake": true,
+     "basis": "inferred",
+     "valid": "no",
+     "useful": "no",
+     "why": "理解缓存一致性协议无需先懂吞吐量"
+    },
+    {
+     "from": "Thread",
+     "type": "prerequisite",
+     "to": "Thread lifetime",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "switchFromTo thread-switching procedure",
+     "type": "uses",
+     "to": "Program counter",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Round-robin policy for equal-priority threads",
+     "type": "prerequisite",
+     "to": "Thread priority",
+     "fake": true,
+     "basis": "inferred",
+     "valid": "no",
+     "useful": "no",
+     "why": "方向颠倒：应先懂线程优先级"
+    },
+    {
+     "from": "Thread",
+     "type": "prerequisite",
+     "to": "Multithreaded program",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Lottery scheduling",
+     "type": "is_a",
+     "to": "Proportional-share scheduling",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Worst-case simultaneous-start theorem for periodic threads",
+     "type": "prerequisite",
+     "to": "Feasibility test for fixed-priority real-time schedules",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Higher-level resource manager for processor allocation",
+     "type": "applies_to",
+     "to": "Processor resource allocation (scheduling goal)",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Hardware interrupt",
+     "type": "uses",
+     "to": "Preemptive multitasking",
+     "fake": true,
+     "basis": "textbook",
+     "valid": "no",
+     "useful": "no",
+     "why": "方向颠倒：抢占式多任务依赖硬件中断"
+    },
+    {
+     "from": "Decay usage scheduling",
+     "type": "applies_to",
+     "to": "Throughput (computer system performance)",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Preemptive multitasking",
+     "type": "applies_to",
+     "to": "Monopolization of the computer by threads",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Thread",
+     "type": "prerequisite",
+     "to": "Process as a Protection Environment",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Processor scheduler",
+     "type": "prerequisite",
+     "to": "Fixed-priority scheduling",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Thread switching",
+     "type": "implements",
+     "to": "Interleaving of concurrent threads on one processor",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Wait queue",
+     "type": "uses",
+     "to": "Waiting thread state",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Thread Synchronization",
+     "type": "uses",
+     "to": "Multithreaded Web Browser",
+     "fake": true,
+     "basis": "textbook",
+     "valid": "no",
+     "useful": "no",
+     "why": "Browser is only an example"
+    },
+    {
+     "from": "Thread switching",
+     "type": "is_a",
+     "to": "Thread dispatching",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Waiting thread state",
+     "type": "prerequisite",
+     "to": "Thread niceness in Linux",
+     "fake": true,
+     "basis": "inferred",
+     "valid": "no",
+     "useful": "no",
+     "why": "Niceness doesn't need waiting"
+    },
+    {
+     "from": "Completely Fair Scheduler",
+     "type": "is_a",
+     "to": "Proportional-share scheduling",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Thread switching",
+     "type": "prerequisite",
+     "to": "Interrupt-driven thread preemption",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Stack pointer",
+     "type": "prerequisite",
+     "to": "Per-thread stacks",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Resource accounting for shared server threads",
+     "type": "prerequisite",
+     "to": "Hierarchical proportional-share scheduling",
+     "fake": true,
+     "basis": "inferred",
+     "valid": "no",
+     "useful": "no",
+     "why": "Not a prerequisite"
+    },
+    {
+     "from": "Security issues of multithreading",
+     "type": "is_a",
+     "to": "Unwanted interactions between threads",
+     "fake": true,
+     "basis": "inferred",
+     "valid": "no",
+     "useful": "no",
+     "why": "Direction is reversed"
+    },
+    {
+     "from": "Prioritizing threads based on past processor bursts",
+     "type": "applies_to",
+     "to": "Response time (computer system performance)",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Minimum-virtual-runtime thread selection in CFS",
+     "type": "uses",
+     "to": "CFS weight-based time slice calculation",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Cooperative multitasking",
+     "type": "contrasts",
+     "to": "Preemptive multitasking",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Time slice",
+     "type": "uses",
+     "to": "Frequent switching between runnable threads using time slices",
+     "fake": true,
+     "basis": "inferred",
+     "valid": "no",
+     "useful": "no",
+     "why": "方向反了：是该策略用到时间片"
+    },
+    {
+     "from": "Run queue",
+     "type": "contrasts",
+     "to": "Wait queue",
+     "fake": false,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Resource accounting for shared server threads",
+     "type": "applies_to",
+     "to": "Resource container",
+     "fake": true,
+     "basis": "textbook",
+     "valid": "no",
+     "useful": "no",
+     "why": "方向反了：资源容器用来解决该记账问题"
+    },
+    {
+     "from": "Preemptive multitasking",
+     "type": "applies_to",
+     "to": "Hardware interrupt",
+     "fake": true,
+     "basis": "inferred",
+     "valid": "no",
+     "useful": "no",
+     "why": "硬件中断不是待解决问题，而是实现抢占的手段"
+    },
+    {
+     "from": "Thread switching",
+     "type": "prerequisite",
+     "to": "Preemptive multitasking",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Weighted round-robin scheduling",
+     "type": "is_a",
+     "to": "Proportional-share scheduling",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Frequent switching between runnable threads using time slices",
+     "type": "uses",
+     "to": "Interrupt-driven thread preemption",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    },
+    {
+     "from": "Multithreaded Web Browser",
+     "type": "applies_to",
+     "to": "Responsiveness as a Goal of Concurrent Threads",
+     "fake": false,
+     "basis": "inferred",
+     "valid": "no",
+     "useful": "no",
+     "why": "浏览器是响应性目标的示例，并非解决该目标"
+    },
+    {
+     "from": "Proportional-share scheduling",
+     "type": "prerequisite",
+     "to": "Achieving proportional shares through decay usage base priorities",
+     "fake": true,
+     "basis": "textbook",
+     "valid": "yes",
+     "useful": "yes",
+     "why": ""
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,3548 @@
+[
+ {
+  "id": "p41-3",
+  "type": "para",
+  "section": "2.1",
+  "printed": 21,
+  "text": "Computer programs consist of instructions, and computers carry out sequences of computational steps specified by those instructions. We call each sequence of computational steps that are strung together one after another a *thread*. The simplest programs to write are single-threaded, with instructions that should be executed one after another in a single sequence. However, in Section 2.2, you will learn how to write programs that produce more than one thread of execution, each an independent sequence of computational steps, with few if any ordering constraints between the steps in one thread and those in another. Multiple threads can also come into existence by running multiple programs, or by running the same program more than once.",
+  "spans": [
+   {
+    "pdf": 41,
+    "box": [
+     0.1593,
+     0.3074,
+     0.7541,
+     0.8352
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p41-4",
+  "type": "para",
+  "section": "2.1",
+  "printed": 21,
+  "text": "Note the distinction between a program and a thread; the program contains instructions, whereas the thread consists of the execution of those instructions. Even for single-threaded programs, this distinction matters. If a program contains a loop, then a very short program could give rise to a very long thread of execution. Also, running the same program ten times will give rise to ten threads, all executing one program. Figure 2.1 summarizes how threads arise from programs.",
+  "spans": [
+   {
+    "pdf": 41,
+    "box": [
+     0.1593,
+     0.3074,
+     0.7541,
+     0.8352
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p41-5",
+  "type": "para",
+  "section": "2.1",
+  "printed": 21,
+  "text": "Each thread has a lifetime, extending from the time its first instruction execution occurs until the time of its last instruction execution. If two threads have overlapping lifetimes, as illustrated in Figure 2.2, we say they are *concurrent*. One of the most fundamental goals of an operating system is to allow multiple threads to run concurrently on the same computer. That is, rather than waiting until the first thread has completed before a",
+  "spans": [
+   {
+    "pdf": 41,
+    "box": [
+     0.1593,
+     0.2487,
+     0.7541,
+     0.8352
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p42-1",
+  "type": "figure",
+  "section": "2.1",
+  "printed": 22,
+  "text": "Figure 2.1: Programs give rise to threads.\n图分四组，用方框和箭头画出程序控制流，再以空心箭头指向波浪线表示的线程：单线程程序（菱形分支加回边循环）产生一个线程 Thread；多个单线程程序（两个不同的流程图）分别产生 Thread A 和 Thread B；多线程程序经 Spawn 分出两个各自循环的分支，产生 Thread A 和 Thread B；同一单线程程序多次运行也产生 Thread A 和 Thread B。要表达的结论是程序产生线程。",
+  "spans": [
+   {
+    "pdf": 42,
+    "box": [
+     0.2394,
+     0.1799,
+     0.8374,
+     0.5928
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p42-2",
+  "type": "figure",
+  "section": "2.1",
+  "printed": 22,
+  "text": "Figure 2.2: Sequential and concurrent threads\n图中用波浪线表示线程的执行时间，分三种情形：“Sequential threads”中两个线程先后执行、时间不重叠；“Concurrent threads running simultaneously on two processors”中两个线程在两个处理器上同时执行；“Concurrent threads (with gaps in their executions) interleaved on one processor”中两个线程在一个处理器上交错执行，各分三段并留有间隙。",
+  "spans": [
+   {
+    "pdf": 42,
+    "box": [
+     0.2892,
+     0.6383,
+     0.7884,
+     0.8239
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p43-1",
+  "type": "para",
+  "section": "2.1",
+  "printed": 23,
+  "text": "second thread can run, it should be possible to divide the computer’s attention between them. If the computer hardware includes multiple processors, then it will naturally be possible to run threads concurrently, one per processor. However, the operating system’s users will often want to run more concurrent threads than the hardware has processors, for reasons described in Section 2.3. Therefore, the operating system will need to divide each processor’s attention between multiple threads. In this introductory textbook I will mostly limit myself to the case of all the threads needing to be run on a single processor. I will explicitly indicate those places where I do address the more general multi-processor case.",
+  "spans": [
+   {
+    "pdf": 43,
+    "box": [
+     0.1593,
+     0.1635,
+     0.7549,
+     0.8365
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p43-6",
+  "type": "para",
+  "section": "2.2",
+  "printed": 23,
+  "text": "Whenever a program initially starts running, the computer carries out the program’s instructions in a single thread. Therefore, if the program is in-tended to run in multiple threads, the original thread needs at some point to spawn off a child thread that does some actions, while the parent thread continues to do others. (For more than two threads, the program can repeat the thread-creation step.) Most programming languages have an application programming interface (or API) for threads that includes a way to create a child thread. In this section, I will use the Java API and the API for C that is called pthreads, for POSIX threads. (As you will see throughout the book, POSIX is a comprehensive specification for UNIX-like systems, including many APIs beyond just thread creation.)",
+  "spans": [
+   {
+    "pdf": 43,
+    "box": [
+     0.1593,
+     0.1635,
+     0.7549,
+     0.8365
+    ]
+   },
+   {
+    "pdf": 44,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8295
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p44-2",
+  "type": "para",
+  "section": "2.2",
+  "printed": 24,
+  "text": "Realistic multithreaded programming requires the control of thread interactions, using techniques I show in Chapter 4. Therefore, my examples in this chapter are quite simple, just enough to show the spawning of threads.",
+  "spans": [
+   {
+    "pdf": 44,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8295
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p44-3",
+  "type": "para",
+  "section": "2.2",
+  "printed": 24,
+  "text": "To demonstrate the independence of the two threads, I will have both the parent and the child thread respond to a timer. One will sleep three seconds and then print out a message. The other will sleep five seconds and then print out a message. Because the threads execute concurrently, the second message will appear approximately two seconds after the first. (In Programming Projects 2.1, 2.2, and 2.3, you can write a somewhat more realistic program, where one thread responds to user input and the other to the timer.)",
+  "spans": [
+   {
+    "pdf": 44,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.7443
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p44-4",
+  "type": "para",
+  "section": "2.2",
+  "printed": 24,
+  "text": "Figure 2.3 shows the Java version of this program. The main program first creates a Thread object called childThread. The Runnable object associated with the child thread has a run method that sleeps three seconds (expressed as 3000 milliseconds) and then prints a message. This run method starts running when the main procedure invokes childThread.start(). Because the run method is in a separate thread, the main thread can continue on to the subsequent steps, sleeping five seconds (5000 milliseconds) and printing its own message.",
+  "spans": [
+   {
+    "pdf": 44,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8295
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p44-5",
+  "type": "para",
+  "section": "2.2",
+  "printed": 24,
+  "text": "Figure 2.4 is the equivalent program in C, using the pthreads API. The child procedure sleeps three seconds and prints a message. The main procedure creates a child_thread running the child procedure, and then itself sleeps five seconds and prints a message. The most significant difference from the Java API is that pthread_create both creates the child thread and starts it running, whereas in Java those are two separate steps.",
+  "spans": [
+   {
+    "pdf": 44,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.7443
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p44-6",
+  "type": "para",
+  "section": "2.2",
+  "printed": 24,
+  "text": "In addition to portable APIs, such as the Java and pthreads APIs, many systems provide their own non-portable APIs. For example, Microsoft Windows has the Win32 API, with procedures such as CreateThread and Sleep. In Programming Project 2.4, you can modify the program from Figure 2.4 to use this API.",
+  "spans": [
+   {
+    "pdf": 44,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8295
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p45-1",
+  "type": "algorithm",
+  "section": "2.2",
+  "printed": 25,
+  "text": "public class Simple2Threads {\n  public static void main(String args[]){\n    Thread childThread = new Thread(new Runnable(){\n        public void run(){\n          sleep(3000);\n          System.out.println(\"Child is done sleeping 3 seconds.\");\n        }\n      });\n    childThread.start();\n    sleep(5000);\n    System.out.println(\"Parent is done sleeping 5 seconds.\");\n  }\n\n  private static void sleep(int milliseconds){\n    try{\n      Thread.sleep(milliseconds);\n    } catch(InterruptedException e){\n      // ignore this exception; it won't happen anyhow\n    }\n  }\n}\nFigure 2.3: A simple multithreaded program in Java",
+  "spans": [
+   {
+    "pdf": 45,
+    "box": [
+     0.1495,
+     0.2986,
+     0.7884,
+     0.7045
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p46-1",
+  "type": "algorithm",
+  "section": "2.2",
+  "printed": 26,
+  "text": "#include <pthread.h>\n#include <unistd.h>\n#include <stdio.h>\n\nstatic void *child(void *ignored){\n  sleep(3);\n  printf(\"Child is done sleeping 3 seconds.\\n\");\n  return NULL;\n}\n\nint main(int argc, char *argv[]){\n  pthread_t child_thread;\n  int code;\n\n  code = pthread_create(&child_thread, NULL, child, NULL);\n  if(code){\n    fprintf(stderr, \"pthread_create failed with code %d\\n\", code);\n  }\n  sleep(5);\n  printf(\"Parent is done sleeping 5 seconds.\\n\");\n  return 0;\n}\nFigure 2.4: A simple multithreaded program in C",
+  "spans": [
+   {
+    "pdf": 46,
+    "box": [
+     0.2304,
+     0.2847,
+     0.8668,
+     0.7121
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p47-2",
+  "type": "para",
+  "section": "2.3",
+  "printed": 27,
+  "text": "You have now seen how a single execution of one program can result in more than one thread. Presumably, you were already at least somewhat familiar with generating multiple threads by running multiple programs, or by running the same program multiple times. Regardless of how the threads come into being, we are faced with a question. Why is it desirable for the computer to execute multiple threads concurrently, rather than waiting for one to finish before starting another? Fundamentally, most uses for concurrent threads serve one of two goals:",
+  "spans": [
+   {
+    "pdf": 47,
+    "box": [
+     0.1593,
+     0.1604,
+     0.7557,
+     0.8447
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p47-3",
+  "type": "para",
+  "section": "2.3",
+  "printed": 27,
+  "text": "**Responsiveness:** allowing the computer system to respond quickly to something external to the system, such as a human user or another computer system. Even if one thread is in the midst of a long computation, another thread can respond to the external agent. Our example programs in Section 2.2 illustrated responsiveness: both the parent and the child thread responded to a timer.",
+  "spans": [
+   {
+    "pdf": 47,
+    "box": [
+     0.1593,
+     0.1604,
+     0.7557,
+     0.8447
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p47-4",
+  "type": "para",
+  "section": "2.3",
+  "printed": 27,
+  "text": "**Resource utilization:** keeping most of the hardware resources busy most of the time. If one thread has no need for a particular piece of hardware, another may be able to make productive use of it.",
+  "spans": [
+   {
+    "pdf": 47,
+    "box": [
+     0.1593,
+     0.1944,
+     0.7557,
+     0.8447
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p47-5",
+  "type": "para",
+  "section": "2.3",
+  "printed": 27,
+  "text": "Each of these two general themes has many variations, some of which we explore in the remainder of this section. A third reason why programmers sometimes use concurrent threads is as a tool for modularization. With this, a complex system may be decomposed into a group of interacting threads.",
+  "spans": [
+   {
+    "pdf": 47,
+    "box": [
+     0.1593,
+     0.1604,
+     0.7557,
+     0.8447
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p47-6",
+  "type": "para",
+  "section": "2.3",
+  "printed": 27,
+  "text": "Let’s start by considering the responsiveness of a web server, which provides many client computers with the specific web pages they request over the Internet. Whenever a client computer makes a network connection to the server, it sends a sequence of bytes that contain the name of the desired web page. Therefore, before the server program can respond, it needs to read in those bytes, typically using a loop that continues reading in bytes from the network connection until it sees the end of the request. Suppose one of the clients is connecting using a very slow network connection, perhaps via a dial-up modem. The server may read the first part of the request and then have to wait a considerable length of time before the rest of the request arrives over the network. What happens to other clients in the meantime? It would be unacceptable for a whole website to grind to a halt, unable to serve any clients, just waiting for one slow client to finish issuing its request. One way some web servers avoid this unacceptable situation is by using multiple threads, one for each client connection, so that even ifone thread is waiting for data from one client, other threads can continue interacting with the other clients. Figure 2.5 illustrates the unacceptable single-threaded web server and the more realistic multithreaded one.",
+  "spans": [
+   {
+    "pdf": 47,
+    "box": [
+     0.1593,
+     0.1604,
+     0.7557,
+     0.8447
+    ]
+   },
+   {
+    "pdf": 48,
+    "box": [
+     0.241,
+     0.1629,
+     0.8391,
+     0.8302
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p48-2",
+  "type": "para",
+  "section": "2.3",
+  "printed": 28,
+  "text": "On the client side, a web browser may also illustrate the need for responsiveness. Suppose you start loading in a very large web page, which takes considerable time to download. Would you be happy if the computer froze up until the download finished? Probably not. You expect to be able to work on a spreadsheet in a different window, or scroll through the first part of the web page to read as much as has already downloaded, or at least click on the Stop button to give up on the time-consuming download. Each of these can be handled by having one thread tied up loading the web page over the network, while another thread is responsive to your actions at the keyboard and mouse.",
+  "spans": [
+   {
+    "pdf": 48,
+    "box": [
+     0.241,
+     0.1629,
+     0.8391,
+     0.8302
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p48-3",
+  "type": "para",
+  "section": "2.3",
+  "printed": 28,
+  "text": "This web browser scenario also lets me foreshadow later portions of the textbook concerning the controlled interaction between threads. Note that I sketched several different things you might want to do while the web page downloaded. In the first case, when you work on a spreadsheet, the two concurrent threads have almost nothing to do with one another, and the operating system’s job, beyond allowing them to run concurrently, will mostly consist of isolating each from the other, so that a bug in the web browser doesn’t overwrite part of your spreadsheet, for example. This is generally done by encapsulating the threads in separate protection environments known as processes, as we will discuss in Chapters 6 and 7. (Some systems call processes tasks, while others use task as a synonym for thread.) If, on the other hand, you continue using the browser’s user interface while the download continues, the concurrent threads are closely related parts of asingle application, and the operating system need not isolate the threads from one another. However, it may still need to provide mechanisms for regulating their interaction. For example, some coordination between the downloading thread and the user-interface thread is needed to ensure that you can scroll through as much of the page as has been downloaded, but no further. This coordination between threads is known as *synchronization* and is the topic of Chapters 4 and 5.",
+  "spans": [
+   {
+    "pdf": 48,
+    "box": [
+     0.241,
+     0.1629,
+     0.8391,
+     0.8302
+    ]
+   },
+   {
+    "pdf": 49,
+    "box": [
+     0.1593,
+     0.1635,
+     0.7549,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p48-4",
+  "type": "figure",
+  "section": "2.3",
+  "printed": 28,
+  "text": "Figure 2.5: Single-threaded and multithreaded web servers\n图分左右两栏：左栏“Single-threaded web server”中，服务器只有一个线程，与“Slow client”双向通信，另外两个“Other clients”发向服务器的请求标为“Blocked”。右栏“Multi-threaded web server”中，服务器有三个线程，分别与一个慢客户端和两个其他客户端双向通信，表明多线程服务器不会因某个慢客户端而阻塞其他客户端。",
+  "spans": [
+   {
+    "pdf": 48,
+    "box": [
+     0.241,
+     0.1629,
+     0.8391,
+     0.8302
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p49-2",
+  "type": "para",
+  "section": "2.3",
+  "printed": 29,
+  "text": "Turning to the utilization of hardware resources, the most obvious scenario is when you have a dual-processor computer. In this case, if the system ran only one thread at a time, only half the processing capacity would ever be used. Even if the human user of the computer system doesn’t have more than one task to carry out, there may be useful housekeeping work to keep the second processor busy. For example, most operating systems, if asked to allocate memory for an application program’s use, will store all zeros into the memory first. Rather than holding up each memory allocation while the zeroing is done, the operating system can have a thread that proactively zeros out unused memory, so that when needed, it will be all ready. If this housekeeping work (zeroing of memory) were done on demand, it would slow down the system’s real work; by using a concurrent thread to utilize the available hardware more fully, the performance is improved. This example also illustrates that not all threads need to come from user programs. A thread can be part of the operating system itself, as in the example of the thread zeroing out unused memory.",
+  "spans": [
+   {
+    "pdf": 49,
+    "box": [
+     0.1593,
+     0.1635,
+     0.7549,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p49-3",
+  "type": "para",
+  "section": "2.3",
+  "printed": 29,
+  "text": "Even in a single-processor system, resource utilization considerations may justify using concurrent threads. Remember that a computer system contains hardware resources, such as disk drives, other than the processor. Suppose you have two tasks to complete on your PC: you want to scan all the files on disk for viruses, and you want to do a complicated photo-realistic rendering of a three-dimensional scene including not only solid objects, but also shadows cast on partially transparent smoke clouds. From experience, you know that each of these will take about an hour. If you do one and then the other, it will take two hours. If instead you do the two concurrently—running the virus scanner in one window while you run the graphics rendering program in another window—you may be pleasantly surprised to find both jobs done in only an hour and a half.",
+  "spans": [
+   {
+    "pdf": 49,
+    "box": [
+     0.1593,
+     0.1635,
+     0.7549,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p49-4",
+  "type": "para",
+  "section": "2.3",
+  "printed": 29,
+  "text": "The explanation for the half-hour savings in elapsed time is that the virus scanning program spends most of its time using the disk drive to read files, with only modest bursts of processor activity each time the disk completes a read request, whereas the rendering program spends most of its time doing processing, with very little disk activity. As illustrated in Figure 2.6, runningthem in sequence leaves one part of the computer’s hardware idle much of the time, whereas running the two concurrently keeps the processor and disk drive both busy, improving the overall system efficiency. Of course, this assumes the operating system’s scheduler is smart enough to let the virus scanner have the processor’s attention (briefly) whenever a disk request completes, rather than making it wait for the rendering program. I will address this issue in Chapter 3.",
+  "spans": [
+   {
+    "pdf": 49,
+    "box": [
+     0.1593,
+     0.1635,
+     0.7549,
+     0.8485
+    ]
+   },
+   {
+    "pdf": 50,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8359
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p50-2",
+  "type": "para",
+  "section": "2.3",
+  "printed": 30,
+  "text": "As you have now seen, threads can come from multiple sources and serve multiple roles. They can be internal portions of the operating system, as in the example of zeroing out memory, or part of the user’s application software. In the latter case, they can either be dividing up the work within a multithreaded process, such as the web server and web browser examples, or can come from multiple independent processes, as when a web browser runs in one window and a spreadsheet in another. Regardless of these variations, the typical reasons for running the threads concurrently remain unchanged: either to provide increased responsiveness or to improve system efficiency by more fully utilizing the hardware. Moreover, the basic mechanism used to divide the processor’s attention among multiple threads remains the same in these different cases as well; I describe that mechanism in Sections 2.4 and 2.5. Of course, some cases require the additional protection mechanisms provided by processes, which we discuss in Chapters 6 and 7. However, even then, it is still necessary to leave off work on one thread and pick up work on another.",
+  "spans": [
+   {
+    "pdf": 50,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8359
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p50-4",
+  "type": "para",
+  "section": "2.4",
+  "printed": 30,
+  "text": "In order for the operating system to have more than one thread underway on a processor, the system needs to have some mechanism for switching attention between threads. In particular, there needs to be some way to leave off from in the middle of a thread’s sequence of instructions, work for a while on other threads, and then pick back up in the original thread right where it left off. In order to explain thread switching as simply as possible, I will initially assume that each thread is executing code that contains, every once in a while, explicit instructions to temporarily switch to another thread. Once you understand this mechanism, I can then build on it for the more realistic case where the thread contains no explicit thread-switching points, but rather is automatically interrupted for thread switches.",
+  "spans": [
+   {
+    "pdf": 50,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8359
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p51-3",
+  "type": "para",
+  "section": "2.4",
+  "printed": 31,
+  "text": "Our goal is that the steps of each thread form a coherent execution sequence. That is, from the perspective of thread A, its execution should not be much different from one in which A1 through A8 occurred consecutively, without interruption, and similarly for thread B’s steps B1 through B9. Suppose, for example, steps A1 and A2 load two values from memory into registers, A3 adds them, placing the sum in a register, and A4 doubles that register’s contents, so as to get twice the sum. In this case, we want to make sure that A4 really does double the sum computed by A1 through A3, rather than doubling some other value that thread B’s steps B1 through B3 happen to store in the same register. Thus, we can see that switching threads cannot simply be a matter of a jump instruction transferring control to the appropriate instruction in the other thread. At a minimum, we will also have to save registers into memory and restore them from there, so that when a thread resumes execution, its own values will be back in the registers.",
+  "spans": [
+   {
+    "pdf": 51,
+    "box": [
+     0.1593,
+     0.1244,
+     0.7541,
+     0.8321
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p53-1",
+  "type": "para",
+  "section": "2.4",
+  "printed": 33,
+  "text": "other thread last left off, such as the switch from A5 to B4 in the preceding example. To support switching threads, the operating system will need to keep information about each thread, such as at what point that thread should resume execution. If this information is stored in a block of memory for each thread, then we can use the addresses of those memory areas to refer to the threads. The block of memory containing information about a thread is called a **thread control block** or **task control block** (**TCB**). Thus, another way of saying that we use the addresses of these blocks is to say that we use pointers to thread control blocks to refer to threads.",
+  "spans": [
+   {
+    "pdf": 53,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p53-2",
+  "type": "para",
+  "section": "2.4",
+  "printed": 33,
+  "text": "Our fundamental thread-switching mechanism will be the switchFromTo procedure, which takes two of these thread control block pointers as parameters: one specifying the thread that is being switched out of, and one specifying the next thread, which is being switched into. In our running example, A and B are pointer variables pointing to the two threads’ control blocks, which we use alternately in the roles of outgoing thread and next thread. For example, the program for thread A contains code after instruction A5 to switch from A to B, and the program for thread B contains code after instruction B3 to switch from B to A. Of course, this assumes that each thread knows both its own identity and the identity of the thread to switch to. Later, we will see how this unrealistic assumption can be eliminated. For now, though, let’s see how we could write the switchFromTo procedure so that switchFromTo(A, B) would save the current execution status information into the structure pointed to by A, read back previously saved information from the structure pointed to by B, and resume where thread B left off.",
+  "spans": [
+   {
+    "pdf": 53,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p53-3",
+  "type": "para",
+  "section": "2.4",
+  "printed": 33,
+  "text": "We already saw that the execution status information to save includes not only a position in the program, often called the **program counter** (**PC**) or **instruction pointer** (**IP**), but also the contents of registers. Another critical part of the execution status for programs compiled with most higher level language compilers is a portion of the memory used to store a stack, along with a stack pointer register that indicates the position in memory of the current top of the stack. You likely have encountered this form of storage in some prior course—computer organization, programming language principles, or even introduction to computer science. If not, Appendix A provides the information you will need before proceeding with the remainder of this chapter.",
+  "spans": [
+   {
+    "pdf": 53,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p53-4",
+  "type": "para",
+  "section": "2.4",
+  "printed": 33,
+  "text": "When a thread resumes execution, it must find the stack the way it left it. For example, suppose thread A pushes two items on the stack and then is put on hold for a while, during which thread B executes. When thread A resumes execution, it should find the two items it pushed at the top of thestack—even if thread B did some pushing of its own and has not yet gotten around to popping. We can arrange for this by giving each thread its own stack, setting aside a separate portion of memory for each of them. When thread A is executing, the *stack pointer* (or SP register) will be pointing somewhere within thread A’s stack area, indicating how much of that area is occupied at that time. Upon switching to thread B, we need to save away A’s stack pointer, just like other registers, and load in thread B’s stack pointer. That way, while thread B is executing, the stack pointer will move up and down within B’s stack area, in accordance with B’s own pushes and pops.",
+  "spans": [
+   {
+    "pdf": 53,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8479
+    ]
+   },
+   {
+    "pdf": 54,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8374,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p54-2",
+  "type": "para",
+  "section": "2.4",
+  "printed": 34,
+  "text": "Having discovered this need to have separate stacks and switch stack pointers, we can simplify the saving of all other registers by pushing them onto the stack before switching and popping them off the stack after switching, as shown in Figure 2.8. We can use this approach to outline the code for switching from the outgoing thread to the next thread, using outgoing and next as the two pointers to thread control blocks. (When switching from A to B, outgoing will be A and next will be B. Later, when switching back from B to A, outgoing will be B and next will be A.) We will use outgoing->SP and outgoing->IP to refer to two slots within the structure pointed to by outgoing, the slot used to save the stack pointer and the one used to save the instruction pointer. With these assumptions, our code has the following general form:",
+  "spans": [
+   {
+    "pdf": 54,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8374,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p54-3",
+  "type": "algorithm",
+  "section": "2.4",
+  "printed": 34,
+  "text": "  push each register on the (outgoing thread’s) stack\n  store the stack pointer into outgoing->SP\n  load the stack pointer from next->SP\n  store label L’s address into outgoing->IP\n  load in next->IP and jump to that address\nL:\n  pop each register from the (resumed outgoing thread’s) stack",
+  "spans": [
+   {
+    "pdf": 54,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8374,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p54-4",
+  "type": "para",
+  "section": "2.4",
+  "printed": 34,
+  "text": "Note that the code before the label (L) is done at the time of switching away from the outgoing thread, whereas the code after that label is done later, upon resuming execution when some other thread switches back to the original one.",
+  "spans": [
+   {
+    "pdf": 54,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8374,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p54-5",
+  "type": "para",
+  "section": "2.4",
+  "printed": 34,
+  "text": "This code not only stores the outgoing thread’s stack pointer away, but also restores the next thread’s stack pointer. Later, the same code will be used to switch back. Therefore, we can count on the original thread’s stack pointer to have been restored when control jumps to label L. Thus, when the registers are popped, they will be popped from the original thread’s stack, matching the pushes at the beginning of the code.",
+  "spans": [
+   {
+    "pdf": 54,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8374,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p55-1",
+  "type": "figure",
+  "section": "2.4",
+  "printed": 35,
+  "text": "Figure 2.8: Saving registers in thread control blocks and per-thread stacks\n图中左半部分是“IP and SP registers”列（依次为 A、B、A 的 IP 和 SP），与 A's TCB、B's TCB（各存 resumption IP and SP）之间用箭头交替连接；右半部分是“Other registers”列（依次为 A、B、A 的 data），与 A's stack、B's stack（各存 saved registers）之间用箭头交替连接。图示表明线程切换时，IP 和 SP 保存在 TCB 中并从中恢复，其他寄存器则保存在各线程自己的栈中并从中恢复。",
+  "spans": [
+   {
+    "pdf": 55,
+    "box": [
+     0.1593,
+     0.161,
+     0.7549,
+     0.8056
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p55-3",
+  "type": "para",
+  "section": "2.4",
+  "printed": 35,
+  "text": "This is real code extracted from the Linux kernel, though with some peripheral complications left out. The stack pointer register is named %esp, and when this code starts running, the registers known as %ebx and %esi contain the outgoing and next pointers, respectively. Each of those pointers is the address of a thread control block. The location at offset 812 within the TCB contains the thread’s instruction pointer, and the location at offset 816 contains the thread’s stack pointer. (That is, these memory locations contain the instruction pointer and stack pointer to use when resuming that thread’s execution.) The code surrounding the thread switch does not keep any important values in most of the other registers; only the special flags register and the register named %ebp need to be saved and restored. With that as background, here is the code, with explanatory comments:",
+  "spans": [
+   {
+    "pdf": 55,
+    "box": [
+     0.1593,
+     0.4066,
+     0.7663,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p56-2",
+  "type": "para",
+  "section": "2.4",
+  "printed": 36,
+  "text": "Having seen the core idea of how a processor is switched from running one thread to running another, we can now eliminate the assumption that each thread switch contains the explicit names of the outgoing and next threads. That is, we want to get away from having to name threads A and B in switchFromTo(A, B). It is easy enough to know which thread is being switched away from, if we just keep track at all times of the currently running thread, for example, by storing a pointer to its control block in a global variable called current. That leaves the question of which thread is being selected to run next. What we will do is have the operating system keep track of all the threads in some sort of data structure, such as a list. There will be a procedure, chooseNextThread(), which consults that data structure and, using some scheduling policy, decides which thread to run next. In Chapter 3, I will explain how this scheduling is done; for now, take it as a black box. Using this tool, one can write a procedure, yield(), which performs the following four steps:",
+  "spans": [
+   {
+    "pdf": 56,
+    "box": [
+     0.2418,
+     0.1622,
+     0.8391,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p56-3",
+  "type": "algorithm",
+  "section": "2.4",
+  "printed": 36,
+  "text": "outgoing = current;\nnext = chooseNextThread();\ncurrent = next;   // so the global variable will be right\nswitchFromTo(outgoing, next);",
+  "spans": [
+   {
+    "pdf": 56,
+    "box": [
+     0.2418,
+     0.3453,
+     0.8382,
+     0.6824
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p56-4",
+  "type": "para",
+  "section": "2.4",
+  "printed": 36,
+  "text": "Now, every time a thread decides it wants to take a break and let other threads run for a while, it can just invoke yield(). This is essentially the approach taken by real systems, such as Linux. One complication in a multiprocessor system is that the current thread needs to be recorded on a per-processor basis.",
+  "spans": [
+   {
+    "pdf": 56,
+    "box": [
+     0.2418,
+     0.3453,
+     0.8391,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p56-5",
+  "type": "para",
+  "section": "2.4",
+  "printed": 36,
+  "text": "Thread switching is often called context switching, because it switches from the execution context of one thread to that of another thread. Many authors, however, use the phrase context switching differently, to refer to switching processes with their protection contexts—a topic we will discussin Chapter 7. If the distinction matters, the clearest choice is to avoid the ambiguous term *context switching* and use the more specific *thread switching* or *process switching*.",
+  "spans": [
+   {
+    "pdf": 56,
+    "box": [
+     0.2418,
+     0.3453,
+     0.8391,
+     0.8485
+    ]
+   },
+   {
+    "pdf": 57,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7557,
+     0.7847
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p57-2",
+  "type": "para",
+  "section": "2.4",
+  "printed": 37,
+  "text": "Thread switching is the most common form of *dispatching* a thread, that is, of causing a processor to execute it. The only way a thread can be dispatched without a thread switch is if a processor is idle.",
+  "spans": [
+   {
+    "pdf": 57,
+    "box": [
+     0.1593,
+     0.2146,
+     0.7557,
+     0.7847
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p57-4",
+  "type": "para",
+  "section": "2.5",
+  "printed": 37,
+  "text": "At this point, I have explained thread switching well enough for systems that employ *cooperative multitasking*, that is, where each thread’s program contains explicit code at each point where a thread switch should occur. However, more realistic operating systems use what is called *preemptive multitasking*, in which the program’s code need not contain any thread switches, yet thread switches will none the less automatically be performed from time to time.",
+  "spans": [
+   {
+    "pdf": 57,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7557,
+     0.7847
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p57-5",
+  "type": "para",
+  "section": "2.5",
+  "printed": 37,
+  "text": "One reason to prefer preemptive multitasking is because it means that buggy code in one thread cannot hold all others up. Consider, for example, a loop that is expected to iterate only a few times; it would seem safe, in a cooperative multitasking system, to put thread switches only before and after it, rather than also in the loop body. However, a bug could easily turn the loop into an infinite one, which would hog the processor forever. With preemptive multitasking, the thread may still run forever, but at least from time to time it will be put on hold and other threads allowed to progress.",
+  "spans": [
+   {
+    "pdf": 57,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7614,
+     0.8359
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p57-6",
+  "type": "para",
+  "section": "2.5",
+  "printed": 37,
+  "text": "Another reason to prefer preemptive multitasking is that it allows thread switches to be performed when they best achieve the goals of responsiveness and resource utilization. For example, the operating system can preempt a thread when input becomes available for a waiting thread or when a hardware device falls idle.",
+  "spans": [
+   {
+    "pdf": 57,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7614,
+     0.8359
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p57-7",
+  "type": "para",
+  "section": "2.5",
+  "printed": 37,
+  "text": "Even with preemptive multitasking, it may occasionally be useful for a thread to voluntarily give way to the other threads, rather than to run as long as it is allowed. Therefore, even preemptive systems normally provide yield(). The name varies depending on the API, but often has yield in it; for example, the pthreads API uses the name sched_yield(). One exception to this naming pattern is the Win32 API of Microsoft Windows, which uses the name SwitchToThread() for the equivalent of yield().",
+  "spans": [
+   {
+    "pdf": 57,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7614,
+     0.8359
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p57-8",
+  "type": "para",
+  "section": "2.5",
+  "printed": 37,
+  "text": "Preemptive multitasking does not need any fundamentally different thread switching mechanism; it simply needs the addition of a hardware interrupt mechanism. In case you are not familiar with how interrupts work, I willfirst take a moment to review this aspect of hardware organization.",
+  "spans": [
+   {
+    "pdf": 57,
+    "box": [
+     0.1593,
+     0.2885,
+     0.7614,
+     0.8359
+    ]
+   },
+   {
+    "pdf": 58,
+    "box": [
+     0.2418,
+     0.1635,
+     0.8382,
+     0.8302
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p58-2",
+  "type": "para",
+  "section": "2.5",
+  "printed": 38,
+  "text": "Normally a processor will execute consecutive instructions one after another, deviating from sequential flow only when directed by an explicit jump instruction or by some variant such as the ret instruction used in the Linux code for thread switching. However, there is always some mechanism by which external hardware (such as a disk drive or a network interface) can signal that it needs attention. A hardware timer can also be set to demand attention periodically, such as every millisecond. When an I/O device or timer needs attention, an *interrupt* occurs, which is almost as though a procedure call instruction were forcibly inserted between the currently executing instruction and the next one. Thus, rather than moving on to the program’s next instruction, the processor jumps off to the special procedure called the *interrupt handler*.",
+  "spans": [
+   {
+    "pdf": 58,
+    "box": [
+     0.2418,
+     0.1635,
+     0.8382,
+     0.8302
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p58-3",
+  "type": "para",
+  "section": "2.5",
+  "printed": 38,
+  "text": "The interrupt handler, which is part of the operating system, deals with the hardware device and then executes a *return from interrupt* instruction, which jumps back to the instruction that had been about to execute when the interrupt occurred. Of course, in order for the program’s execution to continue as expected, the interrupt handler needs to be careful to save all the registers at the start and restore them before returning.",
+  "spans": [
+   {
+    "pdf": 58,
+    "box": [
+     0.2418,
+     0.1635,
+     0.8382,
+     0.8302
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p58-4",
+  "type": "para",
+  "section": "2.5",
+  "printed": 38,
+  "text": "Using this interrupt mechanism, an operating system can provide preemptive multitasking. When an interrupt occurs, the interrupt handler first saves the registers to the current thread’s stack and takes care of the immediate needs, such as accepting data from a network interface controller or updating the system’s idea of the current time by one millisecond. Then, rather than simply restoring the registers and executing a return from interrupt instruction, the interrupt handler checks whether it would be a good time to preempt the current thread and switch to another.",
+  "spans": [
+   {
+    "pdf": 58,
+    "box": [
+     0.2418,
+     0.1635,
+     0.8382,
+     0.8302
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p58-5",
+  "type": "para",
+  "section": "2.5",
+  "printed": 38,
+  "text": "For example, if the interrupt signaled the arrival of data for which a thread had long been waiting, it might make sense to switch to that thread. Or, if the interrupt was from the timer and the current thread had been executing for a long time, it may make sense to give another thread a chance. These policy decisions are related to scheduling, the topic of Chapter 3.",
+  "spans": [
+   {
+    "pdf": 58,
+    "box": [
+     0.2418,
+     0.1812,
+     0.8382,
+     0.8302
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p58-6",
+  "type": "para",
+  "section": "2.5",
+  "printed": 38,
+  "text": "In any case, if the operating system decides to preempt the current thread, the interrupt handler switches threads using a mechanism such as the switchFromTo procedure. This switching of threads includes switching to the new thread’s stack, so when the interrupt handler restores registers before returning, it will be restoring the new thread’s registers. The previously running thread’s register values will remain safely on its own stack until that thread is resumed.",
+  "spans": [
+   {
+    "pdf": 58,
+    "box": [
+     0.2418,
+     0.1635,
+     0.8382,
+     0.8302
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p59-3",
+  "type": "para",
+  "section": "2.6",
+  "printed": 39,
+  "text": "Security issues arise when some threads are unable to execute because others are hogging the computer’s attention. Security issues also arise because of unwanted interactions between threads. Unwanted interactions include a thread writing into storage that another thread is trying to use or reading from storage another thread considers confidential. These problems are most likely to arise if the programmer has a difficult time understanding how the threads may interact with one another.",
+  "spans": [
+   {
+    "pdf": 59,
+    "box": [
+     0.1593,
+     0.1597,
+     0.7541,
+     0.7241
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p59-4",
+  "type": "para",
+  "section": "2.6",
+  "printed": 39,
+  "text": "The security section in Chapter 3 addresses the problem of some threads monopolizing the computer. The security sections in Chapters 4, 5, and 7 address the problem of controlling threads’ interaction. Each of these chapters also has a strong emphasis on design approaches that make interactions easy to understand, thereby minimizing the risks that arise from incomplete understanding.",
+  "spans": [
+   {
+    "pdf": 59,
+    "box": [
+     0.1593,
+     0.1597,
+     0.7541,
+     0.5366
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p65-3",
+  "type": "para",
+  "section": "3.1",
+  "printed": 45,
+  "text": "In Chapter 2 you saw that operating systems support the concurrent execution of multiple threads by repeatedly switching each processor’s attention from one thread to another. This switching implies that some mechanism, known as a scheduler, is needed to choose which thread to run at each time. Other system resources may need scheduling as well; for example, if several threads read from the same disk drive, a disk scheduler may place them in order. For simplicity, I will consider only processor scheduling. Normally, when people speak of scheduling, they mean processor scheduling; similarly, the scheduler is understood to mean the processor scheduler.",
+  "spans": [
+   {
+    "pdf": 65,
+    "box": [
+     0.1593,
+     0.2481,
+     0.7541,
+     0.8352
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p65-4",
+  "type": "para",
+  "section": "3.1",
+  "printed": 45,
+  "text": "A scheduler should make decisions in a way that keeps the computer system’s users happy. For example, picking the same thread all the time and completely ignoring the others would generally not be a good scheduling policy. Unfortunately, there is no one policy that will make all users happy all the time. Sometimes the reason is as simple as different users having conflicting desires: for example, user A wants task A completed quickly, while user B wants task B completed quickly. Other times, though, the relative merits of different scheduling policies will depend not on whom you ask, but rather on the context in which you ask. As a simple example, a student enrolled in several courses is unlikely to decide which assignment to work on without considering when the assignments are due.",
+  "spans": [
+   {
+    "pdf": 65,
+    "box": [
+     0.1593,
+     0.2481,
+     0.7541,
+     0.8352
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p65-5",
+  "type": "para",
+  "section": "3.1",
+  "printed": 45,
+  "text": "Because scheduling policies need to respond to context, operating systems provide scheduling mechanisms that leave the user in charge of more subtle policy choices. For example, an operating system may provide a mechanism for running whichever thread has the highest numerical priority,while leaving the user the job of assigning priorities to the threads. Even so, no one mechanism (or general family of policies) will suit all goals. Therefore, I spend much of this chapter describing the different goals that users have for schedulers and the mechanisms that can be used to achieve those goals, at least approximately. Particularly since users may wish to achieve several conflicting goals, they will generally have to be satisfied with “good enough.”",
+  "spans": [
+   {
+    "pdf": 65,
+    "box": [
+     0.1593,
+     0.3074,
+     0.7541,
+     0.8352
+    ]
+   },
+   {
+    "pdf": 66,
+    "box": [
+     0.241,
+     0.1629,
+     0.8382,
+     0.8365
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p66-2",
+  "type": "para",
+  "section": "3.1",
+  "printed": 46,
+  "text": "Before I get into the heavily values-laden scheduling issues, though, I will present one goal everyone can agree upon: A thread that can make productive use of a processor should always be preferred over one that is waiting for something, such as the completion of a time delay or the arrival of input. In Section 3.2, you will see how schedulers arrange for this by keeping track of each thread’s state and scheduling only those that can run usefully.",
+  "spans": [
+   {
+    "pdf": 66,
+    "box": [
+     0.241,
+     0.1629,
+     0.8382,
+     0.8365
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p66-5",
+  "type": "para",
+  "section": "3.2",
+  "printed": 46,
+  "text": "A typical thread will have times when it is waiting for some event, unable to execute any useful instructions until the event occurs. Consider a web server that reads a client’s request from the network, reads the requested web page from disk, and then sends the page over the network to the client. Initially the server thread is waiting for the network interface to have some data available. If the server thread were scheduled on a processor while it was waiting, the best it could do would be to execute a loop that checked over and over whether any data has arrived—hardly a productive use of theprocessor’s time. Once data is available from the network, the server thread can execute some useful instructions to read the bytes in and check whether the request is complete. If not, the server needs to go back to waiting for more data to arrive. Once the request is complete, the server will know what page to load from disk and can issue the appropriate request to the disk drive. At that point, the thread once again needs to wait until such time as the disk has completed the requisite physical movements to locate the page. To take a different example, a video display program may display one frame of video and then wait some fraction of a second before displaying the next so that the movie doesn’t play too fast. All the thread could do between frames would be to keep checking the computer’s real-time clock to see whether enough time had elapsed—again, not a productive use of the processor.",
+  "spans": [
+   {
+    "pdf": 66,
+    "box": [
+     0.241,
+     0.1629,
+     0.8382,
+     0.8365
+    ]
+   },
+   {
+    "pdf": 67,
+    "box": [
+     0.1593,
+     0.1635,
+     0.7549,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p67-2",
+  "type": "para",
+  "section": "3.2",
+  "printed": 47,
+  "text": "In a single-thread system, it is plausible to wait by executing a loop that continually checks for the event in question. This approach is known as **busy waiting**. However, a modern general-purpose operating system will have multiple threads competing for the processor. In this case, busy waiting is a bad idea because any time that the scheduler allocates to the busy-waiting thread is lost to the other threads without achieving any added value for the thread that is waiting.",
+  "spans": [
+   {
+    "pdf": 67,
+    "box": [
+     0.1593,
+     0.1635,
+     0.7549,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p67-3",
+  "type": "para",
+  "section": "3.2",
+  "printed": 47,
+  "text": "Therefore, operating systems provide an alternative way for threads to wait. The operating system keeps track of which threads can usefully run and which are waiting. The system does this by storing runnable threads in a data structure called the **run queue** and waiting threads in **wait queues**, one per reason for waiting. Although these structures are conventionally called queues, they may not be used in the first-in, first-out style of true queues. For example, there may be a list of threads waiting for time to elapse, kept in order of the desired time. Another example of a wait queue would be a set of threads waiting for the availability of data on a particular network communication channel.",
+  "spans": [
+   {
+    "pdf": 67,
+    "box": [
+     0.1593,
+     0.1635,
+     0.7549,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p67-4",
+  "type": "para",
+  "section": "3.2",
+  "printed": 47,
+  "text": "Rather than executing a busy-waiting loop, a thread that wants to wait for some event notifies the operating system of this intention. The operating system removes the thread from the run queue and inserts the thread into the appropriate wait queue, as shown in Figure 3.1. Because the scheduler considers only threads in the run queue for execution, it will never select the waiting thread to run. The scheduler will be choosing only from those threads that can make progress if given a processor on which to run.",
+  "spans": [
+   {
+    "pdf": 67,
+    "box": [
+     0.1593,
+     0.1635,
+     0.7549,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p68-1",
+  "type": "figure",
+  "section": "3.2",
+  "printed": 48,
+  "text": "Figure 3.1: When a thread needs to wait, the operating system moves it from the run queue to a wait queue. The scheduler selects one of the threads remaining in the run queue to dispatch, so it starts running. An animated GIF version of this figure is also available on this book’s web site.\n图中分上下两部分，各画出运行队列（Run queue）和等待队列（Wait queue），线程以波浪线表示。上图运行队列有 4 个线程、等待队列有 4 个线程，原先正在运行且需要等待的线程（Originally running thread, needs to wait）被圈出并由箭头移向等待队列；下图运行队列剩 3 个线程，其中一个被新选中运行（Newly selected to run），等待队列增至 5 个线程，含新进入等待的线程（Newly waiting）。",
+  "spans": [
+   {
+    "pdf": 68,
+    "box": [
+     0.2418,
+     0.3074,
+     0.8382,
+     0.6963
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p69-1",
+  "type": "para",
+  "section": "3.2",
+  "printed": 49,
+  "text": "interrupt handler. One of the services this interrupt handler can perform is determining that a waiting thread doesn’t need to wait any longer. For example, the computer’s real-time clock may be configured to interrupt the processor every one hundredth of a second. The interrupt handler could check the first thread in the wait queue of threads that are waiting for specific times to elapse. If the time this thread was waiting for has not yet arrived, no further threads need to be checked because the threads are kept in time order. If, on the other hand, the thread has slept as long as it requested, then the operating system can move it out of the list of sleeping threads and into the run queue, where the thread is available for scheduling. In this case, the operating system should check the next thread similarly, as illustrated in Figure 3.2.",
+  "spans": [
+   {
+    "pdf": 69,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7541,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p69-2",
+  "type": "para",
+  "section": "3.2",
+  "printed": 49,
+  "text": "Putting together the preceding information, there are at least three distinct states a thread can be in:",
+  "spans": [
+   {
+    "pdf": 69,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7541,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p69-3",
+  "type": "para",
+  "section": "3.2",
+  "printed": 49,
+  "text": "• Runnable (but not running), awaiting dispatch by the scheduler",
+  "spans": [
+   {
+    "pdf": 69,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7541,
+     0.6881
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p69-4",
+  "type": "para",
+  "section": "3.2",
+  "printed": 49,
+  "text": "• Running on a processor",
+  "spans": [
+   {
+    "pdf": 69,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7541,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p69-5",
+  "type": "para",
+  "section": "3.2",
+  "printed": 49,
+  "text": "• Waiting for some event",
+  "spans": [
+   {
+    "pdf": 69,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7541,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p69-6",
+  "type": "para",
+  "section": "3.2",
+  "printed": 49,
+  "text": "Some operating systems may add a few more states in order to make finer distinctions (waiting for one kind of event versus waiting for another kind) or to handle special circumstances (for example, a thread that has finished running, but needs to be kept around until another thread is notified). For simplicity, I will stick to the three basic states in the foregoing list. At critical moments in the thread’s lifetime, the operating system will change the thread’s state. These thread state changes are indicated in Figure 3.3. Again, a real operating system may add a few additional transitions; for example, it may be possible to forcibly terminate a thread, even while it is in a waiting state, rather than having it terminate only of its own accord while running.",
+  "spans": [
+   {
+    "pdf": 69,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7541,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p69-8",
+  "type": "para",
+  "section": "3.3",
+  "printed": 49,
+  "text": "Users expect a scheduler to maximize the computer system’s performance and to allow them to exert control. Each of these goals can be refined into several more precise goals, which I explain in the following subsections. High performance may mean high throughput (Section 3.3.1) or fast response time (Section 3.3.2), and user control may be expressed in terms of urgency, importance, or resource allocation (Section 3.3.3).",
+  "spans": [
+   {
+    "pdf": 69,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7541,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p70-2",
+  "type": "figure",
+  "section": "3.3",
+  "printed": 50,
+  "text": "Figure 3.3: Threads change states as shown here. When a thread is initially created, it is runnable, but not actually running on a processor until dispatched by the scheduler. A running thread can voluntarily yield the processor or can be preempted by the scheduler in order to run another thread. In either case, the formerly running thread returns to the runnable state. Alternatively, a running thread may wait for an external event before becoming runnable again. A running thread may also terminate.\n线程状态转换图，含 Runnable、Running、Waiting 三个状态：Initiation 进入 Runnable；Runnable 经 dispatch 到 Running；Running 经 yield or preemption 返回 Runnable，经 wait 到 Waiting，或走向 Termination；Waiting 经 event 回到 Runnable。",
+  "spans": [
+   {
+    "pdf": 70,
+    "box": [
+     0.241,
+     0.1717,
+     0.8382,
+     0.8327
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p71-2",
+  "type": "para",
+  "section": "3.3.1",
+  "printed": 51,
+  "text": "Many personal computers have far more processing capability available than work to do, and they largely sit idle, patiently waiting for the next keystroke from a user. However, if you look behind the scenes at a large Internet service, such as Google, you’ll see a very different situation. Large rooms filled with rack after rack of computers are necessary in order to keep up with the pace of incoming requests; any one computer can cope only with a small fraction of the traffic. For economic reasons, the service provider wants to keep the cluster of servers as small as possible. Therefore, the throughput of each server must be as high as possible. The throughput is the rate at which useful work, such as search transactions, is accomplished. An example measure of throughput would be the number of search transactions completed per second.",
+  "spans": [
+   {
+    "pdf": 71,
+    "box": [
+     0.1593,
+     0.1622,
+     0.7549,
+     0.839
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p71-3",
+  "type": "para",
+  "section": "3.3.1",
+  "printed": 51,
+  "text": "Maximizing throughput certainly implies that the scheduler should give each processor a runnable thread on which to work, if at all possible. However, there are some other, slightly less obvious, implications as well. Remember that a computer system has more components than just processors. It also has I/O devices (such as disk drives and network interfaces) and a memory hierarchy, including cache memories. Only by using all these resources efficiently can a scheduler maximize throughput.",
+  "spans": [
+   {
+    "pdf": 71,
+    "box": [
+     0.1593,
+     0.1622,
+     0.7549,
+     0.839
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p71-4",
+  "type": "para",
+  "section": "3.3.1",
+  "printed": 51,
+  "text": "I already mentioned I/O devices in Chapter 2, with the example of a computationally intensive graphics rendering program running concurrently with a disk-intensive virus scanner. I will return to this example later in the current chapter to see one way in which the two threads can be efficiently interleaved. In a nutshell, the goal is to keep both the processor and the disk drive busy all the time. If you have ever had an assistant for a project, you may have some appreciation for what this entails: whenever your assistant was in danger of falling idle, you had to set your own work aside long enough to explain the next assignment. Similarly, the processor must switch threads when necessary to give the disk more work to do.",
+  "spans": [
+   {
+    "pdf": 71,
+    "box": [
+     0.1593,
+     0.1622,
+     0.7549,
+     0.839
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p71-5",
+  "type": "para",
+  "section": "3.3.1",
+  "printed": 51,
+  "text": "Cache memories impact throughput-oriented scheduling in two ways, though one arises only in multiprocessor systems. In any system, switching between different threads more often than necessary will reduce throughput because processor time will be wasted on the overhead of context switching, rather than be available for useful work. The main source of this context-switching overhead is not the direct cost of the switch itself, which entails saving a few registers out and loading them with the other thread’s values. Instead, the big cost is in reduced cache memory performance, for reasons I will explain in a moment. On multiprocessor systems a second issue arises:a thread is likely to run faster when scheduled on the same processor as it last ran on. Again, this results from cache memory effects. To maximize throughput, schedulers therefore try to maintain a specific **processor affinity** for each thread, that is, to consistently schedule the thread on the same processor unless there are other countervailing considerations.",
+  "spans": [
+   {
+    "pdf": 71,
+    "box": [
+     0.1593,
+     0.1622,
+     0.7549,
+     0.839
+    ]
+   },
+   {
+    "pdf": 72,
+    "box": [
+     0.241,
+     0.1629,
+     0.8382,
+     0.7973
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p72-2",
+  "type": "para",
+  "section": "3.3.1",
+  "printed": 52,
+  "text": "You probably learned in a computer organization course that **cache memories** provide fast storage for those addresses that have been recently accessed or that are near to recently accessed locations. Because programs frequently access the same locations again (that is, exhibit **temporal locality**) or access nearby locations (that is, exhibit **spatial locality**), the processor will often be able to get its data from the cache rather than from the slower main memory. Now suppose the processor switches threads. The new thread will have its own favorite memory locations, which are likely to be quite different. The cache memory will initially suffer many misses, slowing the processor to the speed of the main memory, as shown in Figure 3.4. Over time, however, the new thread’s data will displace the data from the old thread, and the performance will improve. Suppose that just at the point where the cache has adapted to the second thread, the scheduler were to decide to switch back. Clearly this is not a recipe for high-throughput computing.",
+  "spans": [
+   {
+    "pdf": 72,
+    "box": [
+     0.241,
+     0.1629,
+     0.8382,
+     0.7973
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p72-3",
+  "type": "para",
+  "section": "3.3.1",
+  "printed": 52,
+  "text": "On a multiprocessor system, processor affinity improves throughput in a similar manner by reducing the number of cycles the processor stalls waiting for data from slower parts of the memory hierarchy. Each processor has its own local cache memory. If a thread resumes running on the same processor on which it previously ran, there is some hope it will find its data still in the cache. At worst, the thread will incur cache misses and need to fetch the data from main memory. The phrase “at worst” may seem odd in the context of needing to go all the way to main memory, but in a multiprocessor system, fetching from main memory is not the highest cost situation.",
+  "spans": [
+   {
+    "pdf": 72,
+    "box": [
+     0.241,
+     0.1629,
+     0.8382,
+     0.7973
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p72-4",
+  "type": "para",
+  "section": "3.3.1",
+  "printed": 52,
+  "text": "Memory accesses are even more expensive if they refer to data held in another processor’s cache. That situation can easily arise if the thread is dispatched on a different processor than it previously ran on, as shown in Figure 3.5. In this circumstance, the multiprocessor system’s **cache coherence protocol** comes into play. Typically, this means first transferring the data from the old cache to the main memory and then transferring it from the main memory to the new cache. This excess coherence traffic (beyond what is needed for blocks shared by multiple threads) reduces throughput if the scheduler has not arranged for processor affinity.",
+  "spans": [
+   {
+    "pdf": 72,
+    "box": [
+     0.241,
+     0.1629,
+     0.8382,
+     0.7973
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p73-1",
+  "type": "figure",
+  "section": "3.3.1",
+  "printed": 53,
+  "text": "Figure 3.4: When a processor has been executing thread A for a while, the cache will mostly hold thread A’s values, and the cache hit rate may be high. If the processor then switches to thread B, most memory accesses will miss in the cache and go to the slower main memory.\n图中分上下两部分，均由处理器上的线程、缓存（Cache）和主存（Main Memory）组成：上部线程 A 的四次访问中三次命中缓存里的 a，一次访问主存；下部线程 B 运行时缓存中仍多为 a，四次访问中只有一次命中 b，其余三次访问主存。结论是切换线程后大多数访问会缓存缺失。",
+  "spans": [
+   {
+    "pdf": 73,
+    "box": [
+     0.1593,
+     0.1686,
+     0.7549,
+     0.8371
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p73-2",
+  "type": "figure",
+  "section": "3.3.1",
+  "printed": 53,
+  "text": "Figure 3.5: If processor 1 executes thread A and processor 2 executes thread B, after a while each cache will hold the corresponding thread’s values. If the scheduler later schedules each thread on the opposite processor, most memory accesses will miss in the local cache and need to use the cache coherence protocol to retrieve data from the other cache.\n图中画了 Processor 1、Cache 1、Main memory、Cache 2、Processor 2：上部线程 A、B 分别访问本地缓存中的 a 和 b，各三次访问均命中；下部两线程交换处理器后，线程 B 的访问指向 Cache 2 中的 b，线程 A 的访问指向 Cache 1 中的 a，各自都要到对方缓存取数据。",
+  "spans": [
+   {
+    "pdf": 73,
+    "box": [
+     0.1593,
+     0.1686,
+     0.7549,
+     0.8371
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p74-2",
+  "type": "para",
+  "section": "3.3.2",
+  "printed": 54,
+  "text": "Other than throughput, the principle measure of a computer system’s performance is *response time*: the elapsed time from a triggering event (such as a keystroke or a network packet’s arrival) to the completed response (such as an updated display or the transmission of a reply packet). Notice that a high-performance system in one sense may be low-performance in the other. For example, frequent context switches, which are bad for throughput, may be necessary to optimize response time. Systems intended for direct interaction with a single user tend to be optimized for response time, even at the expense of throughput, whereas centralized servers are usually designed for high throughput as long as the response time is kept tolerable.",
+  "spans": [
+   {
+    "pdf": 74,
+    "box": [
+     0.2418,
+     0.1622,
+     0.8382,
+     0.839
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p74-3",
+  "type": "para",
+  "section": "3.3.2",
+  "printed": 54,
+  "text": "If an operating system is trying to schedule more than one runnable thread per processor and if each thread is necessary in order to respond to some event, then response time inevitably involves tradeoffs. Responding more quickly to one event by running the corresponding thread means responding more slowly to some other event by leaving its thread in the runnable state, awaiting later dispatch. One way to resolve this trade-off is by using user-specified information on the relative urgency or importance of the threads, as I describe in Section 3.3.3. However, even without that information, the operating system may be able to do better than just shrug its virtual shoulders.",
+  "spans": [
+   {
+    "pdf": 74,
+    "box": [
+     0.2418,
+     0.1622,
+     0.8382,
+     0.839
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p74-4",
+  "type": "para",
+  "section": "3.3.2",
+  "printed": 54,
+  "text": "Consider a real world situation. You get an email from a long-lost friend, reporting what has transpired in her life and asking for a corresponding update on what you have been doing for the last several years. You have barely started writing what will inevitably be a long reply when a second email message arrives, from a close friend, asking whether you want to go out tonight. You have two choices. One is to finish writing the long letter and then reply “sure” to the second email. The other choice is to temporarily put your long letter aside, send off the one-word reply regarding tonight, and then go back to telling the story of your life. Either choice extends your response time for one email in order to keep your response time for the other email as short as possible. However, that symmetry doesn’t mean there is no logical basis for choice. Prioritizing the one-word reply provides much more benefit to its response time than it inflicts harm on the other, more time-consuming task.",
+  "spans": [
+   {
+    "pdf": 74,
+    "box": [
+     0.2418,
+     0.1622,
+     0.8382,
+     0.839
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p74-5",
+  "type": "para",
+  "section": "3.3.2",
+  "printed": 54,
+  "text": "If an operating system knows how much processor time each thread will need in order to respond, it can use the same logic as in the email example to guide its choices. The policy of *Shortest Job First* (*SJF*) scheduling minimizes the average response time, as you can demonstrate in Exercise 3.5.This policy dates back to $batch\\ processing$ systems, which processed a single large $job$ of work at a time, such as a company’s payroll or accounts payable. System operators could minimize the average $turnaround\\ time$ from when a job was submitted until it was completed by processing the shortest one first. The operators usually had a pretty good idea how long each job would take, because the same jobs were run on a regular basis. However, the reason why you should be interested in SJF is not for scheduling batch jobs (which you are unlikely to encounter), but as background for understanding how a modern operating system can improve the responsiveness of threads.",
+  "spans": [
+   {
+    "pdf": 74,
+    "box": [
+     0.2418,
+     0.1622,
+     0.8382,
+     0.839
+    ]
+   },
+   {
+    "pdf": 75,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8422
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p75-2",
+  "type": "para",
+  "section": "3.3.2",
+  "printed": 55,
+  "text": "Normally an operating system won’t know how much processor time each thread will need in order to respond. One solution is to guess, based on past behavior. The system can prioritize those threads that have not consumed large bursts of processor time in the past, where a $burst$ is the amount of processing done between waits for external events. Another solution is for the operating system to hedge its bets, so that that even if it doesn’t know which thread needs to run only briefly, it won’t sink too much time into the wrong thread. By switching frequently between the runnable threads, if any one of them needs only a little processing time, it will get that time relatively soon even if the other threads involve long computations.",
+  "spans": [
+   {
+    "pdf": 75,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8422
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p75-3",
+  "type": "para",
+  "section": "3.3.2",
+  "printed": 55,
+  "text": "The succesfulness of this hedge depends not only on the duration of the $time\\ slices$ given to the threads, but also on the number of runnable threads competing for the processor. On a lightly loaded system, frequent switches may suffice to ensure responsiveness. By contrast, consider a system that is heavily loaded with many long-running computations, but that also occasionally has an interactive thread that needs just a little processor time. The operating system can ensure responsiveness only by identifying and prioritizing the interactive thread, so that it doesn’t have to wait in line behind all the other threads’ time slices. However brief each of those time slices is, if there are many of them, they will add up to a substantial delay.",
+  "spans": [
+   {
+    "pdf": 75,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8422
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p75-5",
+  "type": "para",
+  "section": "3.3.3",
+  "printed": 55,
+  "text": "The goals of high throughput and quick response time do not inherently involve user control over the scheduler; a sufficiently smart scheduler might make all the right decisions on its own. On the other hand, there are user goals that revolve precisely around the desire to be able to say the following: “$This$ thread is a high priority; work on it.” I will explain three different notions that often get confusingly lumped under the heading of priority. To disentangle the confusion, I will use different names for each of them: $urgency$, $importance$, and $resource\\ allocation$. I will reserve the word $priority$for my later descriptions of specific scheduling mechanisms, where it may be used to help achieve any of the goals: throughput, responsiveness, or the control of urgency, importance, or resource allocation.",
+  "spans": [
+   {
+    "pdf": 75,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8422
+    ]
+   },
+   {
+    "pdf": 76,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p76-2",
+  "type": "para",
+  "section": "3.3.3",
+  "printed": 56,
+  "text": "A task is urgent if it needs to be done soon. For example, if you have a small homework assignment due tomorrow and a massive term paper to write within the next two days, the homework is more urgent. That doesn’t necessarily mean it would be smart for you to prioritize the homework; you might make a decision to take a zero on the homework in order to free up more time for the term paper. If so, you are basing your decision not only on the two tasks’ urgency, but also on their importance; the term paper is more important. In other words, importance indicates how much is at stake in accomplishing a task in a timely fashion.",
+  "spans": [
+   {
+    "pdf": 76,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p76-3",
+  "type": "para",
+  "section": "3.3.3",
+  "printed": 56,
+  "text": "Importance alone is not enough to make good scheduling decisions either. Suppose the term paper wasn’t due until a week from now. In that case, you might decide to work on the homework today, knowing that you would have time to write the paper starting tomorrow. Or, to take a third example, suppose the term paper (which you have yet to even start researching) was due in an hour, with absolutely no late papers accepted. In that case, you might realize it was hopeless to even start the term paper, and so decide to put your time into the homework instead.",
+  "spans": [
+   {
+    "pdf": 76,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p76-4",
+  "type": "para",
+  "section": "3.3.3",
+  "printed": 56,
+  "text": "Although urgency and importance are quite different matters, the precision with which a user specifies urgency will determine how that user can control scheduling to reflect importance. If tasks have hard deadlines, then importance can be dealt with as in the homework example—through a process of ruthless triage. Here, importance measures the cost of dropping a task entirely. On the other hand, the deadlines may be “soft,” with the importance measuring how bad it is for each task to be late. At the other extreme, the user might provide no information at all about urgency, instead demanding all results “as soon as possible.” In this case, a high importance task might be one to work on whenever possible, and a low importance task might be one to fill in the idle moments, when there is nothing more important to do.",
+  "spans": [
+   {
+    "pdf": 76,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p76-5",
+  "type": "para",
+  "section": "3.3.3",
+  "printed": 56,
+  "text": "Other than urgency and importance, another way in which users may wish to express the relationship between different threads is by controlling what fraction of the available processing resources they are allocated. Sometimes, this is a matter of fairness. For example, if two users are sharing a computer, it might be fair to devote half of the processing time to one user’s threads and the other half of the processing time to the other user’s threads. In other situations, a specific degree of inequity may be desired. For example, a web hosting company may sell shares of a large server tosmall companies for their websites. A company that wants to provide good service to a growing customer base might choose to buy two shares of the web server, expecting to get twice as much of the server’s processing time in return for a larger monthly fee.",
+  "spans": [
+   {
+    "pdf": 76,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8485
+    ]
+   },
+   {
+    "pdf": 77,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7663,
+     0.8119
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p77-2",
+  "type": "para",
+  "section": "3.3.3",
+  "printed": 57,
+  "text": "When it was common for thousands of users, such as university students, to share a single computer, considerable attention was devoted to so-called *fair-share scheduling*, in which users’ consumption of the shared processor’s time was balanced out over relatively long time periods, such as a week. That is, a user who did a lot of computing early in the week might find his threads allocated only a very small portion of the processor’s time later in the week, so that the other users would have a chance to catch up. A fair share didn’t have to mean an equal share; the system administrator could grant differing allocations to different users. For example, students taking an advanced course might receive more computing time than introductory students.",
+  "spans": [
+   {
+    "pdf": 77,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7663,
+     0.8472
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p77-3",
+  "type": "para",
+  "section": "3.3.3",
+  "printed": 57,
+  "text": "With the advent of personal computers, fair-share scheduling has fallen out of favor, but another resource-allocation approach, *proportional-share scheduling*, is still very much alive. (For example, you will see that the Linux scheduler is largely based on the proportional-share scheduling idea.) The main reason why I mention fair-share scheduling is to distinguish it from proportional-share scheduling, because the two concepts have names that are so confusingly close.",
+  "spans": [
+   {
+    "pdf": 77,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7663,
+     0.8472
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p77-4",
+  "type": "para",
+  "section": "3.3.3",
+  "printed": 57,
+  "text": "Proportional-share scheduling balances the processing time given to threads over a much shorter time scale, such as a second. The idea is to focus only on those threads that are runnable and to allocate processor time to them in proportion with the shares the user has specified. For example, suppose that I have a big server on which three companies have purchased time. Company A pays more per month than companies B and C, so I have given two shares to company A and only one share each to companies B and C. Suppose, for simplicity, that each company runs just one thread, which I will call thread A, B, or C, correspondingly. If thread A waits an hour for some input to arrive over the network while threads B and C are runnable, I will give half the processing time to each of B and C, because they each have one share. When thread A’s input finally arrives and the thread becomes runnable, it won’t be given an hour-long block of processing time to “catch up” with the other two threads. Instead, it will get half the processor’s time, and threads B and C will each get one quarter, reflecting the 2:1:1 ratio of their shares.",
+  "spans": [
+   {
+    "pdf": 77,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7663,
+     0.8472
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p77-5",
+  "type": "para",
+  "section": "3.3.3",
+  "printed": 57,
+  "text": "The simplest sort of proportional-share scheduling allows shares to be specified only for individual threads, such as threads A, B, and C in the pre-ceding example. A more sophisticated version allows shares to be specified collectively for all the threads run by a particular user or otherwise belonging to a logical group. For example, each user might get an equal share of the processor’s time, independent of how many runnable threads the user has. Users who run multiple threads simply subdivide their shares of the processing time. Similarly, in the example where a big server is contracted out to multiple companies, I would probably want to allow each company to run multiple threads while still controlling the overall resource allocation among the companies, not just among the individual threads.",
+  "spans": [
+   {
+    "pdf": 77,
+    "box": [
+     0.1593,
+     0.2323,
+     0.7663,
+     0.8472
+    ]
+   },
+   {
+    "pdf": 78,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p78-2",
+  "type": "para",
+  "section": "3.3.3",
+  "printed": 58,
+  "text": "Linux’s scheduler provides a flexible **group scheduling** facility. Threads can be treated individually or they can be placed into groups either by user or in any other way that the system administrator chooses. Up through version 2.6.37, the default was for threads to receive processor shares individually. However, this default changed in version 2.6.38. The new default is to automatically establish a group for each terminal window. That way, no matter how many CPU-intensive threads are run from within a particular terminal window, they won’t greatly degrade the system’s overall performance. (To be completely precise, the automatically created groups correspond not to terminal windows, but to groupings of processes known as sessions. Normally each terminal window corresponds to a session, but there are also other ways sessions can come into existence. Sessions are not explained further in this book.)",
+  "spans": [
+   {
+    "pdf": 78,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p78-3",
+  "type": "para",
+  "section": "3.3.3",
+  "printed": 58,
+  "text": "Having learned about urgency, importance, and resource allocation, one important lesson is that without further clarification, you cannot understand what a user means by a sentence such as “thread A is higher priority than thread B.” The user may want you to devote twice as much processing time to A as to B, because A is higher priority in the sense of meriting a larger proportion of resources. Then again, the user may want you to devote almost all processing time to A, running B only in the spare moments when A goes into a waiting state, because A is higher priority in the sense of greater importance, greater urgency, or both.",
+  "spans": [
+   {
+    "pdf": 78,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p78-4",
+  "type": "para",
+  "section": "3.3.3",
+  "printed": 58,
+  "text": "Unfortunately, many operating systems have traditionally not given the user a rich enough vocabulary to directly express more than one of these goals. For example, the UNIX family of operating systems (including Mac OS X and Linux) provides a way for the user to specify the **niceness** of a thread. The word **nice** should be understood in the sense that a very nice thread is one that is prone to saying, “Oh no, that’s all right, you go ahead of me, I can wait.” In other words, a high niceness is akin to a low priority. However, different members of this operating system family interpret this single parameter, niceness, differently.The original tradition, to which Mac OS X still adheres, is that niceness is an expression of importance; a very nice thread should normally only run when there is spare processor time. Some newer UNIX-family schedulers, such as in Linux, instead interpret the same niceness number as an expression of resource allocation proportion, with nicer threads getting proportionately less processor time. It is pointless arguing which of these interpretations of niceness is the right one; the problem is that users have two different things they may want to tell the scheduler, and they will never be able to do so with only one control knob.",
+  "spans": [
+   {
+    "pdf": 78,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8485
+    ]
+   },
+   {
+    "pdf": 79,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.7563
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p79-2",
+  "type": "para",
+  "section": "3.3.3",
+  "printed": 59,
+  "text": "Luckily, some operating systems have provided somewhat more expressive vocabularies for user control. For example, Mac OS X allows the user to either express the urgency of a thread (through a deadline and related information) or its importance (through a niceness). These different classes of threads are placed in a hierarchicial relationship; the assumption is that all threads with explicit urgency information are more important than any of the others. Similarly, some proportional-share schedulers, including Linux’s, use niceness for proportion control, but also allow threads to be explicitly flagged as low-importance threads that will receive almost no processing unless a processor is otherwise idle.",
+  "spans": [
+   {
+    "pdf": 79,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.7563
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p79-4",
+  "type": "figure",
+  "section": "3.3.3",
+  "printed": 59,
+  "text": "Figure 3.6: A user may want the scheduler to improve system performance or to allow user control. Two different performance goals are high throughput and fast response time. Three different ways in which a user may exert control are by specifying threads’ urgency, importance, or resource share.\n图为一棵调度目标分类树：根节点“Scheduling goals”分为“Performance”和“Control”两支。“Performance”下分“Throughput”和“Response time”，“Control”下分“Urgency”“Importance”和“Resource allocation”，表明调度目标分为性能与用户控制两大类。",
+  "spans": [
+   {
+    "pdf": 79,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.7563
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p80-2",
+  "type": "table",
+  "section": "3.3.3",
+  "printed": 60,
+  "text": "Figure 3.8: For each scheduling mechanism I present, I explain how it can satisfy one or more of the scheduling goals.\n\n| Mechanism | Goals |\n|:---:|:---:|\n| fixed priority | urgency, importance |\n| Earliest Deadline First | urgency |\n| decay usage | importance, throughput, response time |\n| proportional share | resource allocation |",
+  "spans": [
+   {
+    "pdf": 80,
+    "box": [
+     0.2418,
+     0.387,
+     0.8382,
+     0.7677
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p81-2",
+  "type": "para",
+  "section": "3.4",
+  "printed": 61,
+  "text": "Many schedulers use a numerical *priority* for each thread; this controls which threads are selected for execution. The threads with higher priority are selected in preference to those with lower priority. No thread is ever left in the runnable state but not running while another thread with lower priority is running. The simplest way the priorities can be assigned is for the user to manually specify the priority of each thread, generally with some default value if none is explicitly specified. Although there may be some way for the user to manually change a thread’s priority, one speaks of *fixed-priority scheduling* as long as the operating system never automatically adjusts a thread’s priority.",
+  "spans": [
+   {
+    "pdf": 81,
+    "box": [
+     0.1593,
+     0.1604,
+     0.7549,
+     0.8441
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p81-3",
+  "type": "para",
+  "section": "3.4",
+  "printed": 61,
+  "text": "Fixed-priority scheduling suffices to achieve user goals only under limited circumstances. However, it is simple, so many real systems offer it, at least as one option. For example, both Linux and Microsoft Windows allow fixed-priority scheduling to be selected for specific threads. Those threads take precedence over any others, which are scheduled using other means I discuss in Sections 3.5.2 and 3.6. In fact, fixed-priority scheduling is included as a part of the international standard known as POSIX, which many operating systems attempt to follow.",
+  "spans": [
+   {
+    "pdf": 81,
+    "box": [
+     0.1593,
+     0.1604,
+     0.7549,
+     0.8441
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p81-4",
+  "type": "para",
+  "section": "3.4",
+  "printed": 61,
+  "text": "As an aside about priorities, whether fixed or otherwise, it is important to note that some real systems use smaller priority numbers to indicate more preferred threads and larger priority numbers to indicate those that are less preferred. Thus, a “higher priority” thread may actually be indicated by a lower priority number. In this book, I will consistently use “higher priority” and “lower priority” to mean more and less preferred, independent of how those are encoded as numbers by a particular system.",
+  "spans": [
+   {
+    "pdf": 81,
+    "box": [
+     0.1593,
+     0.1604,
+     0.7549,
+     0.8441
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p81-5",
+  "type": "para",
+  "section": "3.4",
+  "printed": 61,
+  "text": "In a fixed-priority scheduler, the run queue can be kept in a data structure ordered by priority. If you have studied algorithms and data structures, you know that in theory this could be efficiently done using a clever representation of a priority queue, such as a binary heap. However, in practice, most operating systems use a much simpler structure, because they use only a small range of integers for the priorities. Thus, it suffices to keep an array with one entry per possible priority. The first entry contains a list of threads with the highest priority, the second entry contains a list of threads with the next highest priority, and so forth.",
+  "spans": [
+   {
+    "pdf": 81,
+    "box": [
+     0.1593,
+     0.1604,
+     0.7549,
+     0.8441
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p81-6",
+  "type": "para",
+  "section": "3.4",
+  "printed": 61,
+  "text": "Whenever a processor becomes idle because a thread has terminated or entered a waiting state, the scheduler dispatches a runnable thread of highest available priority. The scheduler also compares priorities when a thread becomes runnable because it is newly initiated or because it is donewaiting. If the newly runnable thread has higher priority than a running thread, the scheduler preempts the running thread of lower priority; that is, the lower-priority thread ceases to run and returns to the run queue. In its place, the scheduler dispatches the newly runnable thread of higher priority.",
+  "spans": [
+   {
+    "pdf": 81,
+    "box": [
+     0.1593,
+     0.1604,
+     0.7549,
+     0.8441
+    ]
+   },
+   {
+    "pdf": 82,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8374,
+     0.779
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p82-2",
+  "type": "para",
+  "section": "3.4",
+  "printed": 62,
+  "text": "Two possible strategies exist for dealing with ties, in which two or more runnable threads have equally high priority. (Assume there is only one processor on which to run them, and that no thread has higher priority than they do.) One possibility is to run the thread that became runnable first until it waits for some event or chooses to voluntarily yield the processor. Only then is the second, equally high-priority thread dispatched. The other possibility is to share the processor’s attention between those threads that are tied for highest priority by alternating among them in a *round-robin* fashion. That is, each thread runs for some small interval of time (typically tens or hundreds of milliseconds), and then it is preempted from the clock interrupt handler and the next thread of equal priority is dispatched, cycling eventually back to the first of the threads. The POSIX standard provides for both of these options; the user can select either a first in, first out (FIFO) policy or a round robin (RR) policy.",
+  "spans": [
+   {
+    "pdf": 82,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p82-3",
+  "type": "para",
+  "section": "3.4",
+  "printed": 62,
+  "text": "Fixed-priority scheduling is not viable in an open, general-purpose environment where a user might accidentally or otherwise create a high-priority thread that runs for a long time. However, in an environment where all the threads are part of a carefully quality-controlled system design, fixed-priority scheduling may be a reasonable choice. In particular, it is frequently used for so-called *hard-real-time systems*, such as those that control the flaps on an airplane’s wings.",
+  "spans": [
+   {
+    "pdf": 82,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p82-4",
+  "type": "para",
+  "section": "3.4",
+  "printed": 62,
+  "text": "Threads in these hard-real-time systems normally perform periodic tasks. For example, one thread may wake up every second to make a particular adjustment in the flaps and then go back to sleep for the remainder of the second. Each of these tasks has a deadline by which it must complete; if the deadline is missed, the program has failed to meet its specification. (That is what is meant by “hard real time.”) In the simplest case, the deadline is the same as the period; for example, each second’s adjustment must be done before the second is up. The designers of a system like this know all the threads that will be running and carefully analyze the ensemble to make sure no deadlines will ever be missed. In order to do this, the designers need to have a worst-case estimate of how long each thread will run, per period.",
+  "spans": [
+   {
+    "pdf": 82,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p82-5",
+  "type": "para",
+  "section": "3.4",
+  "printed": 62,
+  "text": "I can illustrate the analysis of a fixed-priority schedule for a hard-real-time system with some simple examples, which assume that the threads are all periodic, with deadlines equal to their periods, and with no interactions among them other than the competition for a single processor. To see howthe same general ideas can be extended to cases where these assumptions don’t hold, you could read a book devoted specifically to real-time systems.",
+  "spans": [
+   {
+    "pdf": 82,
+    "box": [
+     0.2418,
+     0.2323,
+     0.8382,
+     0.8479
+    ]
+   },
+   {
+    "pdf": 83,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7541,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p83-2",
+  "type": "para",
+  "section": "3.4",
+  "printed": 63,
+  "text": "Two key theorems, proved by Liu and Layland in a 1973 article, make it easy to analyze such a periodic hard-real-time system under fixed-priority scheduling:",
+  "spans": [
+   {
+    "pdf": 83,
+    "box": [
+     0.1601,
+     0.197,
+     0.7533,
+     0.5688
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p83-3",
+  "type": "theorem",
+  "section": "3.4",
+  "printed": 63,
+  "text": "• If the threads will meet their deadlines under any fixed priority assignment, then they will do so under an assignment that prioritizes threads with shorter periods over those with longer periods. This policy is known as *rate-monotonic scheduling*.\n\n• To check that deadlines are met, it suffices to consider the worst-case situation, which is that all the threads’ periods start at the same moment.",
+  "spans": [
+   {
+    "pdf": 83,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7541,
+     0.6218
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p83-4",
+  "type": "para",
+  "section": "3.4",
+  "printed": 63,
+  "text": "Therefore, to test whether any fixed-priority schedule is feasible, assign priorities in the rate-monotonic fashion. Assume all the threads are newly runnable at time 0 and plot out what happens after that, seeing whether any deadline is missed.",
+  "spans": [
+   {
+    "pdf": 83,
+    "box": [
+     0.1601,
+     0.2588,
+     0.7541,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p83-5",
+  "type": "para",
+  "section": "3.4",
+  "printed": 63,
+  "text": "To test the feasibility of a real-time schedule, it is conventional to use a *Gantt chart*. This can be used to see whether a rate-monotonic fixed-priority schedule will work for a given set of threads. If not, some scheduling approach other than fixed priorities may work, or it may be necessary to redesign using less demanding threads or hardware with more processing power.",
+  "spans": [
+   {
+    "pdf": 83,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7541,
+     0.6218
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p83-6",
+  "type": "para",
+  "section": "3.4",
+  "printed": 63,
+  "text": "A Gantt chart is a bar, representing the passage of time, divided into regions labeled to show what thread is running during the corresponding time interval. For example, the Gantt chart",
+  "spans": [
+   {
+    "pdf": 83,
+    "box": [
+     0.1593,
+     0.4684,
+     0.7541,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p83-8",
+  "type": "para",
+  "section": "3.4",
+  "printed": 63,
+  "text": "shows thread T1 as running from time 0 to time 5 and again from time 15 to time 20; thread T2 runs from time 5 to time 15.",
+  "spans": [
+   {
+    "pdf": 83,
+    "box": [
+     0.1601,
+     0.6932,
+     0.7533,
+     0.726
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p84-1",
+  "type": "para",
+  "section": "3.4",
+  "printed": 64,
+  "text": "totalling to one fully utilized, but not oversubscribed, processor. Assume that all overheads, such as the time to do context switching between the threads, have been accounted for by including them in the threads’ worst-case execution times.",
+  "spans": [
+   {
+    "pdf": 84,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8374,
+     0.7285
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p84-2",
+  "type": "para",
+  "section": "3.4",
+  "printed": 64,
+  "text": "However, to see whether this will really work without any missed deadlines, I need to draw a Gantt chart to determine whether the threads can get the processor when they need it. Because T1 has the shorter period, I assign it the higher priority. By Liu and Layland’s other theorem, I assume both T1 and T2 are ready to start a period at time 0. The first six seconds of the resulting Gantt chart looks like this:",
+  "spans": [
+   {
+    "pdf": 84,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8374,
+     0.6256
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p84-4",
+  "type": "para",
+  "section": "3.4",
+  "printed": 64,
+  "text": "Note that T1 runs initially, when both threads are runnable, because it has the higher priority. Thus, it has no difficulty making its deadline. When T1 goes into a waiting state at time 2, T2 is able to start running. Unfortunately, it can get only two seconds of running done by the time T1 becomes runnable again, at the start of its second period, which is time 4. At that moment, T2 is preempted by the higher-priority thread T1, which occupies the processor until time 6. Thus, T2 misses its deadline: by time 6, it has run for only two seconds, rather than three.",
+  "spans": [
+   {
+    "pdf": 84,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8374,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p84-5",
+  "type": "para",
+  "section": "3.4",
+  "printed": 64,
+  "text": "If you accept Liu and Layland’s theorem, you will know that switching to the other fixed-priority assignment (with T2 higher priority than T1) won’t solve this problem. However, rather than taking this theorem at face value, you can draw the Gantt chart for this alternative priority assignment in Exercise 3.3 and see that again one of the threads misses its deadline.",
+  "spans": [
+   {
+    "pdf": 84,
+    "box": [
+     0.2418,
+     0.2317,
+     0.8374,
+     0.6256
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p84-8",
+  "type": "para",
+  "section": "3.4",
+  "printed": 64,
+  "text": "Notice that T1 has managed to execute for two seconds during each of its three periods (0–4, 4–8, and 8–12), and that T2 has managed to execute for two seconds during each of its two periods (0–6 and 6–12). Thus, neithermissed any deadlines. Also, you should be able to convince yourself that you don’t need to look any further down the timeline, because the pattern of the first 12 seconds will repeat itself during each subsequent 12 seconds.",
+  "spans": [
+   {
+    "pdf": 84,
+    "box": [
+     0.2426,
+     0.404,
+     0.8374,
+     0.8479
+    ]
+   },
+   {
+    "pdf": 85,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7541,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p85-3",
+  "type": "para",
+  "section": "3.5",
+  "printed": 65,
+  "text": "Priority-based scheduling can be made more flexible by allowing the operating system to automatically adjust threads’ priorities to reflect changing circumstances. The relevant circumstances, and the appropriate adjustments to make, depend what user goals the system is trying to achieve. In this section, I will present a couple different variations on the theme of dynamically adjusted priorities. First, for continuity with Section 3.4, Section 3.5.1 shows how priorities can be dynamically adjusted for periodic hard-real-time threads using a technique known as Earliest Deadline First scheduling. Then Section 3.5.2 explains decay usage scheduling, a dynamic adjustment policy commonly used in general-purpose computing environments.",
+  "spans": [
+   {
+    "pdf": 85,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7541,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p85-5",
+  "type": "para",
+  "section": "3.5.1",
+  "printed": 65,
+  "text": "You saw in Section 3.4 that rate-monotonic scheduling is the optimal fixed-priority scheduling method, but that even it couldn’t schedule two threads, one of which needed two seconds every four and the other of which needed three seconds every six. That goal is achievable with an optimal method for dynamically assigning priorities to threads. This method is known as *Earliest Deadline First* (*EDF*). In EDF scheduling, each time a thread becomes runnable you re-assign priorities according to the following rule: the sooner a thread’s next deadline, the higher its priority. The optimality of EDF is another of Liu and Layland’s theorems.",
+  "spans": [
+   {
+    "pdf": 85,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7541,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p85-8",
+  "type": "para",
+  "section": "3.5.1",
+  "printed": 65,
+  "text": "There is no need to continue the Gantt chart any further because it will start repeating. Notice that neither thread misses any deadlines: T1 receives two seconds of processor time in each period (0–4, 4–8, and 8–12), while T2 receives three seconds of processing in each of its periods (0–6 and 6–12). This works better than rate-monotonic scheduling because the threads areprioritized differently at different times. At time 0, T1 is prioritized over T2 because its deadline is sooner (time 4 versus 6). However, when T1 becomes runnable a second time, at time 4, it gets lower priority than T2 because now it has a later deadline (time 8 versus 6). Thus, the processor finishes work on the first period of T2’s work, rather than starting in on the second period of T1’s work.",
+  "spans": [
+   {
+    "pdf": 85,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7541,
+     0.8479
+    ]
+   },
+   {
+    "pdf": 86,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8374,
+     0.8415
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p86-2",
+  "type": "para",
+  "section": "3.5.1",
+  "printed": 66,
+  "text": "In this example, there is a tie in priorities at time 8, when T1 becomes runnable for the third time. Its deadline of 12 is the same as T2’s. If you break the priority tie in favor of the already-running thread, T2, you obtain the preceding Gantt chart. In practice, this is the correct way to break the tie, because it will result in fewer context switches. However, in a theoretical sense, any tie-breaking strategy will work equally well. In Exercise 3.4, you can redraw the Gantt chart on the assumption that T2 is preempted in order to run T1.",
+  "spans": [
+   {
+    "pdf": 86,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8374,
+     0.8415
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p86-4",
+  "type": "para",
+  "section": "3.5.2",
+  "printed": 66,
+  "text": "Although we all benefit from real-time control systems, such as those keeping airplanes in which we ride from crashing, they aren’t the most prominent computers in our lives. Instead, we mostly notice the workstation computers that we use for daily chores, like typing this book. These computers may execute a few real-time threads for tasks such as keeping an MP3 file of music decoding and playing at its natural rate. However, typically, most of the computer user’s goals are not expressed in terms of deadlines, but rather in terms of a desire for quick response to interaction and efficient (high throughput) processing of major, long-running computations. Dynamic priority adjustment can help with these goals too, in operating systems such as Mac OS X or Microsoft Windows.",
+  "spans": [
+   {
+    "pdf": 86,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8374,
+     0.8415
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p86-5",
+  "type": "para",
+  "section": "3.5.2",
+  "printed": 66,
+  "text": "Occasionally, users of general-purpose workstation computers want to express an opinion about the priority of certain threads in order to achieve goals related to urgency, importance, or resource allocation. This works especially well for importance; for example, a search for signs of extraterrestrial intelligence might be rated a low priority based on its small chance of success. These user-specified priorities can serve as *base priorities*, which the operating system will use as a starting point for its automatic adjustments. Most of the time, users will accept the default base priority for all their threads, and so the only reason threads will differ in priority is because of the automatic adjustments. For simplicity, in the subsequent discussion, I will assume that all threads have the same base priority.",
+  "spans": [
+   {
+    "pdf": 86,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8374,
+     0.8415
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p86-6",
+  "type": "para",
+  "section": "3.5.2",
+  "printed": 66,
+  "text": "In this kind of system, threads that tie for top priority after incorpo-rating the automatic adjustments are processed in a round-robin fashion, as discussed earlier. That is, each gets to run for one **time slice**, and then the scheduler switches to the next of the threads. The length of time each thread is allowed to run before switching may also be called a **quantum**, rather than a time slice. The thread need not run for its full time slice; it could, for example, make an I/O request and go into a waiting state long before the time slice is up. In this case, the scheduler would immediately switch to the next thread.",
+  "spans": [
+   {
+    "pdf": 86,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8374,
+     0.8415
+    ]
+   },
+   {
+    "pdf": 87,
+    "box": [
+     0.1593,
+     0.1635,
+     0.7549,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p87-2",
+  "type": "para",
+  "section": "3.5.2",
+  "printed": 67,
+  "text": "One reason for the operating system to adjust priorities is to maximize throughput in a situation in which one thread is processor-bound and another is disk-bound. For example, in Chapter 2, I introduced a scenario where the user is running a processor-intensive graphics rendering program in one window, while running a disk-intensive virus scanning program in another window. As I indicated there, the operating system can keep both the processor and the disk busy, resulting in improved throughput relative to using only one part of the computer system at a time. While the disk is working on a read request from the virus scanner, the processor can be doing some of the graphics rendering. As soon as the disk transaction is complete, the scheduler should switch the processor’s attention to the virus scanner. That way, the virus scanner can quickly look at the data that was read in and issue its next read request, so that the disk drive can get back to work without much delay. The graphics program will have time enough to run again once the virus scanning thread is back to waiting for the disk. In order to achieve this high-throughput interleaving of threads, the operating system needs to assign the disk-intensive thread a higher priority than the processor-intensive one.",
+  "spans": [
+   {
+    "pdf": 87,
+    "box": [
+     0.1593,
+     0.1635,
+     0.7549,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p87-3",
+  "type": "para",
+  "section": "3.5.2",
+  "printed": 67,
+  "text": "Another reason for the operating system to adjust priorities is to minimize response time in a situation where an interactive thread is competing with a long-running computationally intensive thread. For example, suppose that you are running a program in one window that is trying to set a new world record for computing digits of $\\pi$, while in another window you are typing a term paper. During the long pauses while you rummage through your notes and try to think of what to write next, you don’t mind the processor giving its attention to computing $\\pi$. But the moment you have an inspiration and start typing, you want the word processing program to take precedence, so that it can respond quickly to your keystrokes. Therefore, the operating system must have given this word processing thread a higher priority.",
+  "spans": [
+   {
+    "pdf": 87,
+    "box": [
+     0.1593,
+     0.1635,
+     0.7549,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p87-4",
+  "type": "para",
+  "section": "3.5.2",
+  "printed": 67,
+  "text": "Notice that in both these situations, a computationally intensive thread is competing with a thread that has been unable to use the processor fora while, either because it was waiting for a disk transaction to complete or because it was waiting for the user to press another key. Therefore, the operating system should adjust upward the priority of threads that are in the waiting state and adjust downward the priority of threads that are in the running state. In a nutshell, that is what *decay usage schedulers*, such as the one in Mac OS X, do. The scheduler in Microsoft Windows also fits the same general pattern, although it is not strictly a decay usage scheduler. I will discuss both these schedulers in more detail in the remainder of this section.",
+  "spans": [
+   {
+    "pdf": 87,
+    "box": [
+     0.1593,
+     0.1635,
+     0.7549,
+     0.8479
+    ]
+   },
+   {
+    "pdf": 88,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8374,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p88-2",
+  "type": "para",
+  "section": "3.5.2",
+  "printed": 68,
+  "text": "A decay usage scheduler, such as in Mac OS X, adjusts each thread’s priority downward from the base priority by an amount that reflects recent processor usage by that thread. (However, there is some cap on this adjustment; no matter how much the thread has run, its priority will not sink below some minimum value.) If the thread has recently been running a lot, it will have a priority substantially lower than its base priority. If the thread has not run for a long time (because it has been waiting for the user, for example), then its priority will equal the base priority. That way, a thread that wakes up after a long waiting period will take priority over a thread that has been able to run.",
+  "spans": [
+   {
+    "pdf": 88,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8374,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p88-3",
+  "type": "para",
+  "section": "3.5.2",
+  "printed": 68,
+  "text": "The thread’s recent processor usage increases when the thread runs and *decays* when the thread waits, as shown in Figure 3.9. When the thread has been running, its usage increases by adding in the amount of time that it ran. When the thread has been waiting, its usage decreases by being multiplied by some constant every so often; for example, Mac OS X multiplies the usage by 5/8, eight times per second. Rather than continuously updating the usage of every thread, the system can calculate most of the updates to a particular thread’s usage just when its state changes, as I describe in the next two paragraphs.",
+  "spans": [
+   {
+    "pdf": 88,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8374,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p88-4",
+  "type": "para",
+  "section": "3.5.2",
+  "printed": 68,
+  "text": "The currently running thread has its usage updated whenever it voluntarily yields the processor, has its time slice end, or faces potential preemption because another thread comes out of the waiting state. At these points, the amount of time the thread has been running is added to its usage, and its priority is correspondingly lowered. In Mac OS X, the time spent in the running state is scaled by the current overall load on the system before it is added to the thread’s usage. That way, a thread that runs during a time of high load will have its priority drop more quickly to give the numerous other contending threads their chances to run.",
+  "spans": [
+   {
+    "pdf": 88,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8374,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p88-5",
+  "type": "para",
+  "section": "3.5.2",
+  "printed": 68,
+  "text": "When a thread is done spending time in the waiting state, its usage is adjusted downward to reflect the number of decay periods that have elapsed. For example, in Mac OS X, the usage is multiplied by $(5/8)^n$, where $n$ isthe number of eighths of a second that have elapsed. Because this is an exponential decay, even a fraction of a second of waiting is enough to bring the priority much of the way back to the base, and after a few seconds of waiting, even a thread that previously ran a great deal will be back to base priority. In fact, Mac OS X approximates $(5/8)^n$ as 0 for $n \\geq 30$, so any thread that has been waiting for at least 3.75 seconds will be exactly at base priority.",
+  "spans": [
+   {
+    "pdf": 88,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8374,
+     0.8479
+    ]
+   },
+   {
+    "pdf": 89,
+    "box": [
+     0.1601,
+     0.4097,
+     0.7549,
+     0.8453
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p89-1",
+  "type": "figure",
+  "section": "3.5.2",
+  "printed": 69,
+  "text": "Figure 3.9: In a decay usage scheduler, such as Mac OS X uses, a thread’s usage increases while it runs and decays exponentially while it waits. This causes the priority to decrease while running and increase while waiting.\n图中上下两幅坐标图：上图为 Usage 随 Time 变化，运行时沿实线线性上升，等待时沿虚线指数衰减回零；下图为 Priority 随 Time 变化，从虚线标示的 Base priority 出发，运行时沿实线下降，等待时沿虚线回升到基准值。表明使用量与优先级的变化方向相反。",
+  "spans": [
+   {
+    "pdf": 89,
+    "box": [
+     0.1601,
+     0.2822,
+     0.7549,
+     0.8453
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p89-3",
+  "type": "para",
+  "section": "3.5.2",
+  "printed": 69,
+  "text": "Microsoft Windows uses a variation on this theme. Recall that a decay usage scheduler adjusts the priority downward from the base to reflect recent running and restores the priority back up toward the base when the thread waits. Windows does the reverse: when a thread comes out of a wait state, it is given an elevated priority, which then sinks back down toward the base priority as the thread runs. The net effect is the same: a thread that has been waiting gets a higher priority than one that has been running. The other difference is in how the specific numerical size of the change is calculated. When the thread runs, Windows decreases its priority down to the base in a linear fashion, as with decay usage scheduling. However, Windows does not use exponential decay to boost waiting threads. Instead, a thread that has been waiting is given a priority boost that depends on what it was waiting for: a small boost after waiting for a disk drive, a larger boost after waiting for input from the keyboard, and so forth. Because the larger boosts areassociated with the kinds of waiting that usually take longer, the net effect is broadly similar to what exponential decay of a usage estimate achieves.",
+  "spans": [
+   {
+    "pdf": 89,
+    "box": [
+     0.1601,
+     0.4097,
+     0.7549,
+     0.8453
+    ]
+   },
+   {
+    "pdf": 90,
+    "box": [
+     0.241,
+     0.1629,
+     0.8374,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p90-2",
+  "type": "para",
+  "section": "3.5.2",
+  "printed": 70,
+  "text": "As described in Section 3.4, a scheduler can store the run queue as an array of thread lists, one per priority level. In this case, it can implement priority adjustments by moving threads from one level to another. Therefore, the Mac OS X and Microsoft Windows schedulers are both considered examples of the broader class of **multilevel feedback queue schedulers**. The original multilevel scheduler placed threads into levels primarily based on the amount of main memory they used. It also used longer time slices for the lower priority levels. Today, the most important multilevel feedback queue schedulers are those approximating decay-usage scheduling.",
+  "spans": [
+   {
+    "pdf": 90,
+    "box": [
+     0.241,
+     0.1629,
+     0.8374,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p90-3",
+  "type": "para",
+  "section": "3.5.2",
+  "printed": 70,
+  "text": "One advantage to decreasing the priority of running processes below the base, as in Mac OS X, rather than only down to the base, as in Microsoft Windows, is that doing so will normally prevent any runnable thread from being permanently ignored, even if a long-running thread has a higher base priority. Of course, a Windows partisan could reply that if base priorities indicate importance, the less important thread arguably should be ignored. However, in practice, totally shutting out any thread is a bad idea; one reason is the phenomenon of **priority inversion**, which I will explain in Chapter 4. Therefore, Windows has a small escape hatch: every few seconds, it temporarily boosts the priority of any thread that is otherwise unable to get dispatched.",
+  "spans": [
+   {
+    "pdf": 90,
+    "box": [
+     0.241,
+     0.1629,
+     0.8374,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p90-5",
+  "type": "para",
+  "section": "3.5.2",
+  "printed": 70,
+  "text": "The answer to all these questions is that system designers have tuned the numerical parameters in each system’s scheduler by trial and error. They have done experiments using workloads similar to those they expect their system to encounter in real use. Keeping the workload fixed, the experimenter varies the scheduler parameters and measures such performance indicators as response time and throughput. No one set of parameters will optimize all measures of performance for all workloads. However, by careful, systematic experimentation, parameters can be found that are likely to keep most users happy most of the time. Sometimes system administrators can adjust one or more of the parameters to suit the particular needs of their own installations, as well.Before leaving decay usage schedulers, it is worth pointing out one kind of user goal that these schedulers are not very good at achieving. Suppose you have two processing-intensive threads and have decided you would like to devote two-thirds of your processor’s attention to one and one-third to the other. If other threads start running, they can get some of the processor’s time, but you still want your first thread to get twice as much processing as any of the other threads. In principle, you might be able to achieve this resource allocation goal under a decay usage scheduler by appropriately fiddling with the base priorities of the threads. However, in practice it is very difficult to come up with appropriate base priorities to achieve desired processor proportions. Therefore, if this kind of goal is important to a system’s users, a different form of scheduler should be used, such as I discuss in Section 3.6.",
+  "spans": [
+   {
+    "pdf": 90,
+    "box": [
+     0.241,
+     0.1629,
+     0.8374,
+     0.8479
+    ]
+   },
+   {
+    "pdf": 91,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8359
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p91-3",
+  "type": "para",
+  "section": "3.6",
+  "printed": 71,
+  "text": "When resource allocation is a primary user goal, the scheduler needs to take a somewhat longer-term perspective than the approaches I have discussed thus far. Rather than focusing just on which thread is most important to run at the moment, the scheduler needs to be pacing the threads, doling out processor time to them at controlled rates.",
+  "spans": [
+   {
+    "pdf": 91,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8359
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p91-4",
+  "type": "para",
+  "section": "3.6",
+  "printed": 71,
+  "text": "Researchers have proposed three basic mechanisms for controlling the rate at which threads are granted processor time:",
+  "spans": [
+   {
+    "pdf": 91,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.7734
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p91-5",
+  "type": "para",
+  "section": "3.6",
+  "printed": 71,
+  "text": "• Each thread can be granted the use of the processor equally often, just as in a simple round-robin. However, those that have larger allocations are granted a longer time slice each time around than those with smaller allocations. This mechanism is known as **weighted round-robin scheduling** (**WRR**).",
+  "spans": [
+   {
+    "pdf": 91,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8359
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p91-6",
+  "type": "para",
+  "section": "3.6",
+  "printed": 71,
+  "text": "• A uniform time slice can be used for all threads. However, those that have larger allocations can run more often, because the threads with smaller allocations “sit out” some of the rotations through the list of runnable threads. Several names are used for this mechanism, depending on the context and minor variations: **weighted fair queuing** (**WFQ**), **stride scheduling**, and **virtual time round-robin scheduling** (**VTRR**).",
+  "spans": [
+   {
+    "pdf": 91,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8359
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p91-7",
+  "type": "para",
+  "section": "3.6",
+  "printed": 71,
+  "text": "• A uniform time slice can be used for all threads. However, those with larger allocations are chosen to run more often (on the average), because the threads are selected by a lottery with weighted odds, ratherthan in any sort of rotation. This mechanism is called **lottery scheduling**.",
+  "spans": [
+   {
+    "pdf": 91,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8359
+    ]
+   },
+   {
+    "pdf": 92,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8587,
+     0.8125
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p92-2",
+  "type": "para",
+  "section": "3.6",
+  "printed": 72,
+  "text": "Lottery scheduling is not terribly practical, because although each thread will get its appropriate share of processing time over the long run, there may be significant deviations over the short run. Consider, for example, a system with two threads, each of which should get half the processing time. If the time-slice duration is one twentieth of a second, each thread should run ten times per second. Yet one thread might get shut out for a whole second, risking a major loss of responsiveness, just by having a string of bad luck. A coin flipped twenty times per second all day long may well come up heads twenty times in a row at some point. In Programming Project 3.2, you will calculate the probability and discover that over the course of a day the chance of one thread or the other going a whole second without running is actually quite high. Despite this shortcoming, lottery scheduling has received considerable attention in the research literature.",
+  "spans": [
+   {
+    "pdf": 92,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8587,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p92-3",
+  "type": "para",
+  "section": "3.6",
+  "printed": 72,
+  "text": "Turning to the two non-lottery approaches, I can illustrate the difference between them with an example. Suppose three threads (T1, T2, and T3) are to be allocated resources in the proportions 3:2:1. Thus, T1 should get half the processor’s time, T2 one-third, and T3 one-sixth. With weighted round-robin scheduling, I might get the following Gantt chart with times in milliseconds:",
+  "spans": [
+   {
+    "pdf": 92,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8587,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p92-5",
+  "type": "para",
+  "section": "3.6",
+  "printed": 72,
+  "text": "Taking the other approach, I could use a fixed time slice of 5 milliseconds, but with T2 sitting out one round in every three, and T3 sitting out two rounds out of three. The Gantt chart for the first three scheduling rounds would look as follows (thereafter, the pattern would repeat):",
+  "spans": [
+   {
+    "pdf": 92,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8391,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p92-7",
+  "type": "para",
+  "section": "3.6",
+  "printed": 72,
+  "text": "Weighted round-robin scheduling has the advantage of fewer thread switches. Weighted fair queueing, on the other hand, can keep the threads accumulated runtimes more consistently close to the desired proportions. Exercise 3.7 allows you to explore the difference.",
+  "spans": [
+   {
+    "pdf": 92,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8587,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p92-8",
+  "type": "para",
+  "section": "3.6",
+  "printed": 72,
+  "text": "In Linux, the user-specified **niceness** of a thread controls the proportion of processor time that the thread will receive. The core of the schedulingalgorithm is a weighted round-robin, as in the first Gantt chart. (A separate scheduling policy is used for fixed-priority scheduling of real-time threads. The discussion here concerns the scheduler used for ordinary threads.) This proportional-share scheduler is called the *Completely Fair Scheduler* (*CFS*). On a multiprocessor system, CFS schedules the threads running on each processor; a largely independent mechanism balances the overall computational load between processors. The end-of-chapter notes revisit the question of how proportional-share scheduling fits into the multiprocessor context.",
+  "spans": [
+   {
+    "pdf": 92,
+    "box": [
+     0.2418,
+     0.2077,
+     0.8587,
+     0.8479
+    ]
+   },
+   {
+    "pdf": 93,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p93-2",
+  "type": "para",
+  "section": "3.6",
+  "printed": 73,
+  "text": "Rather than directly assign each niceness level a time slice, CFS assigns each niceness level a *weight* and then calculates the time slices based on the weights of the runnable threads. Each thread is given a time slice proportional to its weight divided by the total weight of the runnable threads. CFS starts with a target time for how long it should take to make one complete round-robin through the runnable threads. Suppose, for example, that the target is 6 milliseconds. Then with two runnable threads of equal niceness, and hence equal weight, each thread will run for 3 milliseconds, independent of whether they both have niceness 0 or both have niceness 19. With four equal-niceness threads, each would run 1.5 milliseconds.",
+  "spans": [
+   {
+    "pdf": 93,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p93-3",
+  "type": "para",
+  "section": "3.6",
+  "printed": 73,
+  "text": "Notice that the thread-switching rate is dependent on the overall system load, unlike with a fixed time slice. This means that as a system using CFS becomes more loaded, it will tend to sacrifice some throughput in order to retain a desired level of responsiveness. The level of responsiveness is controlled by the target time that a thread may wait between successive opportunities to run, which is settable by the system administrator. The value of 6 milliseconds used in the examples is the default for uniprocessor systems.",
+  "spans": [
+   {
+    "pdf": 93,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p93-4",
+  "type": "para",
+  "section": "3.6",
+  "printed": 73,
+  "text": "However, if system load becomes extremely high, CFS does not continue sacrificing throughput to response time. This is because there is a lower bound on how little time each thread can receive. After that point is reached, adding additional threads will increase the total time to cycle through the threads, rather than continuing to reduce the per-thread time. The minimum time per thread is also a parameter the system administrator can configure; the default value causes the time per thread to stop shrinking once the number of runnable threads reaches 8.",
+  "spans": [
+   {
+    "pdf": 93,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.7443
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p93-5",
+  "type": "para",
+  "section": "3.6",
+  "printed": 73,
+  "text": "Now consider a case where two threads share the CPU, one with niceness 0 and the other with niceness 5. CFS assigns these niceness levels the weights of 1024 and 335, respectively. The time that the threads get is therefore proportional to $1024/(1024+335)$ and $335/(1024+335)$. Because 1024 is roughly 3 times as large as 335, we can estimate that the thread with niceness 0 will receive approximately 4.5 milliseconds out of each 6 milliseconds andthe thread with niceness 5 will receive approximately 1.5 milliseconds out of each 6 milliseconds. The same result would be achieved if the threads had niceness 5 and 10 rather than 0 and 5, because the weights would then be 335 and 110, which are still in approximately a 3-to-1 ratio. More generally, the CPU proportion is determined only by the relative difference in nicenesses, rather than the absolute niceness levels, because the weights are arranged in a geometric progression. (This is analogous to well-tempered musical scales, where a particular interval, such as a major fifth, has the same harmonic quality no matter where on the scale it is positioned, because the ratio of frequencies is the same.)",
+  "spans": [
+   {
+    "pdf": 93,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8479
+    ]
+   },
+   {
+    "pdf": 94,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p94-3",
+  "type": "para",
+  "section": "3.6",
+  "printed": 74,
+  "text": "The big idea is keeping track for each thread of how much total running it has done, measured in units that are scaled in accordance with the thread’s weight. That is, a niceness 0 thread is credited with 1 nanosecond of running for each nanosecond of time that elapses with the thread running, but a niceness 5 thread would be credited with approximately 3 nanoseconds of running for each nanosecond it actually runs. (More precisely, it would be credited with 1024/335 nanoseconds of running for each actual nanosecond.)",
+  "spans": [
+   {
+    "pdf": 94,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p94-4",
+  "type": "para",
+  "section": "3.6",
+  "printed": 74,
+  "text": "Given this funny accounting of how much running the threads are doing (which is called *virtual runtime*), the goal of keeping the threads running in their proper proportion simply amounts to running whichever is the furthest behind. However, if CFS always devoted the CPU to the thread that was furthest behind, it would be constantly switching back and forth between the threads. Instead, the scheduler sticks with the current thread until its time slice runs out or it is preempted by a waking thread. Once the scheduler does choose a new thread, it picks the thread with minimum virtual runtime. Thus, over the long haul, the virtual runtimes are kept approximately in balance, which means the actual runtimes are kept in the proportion specified by the threads’ weights, which reflect the threads’ nicenesses.",
+  "spans": [
+   {
+    "pdf": 94,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p95-2",
+  "type": "para",
+  "section": "3.6",
+  "printed": 75,
+  "text": "Now consider what happens when the two threads have different niceness. For example, suppose thread A has niceness 0 and thread B has niceness 5. To make the arithmetic easier, let us pretend that 1024/335 is exactly 3, so that thread A should run exactly 3 times more than thread B. Now, even if the scheduler did not have to worry about the efficiency problems of switching between the threads, the ideal situation after 9 milliseconds would no longer be that each thread has run for 4.5 milliseconds. Instead, the ideal would be for thread A to have run for 6.75 milliseconds and thread B for only 2.25 milliseconds. But again, if the scheduler is only switching threads when discrete time slices expire, this ideal situation will not actually happen. Instead, you may see that thread A has run for 6 milliseconds and thread B has run for 3 milliseconds, as shown in Figure 3.11. Which one should run next? We can no longer say that thread B is further behind and should be allowed to catch up. In fact, thread B has run for longer than it ought to have. (Remember, it really ought to have only run for 2.25 milliseconds.) The way the scheduler figures this out is that it multiplies each thread’s time by a scaling factor. For thread A, that scaling factor is 1, whereas for thread B, it is 3. Thus, although their actual runtimes are 6 milliseconds and 3 milliseconds, their virtual runtimes are 6 milliseconds and 9 milliseconds. Now, looking at these virtual runtimes, it is clear that thread A is further behind (it has only 6 virtual milliseconds) and thread B is ahead (it has 9 virtual milliseconds). Thus, the scheduler knows to choose thread A to run next.",
+  "spans": [
+   {
+    "pdf": 95,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8472
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p95-3",
+  "type": "para",
+  "section": "3.6",
+  "printed": 75,
+  "text": "Notice that if thread A and thread B in this example were in their ideal situation of having received 6.75 real milliseconds and 2.25 real milliseconds, then their virtual runtimes would be exactly tied. Both threads would have run for 6.75 virtual milliseconds, once the scaling factors are taken into account.",
+  "spans": [
+   {
+    "pdf": 95,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8472
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p96-1",
+  "type": "figure",
+  "section": "3.6",
+  "printed": 76,
+  "text": "Figure 3.10: Because thread A and thread B both have niceness 0, each accumulates 1 millisecond of virtual runtime for each elapsed millisecond during which it runs. The bottom of this figure shows a Gantt chart indicating which thread is running at each point. The top of the figure plots virtual runtime versus time for thread A (solid) and thread B (dashed). At the 9 millisecond point, the scheduler would choose thread B to run next, because it has the lower virtual runtime.\n图中上部是虚拟运行时间（Virtual Runtime，刻度 3、6）对时间（Time，刻度 0、3、6、9）的折线图：线程 A（实线）从 0 升到 3，在时间 3–6 保持 3，再于时间 9 升到 6；线程 B（虚线）在时间 0–3 为 0，时间 6 升到 3 后保持不变。下部甘特图显示运行顺序为 A（0–3）、B（3–6）、A（6–9），表明在时间 9 时 B 的虚拟运行时间较低，应接着运行 B。",
+  "spans": [
+   {
+    "pdf": 96,
+    "box": [
+     0.2418,
+     0.2917,
+     0.8382,
+     0.7317
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p97-1",
+  "type": "figure",
+  "section": "3.6",
+  "printed": 77,
+  "text": "Figure 3.11: Thread A still accumulates 1 millisecond of virtual runtime for each elapsed millisecond during which it runs, but thread B accumulates virtual runtime at approximately 3 times as fast a rate, because it has niceness 5. The bottom of this figure shows a Gantt chart indicating which thread is running at each point. The top of the figure plots virtual runtime versus time for thread A (solid) and thread B (dashed). At the 9 millisecond point, the scheduler would choose thread A to run next, because it has the lower virtual runtime, corresponding to the fact that it has only run twice as much as thread B, rather than three times as much. (Assuming both threads remained runnable the whole time, the actual Linux CFS scheduler would not have given them equal time slices as shown here. However, the accounting for virtual runtime works the same in any case.)\n图为虚拟运行时间（纵轴 Virtual Runtime，刻度 3、6、9）随时间（横轴 Time，刻度 0、3、6、9）变化的折线图，下方甘特图依次为 A（0–3）、B（3–6）、A（6–9）。实线 A 从 0 升到 3，在 3–6 保持为 3，再升到时间 9 处的 6；虚线 B 在 0–3 保持为 0，在 3–6 陡升到 9，之后保持为 9。图中表明 B 的虚拟运行时间增长速率约为 A 的 3 倍，因此在时间 9 时调度器会选择虚拟运行时间较低的 A。",
+  "spans": [
+   {
+    "pdf": 97,
+    "box": [
+     0.1593,
+     0.197,
+     0.7549,
+     0.827
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p98-1",
+  "type": "para",
+  "section": "3.6",
+  "printed": 78,
+  "text": "threads started when the system was first booted and stayed continuously runnable. However, it needs a bit of enhancement to deal with threads being created or waking up from timed sleeps and I/O waits. If the scheduler didn’t do anything special with them, they would get to run until they caught up with the pre-existing threads, which could be a ridiculous amount of runtime for a newly created thread or one that has been asleep a long time. Giving that much runtime to one thread would deprive all the other threads of their normal opportunity to run.",
+  "spans": [
+   {
+    "pdf": 98,
+    "box": [
+     0.241,
+     0.1629,
+     0.8374,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p98-2",
+  "type": "para",
+  "section": "3.6",
+  "printed": 78,
+  "text": "For a thread that has only been briefly out of the run queue, the CFS actually does allow it to catch up on runtime. But once a thread has been non-runnable for more than a threshold amount of time, when it wakes up, its virtual runtime is set forward so as to be only slightly less than the minimum virtual runtime of any of the previously runnable threads. That way, it will get to run soon but not for much longer than usual. This is similar to the effect achieved through dynamic priority adjustments in decay usage schedulers and Microsoft Windows. As with those adjustments, the goal is not proportional sharing, but responsiveness and throughput.",
+  "spans": [
+   {
+    "pdf": 98,
+    "box": [
+     0.241,
+     0.1629,
+     0.8374,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p98-3",
+  "type": "para",
+  "section": "3.6",
+  "printed": 78,
+  "text": "Any newly created thread is given a virtual runtime slightly greater than the minimum virtual runtime of the previously runnable threads, essentially as though it had just run and were now waiting for its next turn to run.",
+  "spans": [
+   {
+    "pdf": 98,
+    "box": [
+     0.241,
+     0.1629,
+     0.8374,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p98-4",
+  "type": "para",
+  "section": "3.6",
+  "printed": 78,
+  "text": "The run queue is kept sorted in order of the runnable threads’ virtual runtimes. The data structure used for this purpose is a red-black tree, which is a variant of a binary search tree with the efficiency-enhancing property that no leaf can ever be more than twice as deep as any other leaf. When the CFS scheduler decides to switch threads, it switches to the leftmost thread in the red-black tree, that is, the one with the earliest virtual runtime.",
+  "spans": [
+   {
+    "pdf": 98,
+    "box": [
+     0.241,
+     0.1629,
+     0.8374,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p98-5",
+  "type": "para",
+  "section": "3.6",
+  "printed": 78,
+  "text": "The scheduler performs these thread switches under two circumstances. One is the expiration of a time slice. The other is when a new thread enters the run queue, provided that the currently running thread hasn’t just recently started running. (There is a configurable lower limit on how quickly a thread can be preempted.)",
+  "spans": [
+   {
+    "pdf": 98,
+    "box": [
+     0.241,
+     0.1629,
+     0.8374,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p98-6",
+  "type": "para",
+  "section": "3.6",
+  "printed": 78,
+  "text": "One of the advantages of positioning runnable threads on a timeline of virtual runtimes (represented as the red-black tree) is that it naturally prevents waking threads from starving other threads that have remained runnable, as was possible with earlier Linux schedulers. As time marches on, threads that wake up get inserted into the timeline at later and later virtual runtimes. A runnable thread that has been patiently waiting for the CPU, on the other hand, retains a fixed virtual runtime. As such, it will eventually have the lowest virtual runtime, and hence will be chosen to run (once a thread switch occurs).",
+  "spans": [
+   {
+    "pdf": 98,
+    "box": [
+     0.241,
+     0.1629,
+     0.8374,
+     0.8479
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p99-2",
+  "type": "para",
+  "section": "3.7",
+  "printed": 79,
+  "text": "The kind of attack most relevant to scheduling is the *denial of service (DoS)* attack, that is, an attack with the goal of preventing legitimate users of a system from being able to use it. Denial of service attacks are frequently nuisances motivated by little more than the immaturity of the perpetrators. However, they can be part of a more sophisticated scheme. For example, consider the consequences if a system used for coordinating a military force were vulnerable to a denial of service attack.",
+  "spans": [
+   {
+    "pdf": 99,
+    "box": [
+     0.1593,
+     0.1597,
+     0.7541,
+     0.8447
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p99-3",
+  "type": "para",
+  "section": "3.7",
+  "printed": 79,
+  "text": "The most straightforward way an attacker could misuse a scheduler in order to mount a denial of service attack would be to usurp the mechanisms provided for administrative control. Recall that schedulers typically provide some control parameter for each thread, such as a deadline, a priority, a base priority, or a resource share. An authorized system administrator needs to be able to say “This thread is a really low priority” or the analogous statement about one of the other parameters. If an attacker could exercise that same control, a denial of service attack could be as simple as giving a low priority to a critical thread.",
+  "spans": [
+   {
+    "pdf": 99,
+    "box": [
+     0.1593,
+     0.1597,
+     0.7541,
+     0.8447
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p99-4",
+  "type": "para",
+  "section": "3.7",
+  "printed": 79,
+  "text": "Therefore, real operating systems guard the thread-control interfaces. Typically, only a user who has been authenticated as the “owner” of a particular thread or as a bona fide system administrator can control that thread’s scheduling parameters. (Generally the owner of a thread will be whatever user ran the program that created the thread.) Naturally, this relies upon other aspects of the system’s security that I will consider in later chapters: the system must be protected from tampering, must be able to authenticate the identity of its users, and must be programmed in a sufficiently error-free fashion that its checks cannot be evaded.",
+  "spans": [
+   {
+    "pdf": 99,
+    "box": [
+     0.1593,
+     0.1597,
+     0.7541,
+     0.8447
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p99-5",
+  "type": "para",
+  "section": "3.7",
+  "printed": 79,
+  "text": "Because real systems guard against an unauthorized user de-prioritizing a thread, attackers use a slightly more sophisticated strategy. Rather than de-prioritizing the targeted thread, they compete with it. That is, the attackers create other threads that attempt to siphon off enough of a scarce resource, such as processor time, so that little or none will be left for the targeted thread.",
+  "spans": [
+   {
+    "pdf": 99,
+    "box": [
+     0.1593,
+     0.1597,
+     0.7541,
+     0.8447
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p99-6",
+  "type": "para",
+  "section": "3.7",
+  "printed": 79,
+  "text": "One response of system designers has been to arrange that any denial of service attack will be sufficiently cumbersome that it can be easily distinguished from normal behavior and hence interdicted. For example, recall that a single thread at a high fixed priority could completely starve all the normal threads. Therefore, most systems prohibit normal users from running such threads, reserving that privilege to authorized system administrators. In fact, typical systems place off-limits all fixed priorities andall higher-than-normal priorities, even if subject to decay-usage adjustment. The result is that an attacker must run many concurrent threads in order to drain off a significant fraction of the processor’s time. Because legitimate users generally won’t have any reason to do that, denial of service attacks can be distinguished from ordinary behavior. A limit on the number of threads per user will constrain denial of service attacks without causing most users much hardship. However, there will inevitably be a trade-off between the degree to which denial of service attacks are mitigated and the degree to which normal users retain flexibility to create threads.",
+  "spans": [
+   {
+    "pdf": 99,
+    "box": [
+     0.1593,
+     0.1597,
+     0.7541,
+     0.8447
+    ]
+   },
+   {
+    "pdf": 100,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p100-2",
+  "type": "para",
+  "section": "3.7",
+  "printed": 80,
+  "text": "Alternatively, a scheduling policy can be used that is intrinsically more resistant to denial of service attacks. In particular, proportional-share schedulers have considerable promise in this regard. The version that Linux includes can assign resource shares to users or other larger groups, with those shares subject to hierarchical subdivision. This was originally proposed by Waldspurger as part of lottery scheduling, which I observed is disfavored because of its susceptibility to short-term unfairness in the distribution of processing time. Waldspurger later showed how the same hierarchical approach could be used with *stride scheduling*, a deterministic proportional-share scheduler, and it has subsequently been used with a variety of other proportional-share schedulers.",
+  "spans": [
+   {
+    "pdf": 100,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p100-3",
+  "type": "para",
+  "section": "3.7",
+  "printed": 80,
+  "text": "Long-running server threads, which over their lifetimes may process requests originating from many different users, present an additional complication. If resources are allocated per user, which user should be funding the server thread’s resource consumption? The simplest approach is to have a special user just for the purpose with a large enough resource allocation to provide for all the work the server thread does on behalf of all the users. Unfortunately, that is too coarse-grained to prevent denial of service attacks. If a user submits many requests to the server thread, he or she may use up its entire processor time allocation. This would deny service to other users’ requests made to the same server thread. Admittedly, threads not using the service will be isolated from the problem, but that may be small solace if the server thread in question is a critical one.",
+  "spans": [
+   {
+    "pdf": 100,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p100-4",
+  "type": "para",
+  "section": "3.7",
+  "printed": 80,
+  "text": "To address this issue, recent research has suggested that threads should be able to switch from one user’s resource allocation to another, as the threads handle different requests. The idea is to allocate resources not directly to threads, but to independent *resource containers* instead. At any one time, each thread draws resources from one resource container. However, it can switch to drawing from a different resource container. This solves the problem of fairly accounting for server threads’ usage. Because multiple threads can be made to draw out of a single resource container, thesame proposal also can prevent users from receiving more processor time by running more threads.",
+  "spans": [
+   {
+    "pdf": 100,
+    "box": [
+     0.2418,
+     0.1629,
+     0.8382,
+     0.8485
+    ]
+   },
+   {
+    "pdf": 101,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8359
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p101-2",
+  "type": "para",
+  "section": "3.7",
+  "printed": 81,
+  "text": "Finally, keep in mind that no approach to processor scheduling taken alone will prevent denial of service attacks. An attacker will simply overwhelm some other resource than processor time. For example, in the 1990s, attackers frequently targeted systems’ limited ability to establish new network connections. Nonetheless, a comprehensive approach to security needs to include processor scheduling, as well as networking and other components.",
+  "spans": [
+   {
+    "pdf": 101,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8359
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p102-3",
+  "type": "exercise",
+  "section": "3.7",
+  "printed": 82,
+  "text": "3.5 Suppose a system has three threads (T1, T2, and T3) that are all available to run at time 0 and need one, two, and three seconds of processing, respectively. Suppose that each thread is run to completion before starting another. Draw six different Gantt charts, one for each possible order the threads can be run in. For each chart, compute the turnaround time of each thread; that is, the time elapsed from when it was ready (time 0) until it is complete. Also, compute the average turnaround time for each order. Which order has the shortest average turnaround time? What is the name for the scheduling policy that produces this order?",
+  "spans": [
+   {
+    "pdf": 102,
+    "box": [
+     0.2557,
+     0.1629,
+     0.8382,
+     0.8068
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p109-1",
+  "type": "exercise",
+  "section": "3.7",
+  "printed": 89,
+  "text": "to run with system administration privileges (assuming you have this permission); this allows the FIFO fixed-priority scheduling to be selected:\n\nsudo schedtool -a 0 -F -p 50 -e time ./threads 1\nsudo schedtool -a 0 -F -p 50 -e time ./threads 2\nsudo schedtool -a 0 -F -p 50 -e time ./threads 3\nsudo schedtool -a 0 -F -p 50 -e time ./threads 4\n\n(c) The time output lines that were generated by the prior experiments included not only elapsed time, but also user and system processor times. If you add together the user and system processor times to get total processor times, you should find that the total is in each case quite similar to the elapsed time, because the threads program kept the one processor busy essentially the full time. Now suppose you switch to using two processors. With normal CFS scheduling, what do you expect to happen to the total processor time as the number of threads goes from 1 to 2, 3, and 4? Why? To test your prediction, run the following commands:\n\nschedtool -a 0,1 -e time ./threads 1\nschedtool -a 0,1 -e time ./threads 2\nschedtool -a 0,1 -e time ./threads 3\nschedtool -a 0,1 -e time ./threads 4\n\n(d) Suppose you use two processors with fixed-priority FIFO scheduling. What do you expect to happen to the total processor time as the number of threads goes from 1 to 2, 3, and 4? Why? How about the elapsed time; what do you expect will happen to it as the number of threads goes from 1 to 2, 3, and 4? Why? To test your predictions, run the following commands:\n\nsudo schedtool -a 0,1 -F -p 50 -e time ./threads 1\nsudo schedtool -a 0,1 -F -p 50 -e time ./threads 2\nsudo schedtool -a 0,1 -F -p 50 -e time ./threads 3\nsudo schedtool -a 0,1 -F -p 50 -e time ./threads 4",
+  "spans": [
+   {
+    "pdf": 109,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.8434
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p110-3",
+  "type": "para",
+  "section": "3.7",
+  "printed": 90,
+  "text": "I use the terms $\\textit{quantum}$ and $\\textit{time slice}$ interchangeably, in keeping with contemporary usage. Early operating systems used these words differently: $\\textit{quanta}$ were finer subdivisions of coarser time slices. A subset of the runnable threads would get brief quanta in a round-robin. When a thread had received enough quanta to use up its whole time slice, it would be moved out of the round-robin for a while, and another thread would move in to take its place.",
+  "spans": [
+   {
+    "pdf": 110,
+    "box": [
+     0.241,
+     0.1622,
+     0.8382,
+     0.8485
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p110-7",
+  "type": "para",
+  "section": "3.7",
+  "printed": 90,
+  "text": "My segue from decay usage scheduling to proportional-share scheduling was the remark that one could, in principle, achieve proportional shares by suitably setting the base priorities of a decay usage scheduler, but that in practice, it was difficult to map proportions to base priorities. The mathematical modeling study by Hellerstein [74] provides evidence for both aspects of this claim. Hellerstein explicitly shows that one can, in principle, achieve what he terms “service rate objectives.” However, less explicitly, he also shows this is not practical; reading his graphs carefully, one can see thatthere are two choices. Either the service rates are so insensitive to the base priorities as to render most proportions out of reach, or there is a region of such extreme sensitivity that one jumps over many potential proportions in stepping from one base priority difference to the next.",
+  "spans": [
+   {
+    "pdf": 110,
+    "box": [
+     0.241,
+     0.1622,
+     0.8382,
+     0.8485
+    ]
+   },
+   {
+    "pdf": 111,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.7437
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p111-2",
+  "type": "para",
+  "section": "3.7",
+  "printed": 91,
+  "text": "I remarked that although Linux’s CFS acts as a proportional-share scheduler on each processor, a relatively independent load-balancing mechanism is used to apportion a system’s threads to its processors. In considering whether the proportional-share concept could be more directly applied to the multiprocessor context, the first question is what that would mean. Suppose two threads are runnable and that they have weights 2 and 1. On a single processor, it is clear that the first should get two-thirds of the processing capacity and the other should get one-third. But what if you have two processors? Then the most that one thread can receive is half of the system’s total processing capacity. The other thread *could* receive half as much, but only by leaving one of the processors idle half the time; a more practical approach would be to give each thread the full use of one processor. Generalizing from this to a suitable definition of how weights should behave on a multiprocessor system requires some care; Chandra and his coworkers explained this in their work on “Surplus Fair Scheduling” [29]. Once this definitional question is resolved, the next question is how the scheduler can efficiently run on multiple processors without the bottleneck of synchronized access to a single run queue. Although this is still an active research topic, the Distributed Weighted Round Robin scheduler of Li, Baumberger, and Hahn [100] looks promising.",
+  "spans": [
+   {
+    "pdf": 111,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.762
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p111-3",
+  "type": "para",
+  "section": "3.7",
+  "printed": 91,
+  "text": "An alternative to proportional-share scheduling is to augment the scheduler with a higher-level resource manager that adjusts thread priorities when the system is heavily utilized so as to achieve the desired resource allocation. An example of this approach is the Windows System Resource Manager that Microsoft includes in Windows Server 2008 R2. This resource manager can support policies that divide CPU time equally per process, per user, per remote desktop session, or per web application pool, as well as allowing some users or groups to be given larger shares than others. The details do not appear to be publicly documented, though some information is available through Microsoft’s online TechNet library.",
+  "spans": [
+   {
+    "pdf": 111,
+    "box": [
+     0.1593,
+     0.1629,
+     0.7549,
+     0.762
+    ]
+   }
+  ]
+ }
+]

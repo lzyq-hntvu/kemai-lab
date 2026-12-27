@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>两套图谱比较</title>
+<link rel="stylesheet" href="kg.css">
+<style>
+.cw{max-width:1180px;margin:0 auto;padding:28px 24px 80px;display:grid;gap:34px}.cw>section{display:grid;gap:12px;min-width:0}
+.cw table{border-collapse:collapse;width:100%;background:var(--sf);border:1px solid var(--ln);border-radius:8px}.cw th,.cw td{text-align:left;padding:8px 14px;border-bottom:1px solid var(--ln);vertical-align:top}.cw th{font-weight:650;color:var(--ink2);font-size:13px}.cw td.n,.cw th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;width:150px}.cw tr:last-child td{border-bottom:0}
+.pick{display:grid;grid-template-columns:320px minmax(0,1fr) minmax(0,1fr);border:1px solid var(--ln);border-radius:8px;background:var(--sf);height:620px;overflow:hidden}.pick>*{overflow:auto;min-width:0;border-right:1px solid var(--ln)}.pick>*:last-child{border:0}
+.pick .l{padding:10px;display:grid;gap:8px;align-content:start}.pick .l button{border:0;background:none;text-align:left;padding:3px 8px;border-radius:6px;cursor:pointer}.pick .l button:hover{background:var(--sf2)}.pick .l button.on{background:var(--sel)}.pick .c{padding:16px 20px 40px;display:grid;gap:12px;align-content:start}.pick ul{margin:0;padding-left:18px}
+@media(max-width:900px){.pick{grid-template-columns:1fr;height:auto}.pick .l{max-height:280px;border-bottom:1px solid var(--ln)}.cw td.n,.cw th.n{width:auto}}
+</style>
+</head>
+<body>
+<header><b>两套图谱比较</b><nav><a href="./">回到图谱工坊</a></nav></header>
+<main class="cw" id="m"><p class="mut">正在读取……</p></main>
+<script type="module" src="compare.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+{
+ "title": "Operating Systems and Middleware: Supporting Controlled Interaction",
+ "subject": "Computer Science (Operating Systems and Middleware)",
+ "audience": "Undergraduate computer science students with prior programming experience",
+ "goal": "Understand how operating systems and middleware support controlled interaction among computations. In the chapters listed, this means explaining how threads and scheduling work and evaluating their performance and security implications.",
+ "modules": [
+  {
+   "title": "Threads and Multithreaded Programs",
+   "sections": [
+    "2.1",
+    "2.2"
+   ],
+   "aim": "Explain what a thread is and read or write simple programs that create multiple concurrent threads.",
+   "id": "m01",
+   "chapter": "2",
+   "chars": 8503,
+   "enabled": true
+  },
+  {
+   "title": "Why Use Concurrent Threads: Responsiveness and Resource Utilization",
+   "sections": [
+    "2.3"
+   ],
+   "aim": "Justify the use of concurrent threads in a given application in terms of responsiveness and resource utilization.",
+   "id": "m02",
+   "chapter": "2",
+   "chars": 9124,
+   "enabled": true
+  },
+  {
+   "title": "Mechanics of Thread Switching",
+   "sections": [
+    "2.4"
+   ],
+   "aim": "Trace how a processor switches from one thread to another, including the role of thread control blocks and the saved program counter.",
+   "id": "m03",
+   "chapter": "2",
+   "chars": 13229,
+   "enabled": true
+  },
+  {
+   "title": "Preemptive Multitasking and Thread Security",
+   "sections": [
+    "2.5",
+    "2.6"
+   ],
+   "aim": "Explain how preemptive multitasking differs from cooperative switching and identify the security issues that arise when threads run concurrently.",
+   "id": "m04",
+   "chapter": "2",
+   "chars": 15221,
+   "enabled": true
+  },
+  {
+   "title": "Introduction to Scheduling and Thread States",
+   "sections": [
+    "3.1",
+    "3.2"
+   ],
+   "aim": "Describe the scheduler's role and trace how threads move between states using run queues and wait queues rather than busy waiting.",
+   "id": "m05",
+   "chapter": "3",
+   "chars": 9491,
+   "enabled": true
+  },
+  {
+   "title": "Scheduling for Throughput and Response Time",
+   "sections": [
+    "3.3",
+    "3.3.1",
+    "3.3.2"
+   ],
+   "aim": "Explain how scheduling decisions affect throughput and response time, including the influence of cache memories and processor affinity, and analyze the trade-offs between these goals.",
+   "id": "m06",
+   "chapter": "3",
+   "chars": 13081,
+   "enabled": true
+  },
+  {
+   "title": "Scheduling for Urgency, Importance, and Resource Allocation",
+   "sections": [
+    "3.3.3"
+   ],
+   "aim": "Distinguish urgency, importance, and resource allocation as user goals and relate them to controls such as niceness and group scheduling.",
+   "id": "m07",
+   "chapter": "3",
+   "chars": 12020,
+   "enabled": true
+  },
+  {
+   "title": "Fixed-Priority Scheduling",
+   "sections": [
+    "3.4"
+   ],
+   "aim": "Apply fixed-priority scheduling to a set of threads and judge when it is suitable for meeting their scheduling requirements.",
+   "id": "m08",
+   "chapter": "3",
+   "chars": 10519,
+   "enabled": true
+  },
+  {
+   "title": "Dynamic-Priority Scheduling: Earliest Deadline First and Decay Usage",
+   "sections": [
+    "3.5",
+    "3.5.1",
+    "3.5.2"
+   ],
+   "aim": "Explain how earliest deadline first and decay usage schedulers adjust thread priorities and compare the goals each one serves.",
+   "id": "m09",
+   "chapter": "3",
+   "chars": 15892,
+   "enabled": true
+  },
+  {
+   "title": "Proportional-Share Scheduling",
+   "sections": [
+    "3.6"
+   ],
+   "aim": "Compare weighted round-robin, weighted fair queuing, stride, and lottery scheduling as ways of giving threads specified shares of processor time.",
+   "id": "m10",
+   "chapter": "3",
+   "chars": 16953,
+   "enabled": true
+  },
+  {
+   "title": "Security Implications of Scheduling",
+   "sections": [
+    "3.7"
+   ],
+   "aim": "Analyze how scheduling can create or limit security risks and propose suitable precautions.",
+   "id": "m11",
+   "chapter": "3",
+   "chars": 28469,
+   "enabled": true
+  }
+ ]
+}
