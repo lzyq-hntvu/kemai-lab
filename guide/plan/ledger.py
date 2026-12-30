@@ -29,7 +29,7 @@ class Ledger:
         known = [e["usd"] for e in end.values() if e.get("usd") is not None]
         by = {}
         for c, e in end.items():
-            if e.get("usd") is not None:
+            if e.get("usd"):                        # 被拒绝的调用是 0 元，不能据此把预留降为 0
                 k = begin[c]["what"]
                 by[k] = max(by.get(k, 0), e["usd"])
         return {"calls": len(begin), "max_calls": self.calls, "usd": round(sum(known), 5), "max_usd": self.usd, "unknown": len(begin) - len(known), "open": sorted(set(begin) - set(end)), "highest": by}

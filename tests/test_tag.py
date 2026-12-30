@@ -561,6 +561,7 @@ class Money(Base):
                 run.Runner(run.create("real", ["wz-ds/ep108"], None)).run()
             self.assertEqual(u.call_count, 1)
             self.assertNotIn("secret-k", str(e.exception))
+        self.assertEqual(run.ledger("real").state()["highest"], {})          # 预留金额不因零费用而归零
 
     def test_gemini_retries_and_mismatch(self):
         with self.gem((429, "slow"), TimeoutError("t"), self.said()), mock.patch("time.sleep"):
