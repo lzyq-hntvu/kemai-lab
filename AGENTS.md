@@ -10,6 +10,7 @@
 | `study/`、`web/study/` | v1.1 学习台 | 可改，保持现有功能与学习记录兼容 |
 | `kgbuild/` | 建图流水线，独立的包 | 可改。**不得导入** `kemai`、`study`、`atlas`，不得读取课程数据，不得写某门课程的专用规则 |
 | `atlas/` | v1.2 集成：统一服务、与星光图谱比较 | 可改。与星光有关的代码只放在这里 |
+| `guide/`、`data/guide/` | 2.0 课程地图 | 代码可改；`geo.json` 为冻结坐标，不要手改 |
 | `data/demo/` | 可入库的只读图谱，由 `tools/publish_graph.py` 生成 | 不要手改 |
 | `builds/`、`var/` | 工作区与个人学习记录 | 不入库，不要删除 |
 
@@ -48,7 +49,7 @@ git diff --cached --stat
 ## 风格
 
 - 中文文档与界面，措辞平实；代码注释只写“为什么”。
-- `kemai`、`study`、`atlas` 只用标准库；`kgbuild` 额外需要 `pypdfium2`、`Pillow`。
+- `kemai`、`study`、`atlas`、`guide` 只用标准库；`kgbuild` 额外需要 `pypdfium2`、`Pillow`。
 - 前端为原生 ES module，没有构建步骤。
 - 提示词放在 `kgbuild/prompts/`，不写进代码。改动提示词会使缓存失效并产生调用。
 
