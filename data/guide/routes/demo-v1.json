@@ -1,0 +1,162 @@
+{
+ "route_id": "demo",
+ "version": 1,
+ "origin": "manual",
+ "origin_label": "人工编排的示范路线",
+ "source_run": null,
+ "published_at": "2026-12-30",
+ "case_id": "H",
+ "checked": false,
+ "goal": "学到会选择、能说理由",
+ "start_task": "nearly-sorted",
+ "reasons": [
+  {
+   "say": "学过，不想从第一页重读",
+   "from": "quote",
+   "so": "基础改为快速回顾，用到再补看"
+  },
+  {
+   "say": "不确定什么时候选哪一种",
+   "from": "quote",
+   "so": "从比较两种排序开始"
+  },
+  {
+   "say": "喜欢看动画，看完就练",
+   "from": "preferences",
+   "so": "每个任务先看后练"
+  }
+ ],
+ "stages": [
+  {
+   "stage_id": "warmup",
+   "title": "热身回顾",
+   "kind": "快速回顾",
+   "goal": "重新看懂循环，数得出执行次数",
+   "task": "数一数两层循环里比较了几次",
+   "done_sign": "能说出一段双重循环的执行次数",
+   "node_ids": [
+    "k2380e667d0",
+    "k9d486d64e6",
+    "ka8d98d8938"
+   ],
+   "anchor_node": "k9d486d64e6",
+   "task_ids": [
+    "loop-count"
+   ],
+   "optional": true,
+   "why": "你学过，不必从头来。后面用到时再回来补看。",
+   "tag": "用到再回来"
+  },
+  {
+   "stage_id": "why-many",
+   "title": "为什么一种排序算法不够",
+   "kind": "重点学习",
+   "goal": "讲清两种简单排序，看出数据状态影响选择",
+   "task": "接近有序时，选哪种排序",
+   "done_sign": "能说出哪种比较更少，以及原因",
+   "node_ids": [
+    "k5eb5a4816d",
+    "k3d795ec20f",
+    "k58c2419efc",
+    "k900f4542e3",
+    "k839bc859bd"
+   ],
+   "anchor_node": "k5eb5a4816d",
+   "task_ids": [
+    "nearly-sorted",
+    "stability",
+    "shell"
+   ],
+   "why": "你最没把握的是“什么时候选哪一种”，先从两种最简单的排序比起。"
+  },
+  {
+   "stage_id": "recursion",
+   "title": "递归怎样一层层走",
+   "kind": "重点学习",
+   "goal": "看懂递归的进入与返回，弄清快速排序",
+   "task": "画出一次快速排序的递归过程",
+   "done_sign": "能解释以第一个记录为枢轴时，它为什么怕已经有序的数据",
+   "node_ids": [
+    "k0ba38944ad",
+    "k903a5fdfcc",
+    "kdec8e6a8c1",
+    "kd79c21d359"
+   ],
+   "anchor_node": "k0ba38944ad",
+   "task_ids": [
+    "recursion"
+   ],
+   "why": "更快的排序大多靠递归，先弄懂它，再看快速排序。"
+  },
+  {
+   "stage_id": "tree",
+   "title": "树怎样组织数据",
+   "kind": "理解主线",
+   "goal": "会走遍一棵二叉树，理解堆",
+   "task": "手工走一遍中序遍历，再调整一个堆",
+   "done_sign": "能讲清堆排序每一步在做什么",
+   "node_ids": [
+    "k9a60c601c3",
+    "k894193edc4"
+   ],
+   "anchor_node": "k9a60c601c3",
+   "task_ids": [
+    "tree"
+   ],
+   "why": "走遍一棵树要用到刚学的递归，堆排序又要用到树。"
+  },
+  {
+   "stage_id": "search",
+   "title": "怎样更快找到它",
+   "kind": "重点学习",
+   "goal": "弄清折半、二叉排序树和哈希表快在哪",
+   "task": "为通讯录选一种查找方法",
+   "done_sign": "能说出所选方法的前提和代价",
+   "node_ids": [
+    "k913c2038c6",
+    "kf5f2c65222",
+    "k4d604b278f"
+   ],
+   "anchor_node": "k913c2038c6",
+   "task_ids": [
+    "search"
+   ],
+   "why": "数据排好序、放进树里，查找就能变快。这里也要做选择。"
+  },
+  {
+   "stage_id": "graph",
+   "title": "在图上怎么走",
+   "kind": "理解主线",
+   "goal": "认识图的两种走法和最短路径",
+   "task": "在小地图上走一遍广度优先",
+   "done_sign": "能说明广度优先为什么用队列",
+   "node_ids": [
+    "k1cd6366e91",
+    "k85e0b3a91f",
+    "k73e104881c"
+   ],
+   "anchor_node": "k1cd6366e91",
+   "task_ids": [
+    "graph"
+   ],
+   "why": "图比树多了回头路，走法还是那几种思路。"
+  },
+  {
+   "stage_id": "choose",
+   "title": "给定场景，选算法说理由",
+   "kind": "综合任务",
+   "goal": "结合规模、初始状态、稳定性和空间选择",
+   "task": "三个场景，各选一种排序方法",
+   "done_sign": "每个选择都说得出条件和代价",
+   "node_ids": [
+    "ke8ea4634fe"
+   ],
+   "anchor_node": "ke8ea4634fe",
+   "task_ids": [
+    "choose"
+   ],
+   "why": "回到你最初的问题：什么时候选哪一种。",
+   "tag": "终点：会选、能说理由"
+  }
+ ]
+}

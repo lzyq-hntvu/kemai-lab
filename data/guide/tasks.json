@@ -1,0 +1,153 @@
+{
+ "note": "人工编排，待教师审定。",
+ "tasks": [
+  {
+   "task_id": "loop-count",
+   "title": "数一数两层循环里比较了几次",
+   "anchor_node": "k2380e667d0",
+   "related_nodes": [
+    "k9d486d64e6",
+    "ka8d98d8938"
+   ],
+   "open": false,
+   "ask": "两层循环套在一起，里面那一行到底执行了多少次？",
+   "book": "k2380e667d0",
+   "note": "忘了怎么数循环次数，再回来看教材这一页就够了。"
+  },
+  {
+   "task_id": "nearly-sorted",
+   "title": "接近有序时，选哪种排序",
+   "anchor_node": "k5eb5a4816d",
+   "related_nodes": [
+    "k3d795ec20f"
+   ],
+   "open": true,
+   "ask": "这组数只有 55 和 49 站错了位置。直接插入和简单选择，谁会少比较几次？",
+   "numbers": [
+    13,
+    27,
+    38,
+    55,
+    49,
+    65,
+    76,
+    97
+   ],
+   "wrong": [
+    55,
+    49
+   ],
+   "watch": "wz-ds/ep160",
+   "watch_question": "要插入的数已经比前一个大，还用不用继续往前比？",
+   "read": [
+    "k5eb5a4816d",
+    "k3d795ec20f"
+   ],
+   "refresh": "k2380e667d0",
+   "more": [
+    "wz-ds/ep166"
+   ],
+   "use": "正好用来想清楚今天这道题",
+   "exercise": {
+    "question": "这组数只有 55 和 49 站错了位置。哪种排序的关键字比较更少？",
+    "answer": "A",
+    "options": [
+     {
+      "id": "A",
+      "text": "直接插入。遇到不比自己大的数，就不用再往前比",
+      "reply": "答对了"
+     },
+     {
+      "id": "B",
+      "text": "简单选择。它每趟最多只交换一次",
+      "reply": "交换少，不等于比较少。它每趟仍要把剩下的数都比一遍。"
+     },
+     {
+      "id": "C",
+      "text": "一样多。两种方法都是两层循环",
+      "reply": "都是两层循环，但有一种的内层可以提前停下。想一想是哪一种。"
+     }
+    ],
+    "conclusion": "数据接近有序时，直接插入省很多。完全逆序时，这个优势就消失了。所以，一种排序算法不够。",
+    "limit": "这里只看关键字比较次数。选排序方法还要看移动次数、稳定性、数据多少和占用空间，后面再学。",
+    "basis": "比较次数按教材算法 10.1 与 10.9 由程序算出。直接插入的 35 次含与监视哨的比较，不计则为 28 次。"
+   }
+  },
+  {
+   "task_id": "stability",
+   "title": "相同的值，会不会换位置",
+   "anchor_node": "k900f4542e3",
+   "related_nodes": [
+    "k5eb5a4816d",
+    "k3d795ec20f"
+   ],
+   "open": false,
+   "ask": "两个数一样大，排完以后，原来在前面的还在前面吗？",
+   "topic": "稳定性"
+  },
+  {
+   "task_id": "shell",
+   "title": "先排个大概，再排到位",
+   "anchor_node": "k839bc859bd",
+   "related_nodes": [
+    "k58c2419efc",
+    "k5eb5a4816d"
+   ],
+   "open": false,
+   "ask": "既然接近有序时直接插入很省，能不能先让数据变得接近有序？",
+   "topic": "希尔排序"
+  },
+  {
+   "task_id": "recursion",
+   "title": "画出一次快速排序的递归过程",
+   "anchor_node": "k0ba38944ad",
+   "related_nodes": [
+    "k903a5fdfcc",
+    "kdec8e6a8c1",
+    "kd79c21d359"
+   ],
+   "open": false,
+   "ask": "函数调用自己，是怎样一层层进去，又一层层回来的？"
+  },
+  {
+   "task_id": "tree",
+   "title": "手工走一遍中序遍历，再调整一个堆",
+   "anchor_node": "k9a60c601c3",
+   "related_nodes": [
+    "k894193edc4"
+   ],
+   "open": false,
+   "ask": "一棵树没有前后顺序，怎样才能一个不漏地走遍？"
+  },
+  {
+   "task_id": "search",
+   "title": "为通讯录选一种查找方法",
+   "anchor_node": "k913c2038c6",
+   "related_nodes": [
+    "kf5f2c65222",
+    "k4d604b278f"
+   ],
+   "open": false,
+   "ask": "通讯录有几千人，怎样才能不从头翻起？"
+  },
+  {
+   "task_id": "graph",
+   "title": "在小地图上走一遍广度优先",
+   "anchor_node": "k1cd6366e91",
+   "related_nodes": [
+    "k85e0b3a91f",
+    "k73e104881c"
+   ],
+   "open": false,
+   "ask": "路有很多条，先走近的，还是一条走到底？"
+  },
+  {
+   "task_id": "choose",
+   "title": "三个场景，各选一种排序方法",
+   "anchor_node": "ke8ea4634fe",
+   "related_nodes": [],
+   "open": false,
+   "ask": "数据有多少、乱不乱、要不要保持原来的先后，这些怎样影响选择？"
+  }
+ ]
+}

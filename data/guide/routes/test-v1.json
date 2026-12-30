@@ -1,0 +1,69 @@
+{
+ "route_id": "test",
+ "version": 1,
+ "origin": "test",
+ "origin_label": "测试数据，不是给学习者的路线",
+ "source_run": null,
+ "published_at": "2026-12-30",
+ "case_id": "H",
+ "checked": false,
+ "goal": "只用于检查切换路线后界面是否同步变化",
+ "start_task": null,
+ "reasons": [
+  {
+   "say": "测试",
+   "from": "quote",
+   "so": "这条路线只有三段，没有可做的任务"
+  }
+ ],
+ "stages": [
+  {
+   "stage_id": "t-a",
+   "title": "测试段一：查找",
+   "kind": "测试",
+   "goal": "测试目标一",
+   "task": "为通讯录选一种查找方法",
+   "done_sign": "测试标志一",
+   "node_ids": [
+    "k913c2038c6",
+    "k4d604b278f"
+   ],
+   "anchor_node": "k913c2038c6",
+   "task_ids": [
+    "search"
+   ]
+  },
+  {
+   "stage_id": "t-b",
+   "title": "测试段二：树",
+   "kind": "测试",
+   "goal": "测试目标二",
+   "task": "手工走一遍中序遍历，再调整一个堆",
+   "done_sign": "测试标志二",
+   "node_ids": [
+    "k9a60c601c3"
+   ],
+   "anchor_node": "k9a60c601c3",
+   "task_ids": [
+    "tree"
+   ]
+  },
+  {
+   "stage_id": "t-c",
+   "title": "测试段三：递归",
+   "kind": "测试",
+   "goal": "测试目标三",
+   "task": "画出一次快速排序的递归过程",
+   "done_sign": "测试标志三",
+   "node_ids": [
+    "k0ba38944ad",
+    "k903a5fdfcc",
+    "k913c2038c6"
+   ],
+   "anchor_node": "k0ba38944ad",
+   "task_ids": [
+    "recursion"
+   ]
+  }
+ ]
+}

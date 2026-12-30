@@ -1,4 +1,4 @@
-"""把导学界面挂在 /guide/ 下。只读，不写任何文件。"""
+"""把导学界面挂在 /guide/ 下。只写 var/guide.db，不碰学习台的记录。"""
 import importlib.util
 import json
 import mimetypes
@@ -7,7 +7,7 @@ from pathlib import Path
 
 from kgbuild import view
 
-from . import data
+from . import content, data, log, media
 
 WEB = Path(__file__).parent / "web"
 BOOK = "ds-c"
@@ -26,6 +26,8 @@ def handle(h, method, builds=()):
     if not view.local(h):
         h.send_error(403)
         return True
+    if method == "POST" and p in ("/guide/api/event", "/guide/api/session"):
+        return post(h, p[11:])
     if method != "GET":
         h.send_error(405)
         return True
@@ -41,11 +43,55 @@ def handle(h, method, builds=()):
         except (OSError, ValueError, KeyError, TypeError) as e:
             return send(h, 409, J, json.dumps({"error": "课程数据无法读取，未载入", "problems": [f"{type(e).__name__}：{e}"]}, ensure_ascii=False).encode())
     if p == "api/env":
-        return send(h, 200, J, json.dumps({"pages": f"/kg/page/{BOOK}/" if pages(builds) else None}).encode())
+        return send(h, 200, J, json.dumps({"pages": f"/kg/page/{BOOK}/" if pages(builds) else None, "videos": [r["resource_id"] for r in content.read(content.DIR / "resources.json")["resources"] if media.find(r)]}).encode())
+    if p == "api/guide":
+        try:
+            return send(h, 200, J, json.dumps(content.load(), ensure_ascii=False).encode())
+        except data.Invalid as e:
+            return send(h, 409, J, json.dumps({"error": "学习路线没有通过检查，未载入", "problems": e.problems}, ensure_ascii=False).encode())
+        except (OSError, ValueError, KeyError, TypeError) as e:
+            return send(h, 409, J, json.dumps({"error": "学习路线无法读取，未载入", "problems": [f"{type(e).__name__}：{e}"]}, ensure_ascii=False).encode())
+    if p == "api/sessions":
+        return send(h, 200, J, json.dumps(log.sessions(), ensure_ascii=False).encode())
+    if p.startswith("media/"):
+        r = next((r for r in content.read(content.DIR / "resources.json")["resources"] if r["resource_id"] == p[6:]), None)
+        f = r and media.find(r)
+        return (media.send(h, f), True)[1] if f else send(h, 404, "text/plain", "本机没有这个视频".encode())
     f = (WEB / (p or "index.html")).resolve()
     if WEB.resolve() in f.parents and f.is_file():
         return send(h, 200, "text/javascript" if f.suffix == ".js" else mimetypes.guess_type(f.name)[0] or "application/octet-stream", f.read_bytes())
     return send(h, 404, "text/plain", "没有这个页面".encode())
+
+
+def post(h, what):
+    J = "application/json"
+    try:
+        n = int(h.headers.get("Content-Length") or 0)
+        if not 0 <= n <= 20000 or J not in (h.headers.get("Content-Type") or ""):
+            raise log.Err("请求格式有误")
+        x = json.loads(h.rfile.read(n) or b"{}")
+        g = content.load()
+        if what == "session":
+            out = log.new(f"{g['route']['route_id']}@{g['route']['version']}", g["tag_baseline"])
+        else:
+            out = log.add(x.get("session_id"), x.get("kind"), x.get("task_id"), x.get("data") or {}, {t["task_id"]: t for t in g["tasks"]})
+    except (log.Err, data.Invalid, ValueError, AttributeError) as e:
+        return send(h, 400, J, json.dumps({"error": str(e) if isinstance(e, (log.Err, data.Invalid)) else "请求格式有误"}, ensure_ascii=False).encode())
+    return send(h, 200, J, json.dumps(out, ensure_ascii=False).encode())
+
+
+def ready(builds):
+    """启动时说明缺了什么、有什么影响。"""
+    out, d = [], media.folder()
+    try:
+        g = content.load()
+        out += [f"路线有误，继续使用 {g['route']['route_id']}@{g['route']['version']}：" + "；".join(g["notes"])] * bool(g["notes"])
+        n = [r["title"] for r in g["resources"] if media.find(r)]
+        out.append("本机视频：" + ("、".join(n) if n else ("目录中没有认出所需的两讲" if d else "未设置目录") + "，将改用 B 站播放（需联网）"))
+    except (data.Invalid, OSError, ValueError, KeyError, TypeError) as e:
+        out.append(f"导学内容无法载入：{e}")
+    out.append("教材原页：" + ("可显示" if pages(builds) else "本机没有教材或缺少 pypdfium2、Pillow，只显示页码"))
+    return out
 
 
 def send(h, code, ctype, body, extra=None):

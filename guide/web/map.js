@@ -73,11 +73,71 @@ export class CourseMap {
       for (const core of [false, true]) { const d = D.nodes.filter(n => n.ch === c.id && n.core === core).map(n => `M${n.x},${n.y}h.001`).join(''); if (d) q.append(S('path', { d, class: 'ring' + (core ? ' core' : '') }), S('path', { d, class: 'dot' + (core ? ' core' : '') })); }
       P.append(q);
     }
-    g.append(P);
-    this.rel = S('g', { class: 'rel' }); this.mark = S('g', { class: 'mark' }); this.lab = S('g', { class: 'labels' });
-    this.svg = S('svg', { tabindex: 0, role: 'application', 'aria-label': '课程地图。方向键移动，加减号缩放，0 回全景' }, g, this.rel, this.mark, this.lab);
+    this.wayB = S('path', { class: 'way case' }); this.wayA = S('path', { class: 'way' }); this.wayO = S('path', { class: 'way opt' }); g.append(P, this.wayB, this.wayA, this.wayO);
+    this.flags = S('g', { class: 'flags' }); this.rel = S('g', { class: 'rel' }); this.mark = S('g', { class: 'mark' }); this.lab = S('g', { class: 'labels' });
+    this.svg = S('svg', { tabindex: 0, role: 'application', 'aria-label': '课程地图。方向键移动，加减号缩放，0 回全景' }, g, this.rel, this.mark, this.flags, this.lab);
     this.box.append(this.svg);
   }
+
+  // ---------------------------------------------------------------- 我的路线
+  /** R 为 null 时不显示。R = { stages: [{ id, no, node, nodes, tag, title, opt }], view, here, hereTag, done:Set, part:Map }。reveal 为真时路线从起点画到终点。 */
+  setRoute(R, reveal) {
+    const was = this.route; this.route = R; this.box.classList.toggle('on-way', !!R); if (!R) { for (const p of [this.wayA, this.wayB, this.wayO]) p.setAttribute('d', ''); this.flags.replaceChildren(); this.gone(); this.dirty = true; this.wake(); return; }
+    if (!was || was.stages !== R.stages) this.legs = this.bend(R.stages.map(s => this.N.get(s.node)));
+    this.gone(); this.paint(1);
+    if (reveal && !this.still) { const t0 = performance.now(), f = t => { if (!this.route) return; const p = clamp((t - t0) / 900, 0, 1); this.paint(1 - (1 - p) ** 2); if (p < 1) requestAnimationFrame(f); }; this.paint(0); requestAnimationFrame(f); }
+    this.dirty = true; this.wake();
+  }
+  /** 路线不经过的章，章名变灰。 */
+  gone() { const C = this.route && new Set(this.route.stages.flatMap(s => s.nodes).map(i => this.N.get(i).ch)); for (const c of this.D.chapters) for (const k of ['c' + c.id, 's' + c.id]) this.labels.get(k)?.el.classList.toggle('skip', !!C && !C.has(c.id)); this.on_ = C; }
+  /** 每段连线自动选一个弯度：避开其他旗标，不出陆地，少相交，相邻两段在旗标处分得开。 */
+  bend(P) {
+    const o3 = (p, q, r) => (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0]), cross = (a, b, c, d) => o3(a, b, c) * o3(a, b, d) < 0 && o3(c, d, a) * o3(c, d, b) < 0;
+    const all = P.slice(1).map((b, i) => { const a = P[i]; return [.16, -.16, .28, -.28, .42, -.42, .58, -.58, .75, -.75].map(s => {
+      const mx = (a.x + b.x) / 2 + (b.y - a.y) * s, my = (a.y + b.y) / 2 - (b.x - a.x) * s, L = []; for (let j = 0; j <= 48; j++) { const u = j / 48, w = 1 - u; L.push([w * w * a.x + 2 * u * w * mx + u * u * b.x, w * w * a.y + 2 * u * w * my + u * u * b.y]); }
+      let c = Math.abs(s) * 40; P.forEach((q, j) => { if (j !== i && j !== i + 1) c += Math.max(0, 55 - Math.min(...L.map(p => Math.hypot(p[0] - q.x, p[1] - q.y)))) * 3; }); for (const p of L) if (!inside(...p, this.D.land)) c += 6; return { L, c }; }); });
+    const split = (A, B) => { const a = [A[38][0] - A[48][0], A[38][1] - A[48][1]], b = [B[10][0] - B[0][0], B[10][1] - B[0][1]], g = Math.acos(clamp((a[0] * b[0] + a[1] * b[1]) / Math.hypot(...a) / Math.hypot(...b), -1, 1)) * 57.3; return Math.max(0, 45 - g) * 2; };
+    const memo = new Map(), pair = (i, x, k, y) => { const key = ((i * 10 + x) * 1000) + k * 10 + y; let c = memo.get(key); if (c === undefined) { const A = all[i][x].L, B = all[k][y].L; c = k === i + 1 ? split(A, B) : 0; for (let m = 0; m < 48; m += 3) for (let n = 0; n < 48; n += 3) if (cross(A[m], A[m + 3], B[n], B[n + 3])) c += 150; memo.set(key, c); } return c; };
+    // 逐段试各种弯度，已超过当前最好的组合就不再往下试
+    let best = Infinity, win = []; const now = [], go = (i, c) => { if (c >= best) return; if (i === all.length) { best = c; win = [...now]; return; } for (const [d, x] of all[i].map((o, x) => [now.reduce((s, y, k) => s + pair(k, y, i, x), o.c), x]).sort((a, b) => a[0] - b[0])) { now[i] = x; go(i + 1, c + d); now.length = i; } };
+    go(0, 0); return win.map((x, i) => all[i][x].L);
+  }
+  paint(f) {
+    const R = this.route, n = this.legs.length, q = f * n, d = [], o = []; this.legs.forEach((L, i) => { const m = Math.round(clamp(q - i, 0, 1) * 48); if (m) (R.stages[i].opt ? o : d).push('M' + L.slice(0, m + 1).map(p => p.map(v => v.toFixed(2)).join(',')).join('L')); });
+    this.wayA.setAttribute('d', d.join('')); this.wayO.setAttribute('d', o.join('')); this.wayB.setAttribute('d', [...o, ...d].join('')); this.shown = q; this.dirty = true; this.wake();
+  }
+  /** 旗标与它旁边的一句话。旗标先占位，其他文字都要让开。 */
+  flagsAt(put, hard, show) {
+    const R = this.route, z = this.rem / 16, W = this.W, H = this.H; if (!R) return; const F = R.stages.map((s, i) => { const n = this.N.get(s.node); return { s, i, n, x: this.sx(n.x), y: this.sy(n.y), big: s.id === R.view || s.id === R.here }; });
+    while (this.flags.childNodes.length < F.length) this.flags.append(S('g', { class: 'flag', role: 'button', tabindex: 0 })); while (this.flags.childNodes.length > F.length) this.flags.lastChild.remove();
+    const [l, t, r, b] = this.open();
+    for (const f of F) {
+      const e = this.flags.childNodes[f.i], sig = [f.s.id, f.s.no, f.s.opt, f.big, f.s.id === R.here, f.s.id === R.view, R.done.has(f.s.id), R.part.get(f.s.id), this.sel === f.s.node, z].join(); f.R = (f.big ? 25 : 20) * z;
+      if (e.sig !== sig) {
+        e.sig = sig; e.dataset.key = 'f' + f.s.id; const p = R.part.get(f.s.id), q = R.done.has(f.s.id), C = 2 * Math.PI * (f.R + 5 * z); e.setAttribute('class', `flag${f.s.opt ? ' opt' : ''}${f.s.id === R.here ? ' here' : ''}${f.s.id === R.view ? ' view' : ''}${q ? ' done' : ''}`); e.setAttribute('aria-label', `第 ${f.s.no} 段 ${f.s.title}`);
+        e.replaceChildren(...[f.s.id === R.here && S('circle', { r: f.R + 7 * z, class: 'glow' }), S('circle', { r: f.R + 2 * z, cy: 2.5 * z, class: 'sh' }), S('circle', { r: f.R + 3 * z, class: 'rim' + (this.sel === f.s.node ? ' at' : '') }), S('circle', { r: f.R, class: 'disc', 'stroke-width': 3 * z }), Object.assign(S('text', { y: f.R * .36, 'font-size': f.R * 1.02, 'text-anchor': 'middle' }), { textContent: f.s.no }),
+          p > 0 && S('circle', { r: f.R + 5 * z, class: 'part', 'stroke-width': 4.5 * z, 'stroke-dasharray': `${C * p} ${C}`, transform: 'rotate(-90)' }), p > 0 && S('g', { transform: `translate(${f.R * .85},${-f.R * .85}) scale(${z})`, class: 'tick' }, S('circle', { r: 10 }), S('path', { d: 'M-4.5,.5L-1.5,3.8L4.8,-3.4' }))].filter(Boolean));
+      }
+      const on = f.x > l - 40 && f.x < r + 40 && f.y > t - 40 && f.y < b + 40 && f.i <= this.shown + .02; e.style.display = on ? '' : 'none'; if (on) { e.setAttribute('transform', `translate(${f.x.toFixed(1)},${f.y.toFixed(1)})`); const G = f.R + 8 * z; put.push([f.x - G, f.y - G, f.x + G, f.y + G]); f.on = true; }
+    }
+    for (const L of this.legs) for (let j = 4; j < 46; j += this.level === 1 ? 4 : 1) { const x = this.sx(L[j][0]), y = this.sy(L[j][1]); if (x > 0 && x < W && y > 0 && y < H) this.track.push([x - 5, y - 5, x + 5, y + 5]); }
+    // 旗标旁的话：当前段、正在查看的段，以及全景时的首尾说明
+    for (const f of F.filter(f => f.on).sort((a, c) => c.big - a.big)) {
+      const here = f.s.id === R.here, view = f.s.id === R.view, text = here ? R.hereTag : view ? f.s.title : this.level === 1 ? f.s.tag : null; if (!text) continue;
+      const c = here ? 'now' : view ? 'look' : f.s.opt ? 'side' : 'goal', key = 'g' + f.s.id; let L = this.labels.get(key); if (L && (L.o.text !== text || L.o.cls !== c)) { L.el.remove(); this.labels.delete(key); this.live.delete(key); this.ghost?.delete(L); L = null; } L ??= this.make(key, 'tag', { text, cls: c });
+      const [w, h] = [L.h[0], L.h[1]], g = f.R + 11 * z, T = [[g + w, 0], [0, -g - h], [-g - w, 0], [0, g + h], [g + w, -h - 8 * z], [g + w, h + 8 * z], [-g - w, -h - 8 * z], [-g - w, h + 8 * z]], old = L.spot != null && this.live.has(key) ? [L.spot] : [];
+      if (this.sel === f.s.node && this.level > 1) T.splice(0, 1, [0, -g - h]);
+      for (const i of [...old, 0, 1, 2, 3, 4, 5, 6, 7]) { const x = f.x + T[i][0], y = f.y + T[i][1], q = [x - w, y - h, x + w, y + h]; if (hard.some(m => hit(q, m)) || put.some(m => hit(q, m, 2))) continue; put.push(q); L.spot = i; show(L, x, y); break; }
+    }
+    // 当前段不在视野里：在边上指出方向
+    const f = F.find(f => f.s.id === R.here); if (f && this.level > 1 && (f.x < l || f.x > r || f.y < t || f.y > b)) {
+      const cx = (l + r) / 2, cy = (t + b) / 2, A = Math.atan2(f.y - cy, f.x - cx), arrow = '→↘↓↙←↖↑↗'[(Math.round(A / (Math.PI / 4)) + 8) % 8], text = `${arrow} 我在第 ${f.s.no} 段`, key = 'h' + f.s.id; let L = this.labels.get(key); if (L && L.o.text !== text) { L.el.remove(); this.labels.delete(key); this.live.delete(key); L = null; } L ??= this.make(key, 'tag', { text, cls: 'back' });
+      const [w, h] = L.h, m = 14 * z, k = Math.min(Math.abs((r - l - 2 * w - 2 * m) / 2 / (Math.cos(A) || 1e-9)), Math.abs((b - t - 2 * h - 2 * m) / 2 / (Math.sin(A) || 1e-9))), px = cx + Math.cos(A) * k, py = cy + Math.sin(A) * k;
+      for (let i = 0; i < 25; i++) { const s = (i % 2 ? -1 : 1) * Math.ceil(i / 2) * 30 * z; let ok = false; for (const [ux, uy] of [[1, 0], [0, 1]]) { const x = clamp(px + ux * s, l + w + m, r - w - m), y = clamp(py + uy * s, t + h + m, b - h - m), q = [x - w, y - h, x + w, y + h]; if (hard.some(m => hit(q, m)) || put.some(m => hit(q, m, 3))) continue; put.push(q); show(L, x, y); ok = true; break; } if (ok) break; }
+    }
+  }
+  /** 看见这一段的全部知识点。 */
+  goStage(id) { const s = this.route.stages.find(s => s.id === id), P = [...new Set([s.node, ...s.nodes])].map(i => this.N.get(i)), a = this.N.get(s.node), B = [Math.min(...P.map(p => p.x)), Math.min(...P.map(p => p.y)), Math.max(...P.map(p => p.x)), Math.max(...P.map(p => p.y))], v = this.fit([B[0] - 14, B[1] - 14, B[2] + 14, B[3] + 14], 60 * this.rem / 16, 2.3, 4.6); this.held = s.node; this.fly(v.k > 2.3 ? v : this.at(a.x, a.y, 2.6)); }
 
   // ---------------------------------------------------------------- 视图
   sx(x) { return (x - this.v.x) * this.v.k + this.W / 2; }
@@ -189,6 +249,8 @@ export class CourseMap {
     } else if (kind === 'topic') {
       const f = 18 * z, T = wrap(o.text, f, 600, 9.2 * f), W = Math.max(...T.map(t => width(t, f, 600))) + 22 * z, H = T.length * f * 1.28 + 12 * z;
       el.append(S('rect', { x: -W / 2, y: -H / 2 + 2, width: W, height: H, rx: 7 * z, class: 'sh' }), S('rect', { x: -W / 2, y: -H / 2, width: W, height: H, rx: 7 * z, class: 'pill' }), ...T.map((t, i) => text(t, 0, (i - (T.length - 1) / 2) * f * 1.28 + f * .36, f, 't'))); L.h = [W / 2 + 1, H / 2 + 1, W / 2 + 1, H / 2 + 2];
+    } else if (kind === 'tag') {
+      const f = (o.cls === 'side' ? 17 : 18.5) * z, W = width(o.text, f, 700) + 26 * z, H = 40 * z; el.append(S('rect', { x: -W / 2, y: -H / 2 + 2, width: W, height: H, rx: 8 * z, class: 'sh' }), S('rect', { x: -W / 2, y: -H / 2, width: W, height: H, rx: 8 * z, class: 'pill' }), text(o.text, 0, f * .36, f, 't')); L.h = [W / 2 + 1, H / 2 + 1, W / 2 + 1, H / 2 + 2];
     } else if (kind === 'sign') {
       const f = 18 * z, s = `${o.no}  ${o.text}`, W = width(s, f, 600) + 8 * z; el.append(text(s, 0, f * .36, f, 't halo')); L.h = [W / 2, f * .7, W / 2, f * .7];
     } else if (kind === 'exit') {
@@ -200,6 +262,7 @@ export class CourseMap {
       if (big) el.append(S('rect', { x: 0, y: -H / 2 + 2, width: W, height: H, rx: 7 * z, class: 'sh' }), S('rect', { x: 0, y: -H / 2, width: W, height: H, rx: 7 * z, class: 'pill' }));
       for (const [i, t] of T.entries()) { const e = text(t, big ? 13 * z : 0, (i - (T.length - 1) / 2) * f * 1.24 + f * .36, f, 't' + (big ? '' : ' halo'), 'start'); L.lines.push(e); el.append(e); }
     }
+    if (/^[cs]\d/.test(key) && this.on_ && !this.on_.has(+key.slice(1))) el.classList.add('skip');
     this.lab.append(el); this.labels.set(key, L); return L;
   }
   label(key, kind, o) { return this.labels.get(key) || this.make(key, kind, o); }
@@ -216,8 +279,9 @@ export class CourseMap {
     const kin = new Map(); this.links = [];
     if (lv === 3 && n0) for (const e of this.near.get(n0.id)) { const o = e.from === n0.id ? e.to : e.from; (kin.get(o) || kin.set(o, []).get(o)).push(e); }
 
+    this.track = []; this.flagsAt(put, hard, show); const flag = this.route?.stages.find(s => s.node === this.sel);
     // 选中的知识点：各级都在，是放大缩小时的锚点
-    if (n0) { const x = this.sx(n0.x), y = this.sy(n0.y); if (x > -20 && x < W + 20 && y > -20 && y < H + 20) { const R = 15 * z; put.push([x - R, y - R, x + R, y + R]); if (lv > 1) this.pointAt(n0, 'sel', put, hard, [], show, true); } }
+    if (n0) { const x = this.sx(n0.x), y = this.sy(n0.y); if (x > -20 && x < W + 20 && y > -20 && y < H + 20) { const R = 15 * z; if (!flag) put.push([x - R, y - R, x + R, y + R]); if (lv > 1) this.pointAt(n0, 'sel', put, hard, [], show, true); } }
 
     if (lv === 1) for (const c of [...this.D.chapters].sort((a, b) => b.n - a.n)) badge(this.label('c' + c.id, 'chap', { text: c.title, no: c.id, n: c.n, cls: 'h-' + HUE[c.id], say: `第 ${c.id} 章 ${c.title}，${c.n} 个知识点` }), this.sx(c.at[0]), this.sy(c.at[1]), NUDGE);
     if (lv === 2) for (const t of this.D.topics) if (t.ch === this.focus) { const L = this.label('t' + t.id, 'topic', { text: t.title, cls: 'h-' + HUE[t.ch], say: `主题 ${t.title}，${t.n} 个知识点` }), p = this.spot(t, L.h[0] * .7, L.h[1] + 8); if (p) badge(L, this.sx(p[0]), this.sy(p[1]), NUDGE); }
@@ -225,7 +289,7 @@ export class CourseMap {
     if (lv === 3) {
       for (const n of this.D.nodes) { if (n.ch !== this.focus && !kin.has(n.id)) continue; const x = this.sx(n.x), y = this.sy(n.y), R = this.r * (n.core ? 1 : .72) + 1; if (x > -300 && x < W + 300 && y > -60 && y < H + 60) dots.push([x - R, y - R, x + R, y + R, n]); }
       if (n0) this.curves(n0, kin, hard, put, show);
-      const T = dots.map(d => d[4]).filter(n => n !== n0), rank = n => (kin.has(n.id) ? 0 : n.core ? 10 : 20) - (this.live.has('p' + n.id) ? 4 : 0);
+      const T = dots.map(d => d[4]).filter(n => n !== n0), way = this.on_way = new Set(this.route?.stages.find(s => s.id === this.route.view)?.nodes), rank = n => (kin.has(n.id) ? 0 : way.has(n.id) ? 5 : n.core ? 10 : 20) - (this.live.has('p' + n.id) ? 4 : 0);
       T.sort((a, b) => rank(a) - rank(b));
       for (const n of T) this.pointAt(n, kin.has(n.id) ? 'kin' : n.core ? 'core' : 'norm', put, hard, dots, show);
     }
@@ -242,13 +306,13 @@ export class CourseMap {
     const key = 'p' + n.id, x = this.sx(n.x), y = this.sy(n.y), z = this.rem / 16; let L = this.labels.get(key);
     if (L && L.o.cls !== cls) { L.el.remove(); this.labels.delete(key); this.live.delete(key); this.ghost?.delete(L); L = null; }
     L ??= this.make(key, 'pt', { text: n.name, cls });
-    const w = L.w, h = L.hh, g = cls === 'sel' ? 24 * z : this.r * (n.core ? 1 : .72) + 6 * z, P = { r: [x + g, y - h / 2], b: [x - w / 2, y + g - 1], l: [x - g - w, y - h / 2], t: [x - w / 2, y - g - h + 1] };
+    const w = L.w, h = L.hh, g = this.route?.stages.some(s => s.node === n.id) ? 37 * z : cls === 'sel' ? 24 * z : this.on_way?.has(n.id) ? this.r + 9 * z : this.r * (n.core ? 1 : .72) + 6 * z, P = { r: [x + g, y - h / 2], b: [x - w / 2, y + g - 1], l: [x - g - w, y - h / 2], t: [x - w / 2, y - g - h + 1] };
     if (cls === 'sel') { delete P.b; delete P.t; }
     let best = null;
     for (const s of [...(L.side && this.live.has(key) ? [L.side] : []), 'r', 'b', 'l', 't']) {
       if (!P[s]) continue; const [a, b] = P[s], q = [a, b, a + w, b + h];
       if (hard.some(m => hit(q, m)) || put.some(m => hit(q, m, 3 * z))) continue;
-      const c = dots.reduce((v, d) => v + (d[4] !== n && hit(q, d) ? 1 : 0), 0) + (this.wires || []).reduce((v, d) => v + (hit(q, d) ? .5 : 0), 0); if (!best || c < best[0] - (s === L.side ? 0 : .01)) best = [c, s, q]; if (!c) break;
+      const c = dots.reduce((v, d) => v + (d[4] !== n && hit(q, d) ? 1 : 0), 0) + [...(this.wires || []), ...(this.track || [])].reduce((v, d) => v + (hit(q, d) ? .5 : 0), 0); if (!best || c < best[0] - (s === L.side ? 0 : .01)) best = [c, s, q]; if (!c) break;
     }
     if (!best && must) best = [0, 'r', [P.r[0], P.r[1], P.r[0] + w, P.r[1] + h]];
     if (!best || best[0] > 1.6 && cls !== 'kin' && !must) return;
@@ -292,8 +356,9 @@ export class CourseMap {
     const A = this.links; while (this.rel.childNodes.length > A.length) this.rel.lastChild.remove(); while (this.rel.childNodes.length < A.length) this.rel.append(S('g', {}, S('path', { class: 'case' }), S('path'), S('path', { class: 'chev' })));
     A.forEach((a, i) => { const [p, q, c] = this.rel.childNodes[i].childNodes; p.setAttribute('d', a.d); q.setAttribute('d', a.d); q.setAttribute('class', 'r-' + a.e.type); this.rel.childNodes[i].setAttribute('class', this.strong && this.strong !== a.e.id ? 'dim' : ''); this.rel.childNodes[i].setAttribute('data-id', a.e.id);
       if (a.e.type === 'prerequisite') { const u = Math.min(.6, a.end * .62), [x, y] = a.at(u), [X, Y] = a.at(u + .02), g = Math.atan2(Y - y, X - x) * 180 / Math.PI + (a.out ? 0 : 180); c.setAttribute('d', 'M-4,-6.5L4,0L-4,6.5'); c.setAttribute('transform', `translate(${x.toFixed(1)},${y.toFixed(1)}) rotate(${g.toFixed(1)}) scale(${this.rem / 16})`); c.style.display = ''; } else c.style.display = 'none'; });
-    const M = [], z = this.rem / 16; if (this.hover && this.hover !== this.sel) { const n = this.N.get(this.hover); M.push(['hov', n]); } if (n0) { if (this.level === 3) for (const id of this.kin?.keys() || []) M.push(['kn', this.N.get(id)]); M.push(['pin', n0]); }
-    this.mark.replaceChildren(...M.map(([c, n]) => S('g', { class: c + ' h-' + HUE[n.ch], transform: `translate(${this.sx(n.x).toFixed(1)},${this.sy(n.y).toFixed(1)}) scale(${z})` }, ...(c === 'pin' ? [S('circle', { r: 17, class: 'sh', cy: 2 }), S('circle', { r: 16, class: 'w' }), S('circle', { r: 11.5, class: 'c' })] : c === 'kn' ? [S('circle', { r: this.r / z + 1.5, class: 'o' })] : [S('circle', { r: this.r / z + 5, class: 'o' })]))));
+    const M = [], z = this.rem / 16; if (this.hover && this.hover !== this.sel) { const n = this.N.get(this.hover); M.push(['hov', n]); } if (n0) { if (this.level === 3) for (const id of this.kin?.keys() || []) M.push(['kn', this.N.get(id)]); if (!this.route?.stages.some(s => s.node === n0.id)) M.push(['pin', n0]); }
+    if (this.route && this.level > 1) { const s = this.route.stages.find(s => s.id === this.route.view); for (const i of s?.nodes || []) if (i !== s.node) M.unshift(['rn', this.N.get(i)]); }
+    this.mark.replaceChildren(...M.map(([c, n]) => S('g', { class: c + ' h-' + HUE[n.ch], transform: `translate(${this.sx(n.x).toFixed(1)},${this.sy(n.y).toFixed(1)}) scale(${z})` }, ...(c === 'pin' ? [S('circle', { r: 17, class: 'sh', cy: 2 }), S('circle', { r: 16, class: 'w' }), S('circle', { r: 11.5, class: 'c' })] : c === 'rn' ? [S('circle', { r: this.r / z + 5.5, class: 'o2' }), S('circle', { r: this.r / z + 5.5, class: 'o' })] : c === 'kn' ? [S('circle', { r: this.r / z + 1.5, class: 'o' })] : [S('circle', { r: this.r / z + 5, class: 'o' })]))));
   }
 
   // ---------------------------------------------------------------- 操作
@@ -313,7 +378,7 @@ export class CourseMap {
   select(id) { this.sel = this.held = id; this.wires = []; this.dirty = true; this.wake(); }
   act(key, x, y) {
     const t = key?.[0], id = key?.slice(1);
-    if (t === 'c' || t === 's') return this.on.chapter(+id); if (t === 't') return this.on.topic(id); if (t === 'p') return this.on.node(id); if (t === 'x') return this.on.jump(id);
+    if (t === 'c' || t === 's') return this.on.chapter(+id); if (t === 't') return this.on.topic(id); if (t === 'p') return this.on.node(id); if (t === 'x') return this.on.jump(id); if (t === 'f' || t === 'g') return this.on.flag(id); if (t === 'h') return this.on.back();
     const n = this.pick(x, y); if (n) return this.on.node(n.id);
     if (this.level === 1) { const c = this.chapterAt(x, y); if (c) this.on.chapter(c.id); } else this.on.blank();
   }
@@ -322,7 +387,7 @@ export class CourseMap {
     el.addEventListener('wheel', e => { e.preventDefault(); let w = e.deltaY * (e.deltaMode === 1 ? 33 : e.deltaMode === 2 ? 400 : 1); w = clamp(w, -160, 160); this.zoomAt(...xy(e), Math.exp(-w * (e.ctrlKey ? .01 : .0021))); }, { passive: false });
     el.addEventListener('pointerdown', e => {
       if (e.button) return; const p = xy(e); P.set(e.pointerId, p); el.focus({ preventScroll: true }); this.moved = !!(this.anim || this.vel); this.busy = !!this.anim; if (!this.anim) this.stop();
-      if (P.size === 2) { const [a, b] = [...P.values()]; pinch = Math.hypot(a[0] - b[0], a[1] - b[1]); d = null; } else d = { p, q: p, key: e.target.closest?.('.lb')?.dataset.key, hist: [[e.timeStamp, ...p]], on: false };
+      if (P.size === 2) { const [a, b] = [...P.values()]; pinch = Math.hypot(a[0] - b[0], a[1] - b[1]); d = null; } else d = { p, q: p, key: e.target.closest?.('.lb,.flag')?.dataset.key, hist: [[e.timeStamp, ...p]], on: false };
     });
     addEventListener('pointermove', e => {
       const p = xy(e);
@@ -330,7 +395,7 @@ export class CourseMap {
         P.set(e.pointerId, p);
         if (P.size === 2 && pinch) { const [a, b] = [...P.values()], n = Math.hypot(a[0] - b[0], a[1] - b[1]), x = (a[0] + b[0]) / 2, y = (a[1] + b[1]) / 2, k = clamp(this.v.k * n / pinch, this.min, KMAX), g = [this.gx(x), this.gy(y)]; pinch = n; this.held = null; this.interest = g; this.set({ k, x: g[0] - (x - this.W / 2) / k, y: g[1] - (y - this.H / 2) / k }); return; }
         if (d) { if (!d.on && Math.hypot(p[0] - d.p[0], p[1] - d.p[1]) > 4) { d.on = this.dragging = true; this.held = null; this.stop(); this.box.classList.add('drag'); this.setHover(null); } if (d.on) { this.set({ k: this.v.k, x: this.v.x - (p[0] - d.q[0]) / this.v.k, y: this.v.y - (p[1] - d.q[1]) / this.v.k }); d.q = p; d.hist.push([e.timeStamp, ...p]); while (d.hist.length > 2 && e.timeStamp - d.hist[0][0] > 90) d.hist.shift(); } }
-      } else if (e.target.closest?.('#map') && e.pointerType !== 'touch' && !this.moving) { const key = e.target.closest('.lb')?.dataset.key; this.mouse = p; this.setHover(key?.[0] === 'p' ? key.slice(1) : key ? null : this.pick(...p)?.id ?? null, key); this.on.bridge(key || this.hover ? null : this.bridgeAt(...p), p); const c = this.level === 1 && !key && this.chapterAt(...p); this.box.classList.toggle('can', !!(this.hover || key || c)); this.warm(this.level === 1 ? key ? +key.slice(1) : c?.id : null); } else if (!e.target.closest?.('#map')) this.setHover(null);
+      } else if (e.target.closest?.('#map') && e.pointerType !== 'touch' && !this.moving) { const key = e.target.closest('.lb,.flag')?.dataset.key; this.mouse = p; this.setHover(key?.[0] === 'p' ? key.slice(1) : key ? null : this.pick(...p)?.id ?? null, key); this.on.bridge(key || this.hover ? null : this.bridgeAt(...p), p); const c = this.level === 1 && !key && this.chapterAt(...p); this.box.classList.toggle('can', !!(this.hover || key || c)); this.warm(this.level === 1 ? key ? key[0] === 'c' ? +key.slice(1) : null : c?.id : null); } else if (!e.target.closest?.('#map')) this.setHover(null);
     });
     const up = e => {
       if (!P.delete(e.pointerId)) return; if (P.size) { pinch = null; const [q] = P.values(); d = { p: q, q, hist: [[e.timeStamp, ...q]], on: true }; return; }
@@ -339,11 +404,11 @@ export class CourseMap {
       if (this.busy) return; this.act(o.key, ...o.p);
     };
     addEventListener('pointerup', up); addEventListener('pointercancel', up);
-    el.addEventListener('dblclick', e => { e.preventDefault(); if (this.anim || e.target.closest('.lb') || this.level === 1) return; this.zoomAt(...xy(e), 1.9); });
+    el.addEventListener('dblclick', e => { e.preventDefault(); if (this.anim || e.target.closest('.lb,.flag') || this.level === 1) return; this.zoomAt(...xy(e), 1.9); });
     el.addEventListener('keydown', e => {
       const s = 110 / this.v.k, m = { ArrowLeft: [-s, 0], ArrowRight: [s, 0], ArrowUp: [0, -s], ArrowDown: [0, s] }[e.key];
       if (m) { const b = this.goal || this.v; this.fly({ k: b.k, x: b.x + m[0], y: b.y + m[1] }); } else if (e.key === '+' || e.key === '=') this.zoomBy(1.5); else if (e.key === '-') this.zoomBy(1 / 1.5); else if (e.key === '0') this.goHome();
-      else if ((e.key === 'Enter' || e.key === ' ') && e.target.closest('.lb')) this.act(e.target.closest('.lb').dataset.key); else return; e.preventDefault();
+      else if ((e.key === 'Enter' || e.key === ' ') && e.target.closest('.lb,.flag')) this.act(e.target.closest('.lb,.flag').dataset.key); else return; e.preventDefault();
     });
     new ResizeObserver(() => { const r = this.box.getBoundingClientRect(); if (r.width !== this.W || r.height !== this.H) this.resize(); }).observe(this.box);
   }

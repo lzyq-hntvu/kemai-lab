@@ -1,6 +1,7 @@
 // 课程地图验收。需要 Playwright 与正在运行的课脉：
 //   node tests/browser/accept.js func|labels|perf [地址] [输出目录]
 // func 检查功能，labels 检查文字重叠与遮挡，perf 测性能（请单独运行，避免互相抢占处理器）。
+// 设 ROUTE=1 时，labels 与 perf 在已载入学习路线的地图上测。学习记录由脚本模拟，不写入本机的 var/guide.db。
 const fs = require('fs'), path = require('path'), { chromium } = require('playwright');
 const [part = 'func', base = 'http://127.0.0.1:8765/guide/', out = 'var/m1'] = process.argv.slice(2);
 const geo = JSON.parse(fs.readFileSync(path.join(__dirname, '../../data/guide/geo.json'), 'utf8')), ID = Object.keys(geo.pt), by = n => ID.find(i => geo.pt[i].name === n);
@@ -11,7 +12,8 @@ const rest = async p => { await p.waitForTimeout(60); await p.waitForFunction(()
 const pos = (p, id) => p.evaluate(id => { const m = kemaiMap, n = m.N.get(id), r = m.box.getBoundingClientRect(); return [m.sx(n.x) + r.left, m.sy(n.y) + r.top]; }, id);
 const wheel = async (p, x, y, dy, n, gap = 45) => { await p.mouse.move(x, y); for (let i = 0; i < n; i++) { await p.mouse.wheel(0, dy); await p.waitForTimeout(gap); } };
 const wheelTo = async (p, id, lv) => { const [x, y] = await pos(p, id); await p.mouse.move(x, y); for (let i = 0; i < 40 && !(await p.evaluate(l => kemaiMap.level >= l && kemaiMap.v.k > (l === 3 ? 7 : 3), lv)); i++) { await p.mouse.wheel(0, -100); await p.waitForTimeout(45); } await rest(p); return [x, y]; };
-const open = async (b, [w, h], hash = '') => { const p = await b.newPage({ viewport: { width: w, height: h } }); p.errors = []; p.on('pageerror', e => p.errors.push(e.message)); p.on('console', m => m.type() === 'error' && p.errors.push(m.text())); await p.goto(base + hash); await p.waitForFunction(() => window.kemaiMap); await rest(p); return p; };
+const ROUTE = !!process.env.ROUTE, mock = async p => { const g = JSON.parse(fs.readFileSync(path.join(__dirname, '../../data/guide/current.json'), 'utf8')), s = { session_id: 't', no: 1, route: `${g.route}@${g.version}`, started_at: 1, events: [{ kind: 'route', task_id: null, at: 1, data: {} }, { kind: 'start', task_id: 'nearly-sorted', at: 2, data: {} }] }; await p.route('**/api/sessions', r => r.fulfill({ json: ROUTE ? [s] : [] })); };
+const open = async (b, [w, h], hash = '#/map') => { const p = await b.newPage({ viewport: { width: w, height: h } }); await mock(p); p.errors = []; p.on('pageerror', e => p.errors.push(e.message)); p.on('console', m => m.type() === 'error' && p.errors.push(m.text())); await p.goto(base + hash); await p.waitForFunction(() => window.kemaiMap); await rest(p); return p; };
 const names = p => p.evaluate(() => { const c = s => document.querySelectorAll(s + '.on').length; return { level: kemaiMap.level, k: +kemaiMap.v.k.toFixed(2), 章: c('.chap'), 主题: c('.lb.topic'), 路标: c('.sign'), 知识点: c('.pt'), 关系: +getComputedStyle(document.querySelector('.rel')).opacity ? kemaiMap.links.length : 0, 桥: +getComputedStyle(document.querySelector('.bridges path')).strokeOpacity }; });
 
 async function func(b) {
@@ -72,7 +74,7 @@ async function func(b) {
 
 async function labels(b) {
   // 用实际渲染的文字与牌子外框两两比较；文字框按字号取高，不计行距
-  const look = () => { const B = []; for (const e of document.querySelectorAll('.lb.on')) { const R = [...e.querySelectorAll('.pill')].map(x => x.getBoundingClientRect()); for (const t of e.querySelectorAll('text')) { const r = t.getBoundingClientRect(), f = +t.getAttribute('font-size'), c = (r.top + r.bottom) / 2; R.push({ left: r.left + 2, right: r.right - 2, top: c - f * .52, bottom: c + f * .52 }); } B.push([e.dataset.key, R]); } const H = (a, b) => a.left < b.right - .5 && a.right > b.left + .5 && a.top < b.bottom - .5 && a.bottom > b.top + .5, bad = []; for (let i = 0; i < B.length; i++) for (let j = i + 1; j < B.length; j++) if (B[i][1].some(a => B[j][1].some(c => H(a, c)))) bad.push([B[i][0], B[j][0]]); const W = [...document.querySelectorAll('[data-occlude]:not(.off):not([hidden])')].map(e => [e.id, e.getBoundingClientRect()]), hid = []; for (const [k, R] of B) for (const [n, w] of W) if (R.some(a => H(a, w))) hid.push([k, n]); return { n: B.length, bad, hid }; };
+  const look = () => { const B = []; for (const e of document.querySelectorAll('.lb.on, .flag')) { if (!e.getBoundingClientRect().width) continue; const R = [...e.querySelectorAll('.pill, .rim')].map(x => x.getBoundingClientRect()); for (const t of e.querySelectorAll('text')) { const r = t.getBoundingClientRect(), f = +t.getAttribute('font-size'), c = (r.top + r.bottom) / 2; R.push({ left: r.left + 2, right: r.right - 2, top: c - f * .52, bottom: c + f * .52 }); } B.push([e.dataset.key, R]); } const H = (a, b) => a.left < b.right - .5 && a.right > b.left + .5 && a.top < b.bottom - .5 && a.bottom > b.top + .5, bad = []; for (let i = 0; i < B.length; i++) for (let j = i + 1; j < B.length; j++) if (B[i][1].some(a => B[j][1].some(c => H(a, c)))) bad.push([B[i][0], B[j][0]]); const W = [...document.querySelectorAll('[data-occlude]:not(.off):not([hidden])')].map(e => [e.id, e.getBoundingClientRect()]), hid = []; for (const [k, R] of B) if (k[0] !== 'f') /* 旗标与圆点一样位置固定，拖动时可以被面板盖住 */ for (const [n, w] of W) if (R.some(a => H(a, w))) hid.push([k, n]); return { n: B.length, bad, hid }; };
   await Promise.all(SIZE.map(async s => {
     const p = await open(b, s), T = { 1: [0, 0, 0, 0], 2: [0, 0, 0, 0], 3: [0, 0, 0, 0] }, ex = [];
     const run = async lv => { await rest(p); const r = await p.evaluate(look); T[lv][0]++; T[lv][1] += r.n; T[lv][2] += r.bad.length; T[lv][3] += r.hid.length; if (r.bad.length || r.hid.length) ex.push([lv, p.url().split('#')[1], r.bad.slice(0, 3), r.hid.slice(0, 3)]); };
@@ -87,7 +89,7 @@ async function labels(b) {
 async function perf(b) {
   R.data.浏览器 = 'Chromium ' + b.version(); R.data.处理器核数 = require('os').cpus().length; R.data.显卡 = '无，软件绘制';
   for (const s of SIZE) {
-    const L = []; for (let i = 0; i < 5; i++) { const c = await b.newContext({ viewport: { width: s[0], height: s[1] } }), p = await c.newPage(); await p.goto(base); await p.waitForFunction(() => performance.getEntriesByName('map-ready').length); L.push(await p.evaluate(() => performance.getEntriesByName('map-ready')[0].startTime)); await c.close(); }
+    const L = []; for (let i = 0; i < 5; i++) { const c = await b.newContext({ viewport: { width: s[0], height: s[1] } }), p = await c.newPage(); await mock(p); await p.goto(base + '#/map'); await p.waitForFunction(() => performance.getEntriesByName('map-ready').length); L.push(await p.evaluate(() => performance.getEntriesByName('map-ready')[0].startTime)); await c.close(); }
     ok('MAP-10', `首次显示不超过 3 秒 ${s.join('×')}`, q(L, .5) <= 3000, { 中位毫秒: Math.round(q(L, .5)), 各次: L.map(Math.round) });
     const p = await open(b, s), watch = () => p.evaluate(() => { window.FT = []; let l; const f = t => { if (l) FT.push(t - l); l = t; window.FR = requestAnimationFrame(f); }; FR = requestAnimationFrame(f); }), stop = () => p.evaluate(() => { cancelAnimationFrame(FR); return FT; });
     for (const [n, sel] of [['', null], ['，已选中知识点并打开卡片', by('直接插入排序')]]) {
@@ -101,4 +103,4 @@ async function perf(b) {
   }
 }
 
-(async () => { fs.mkdirSync(out, { recursive: true }); const b = await chromium.launch(); try { await { func, labels, perf }[part](b); } finally { await b.close(); fs.writeFileSync(`${out}/${part}.json`, JSON.stringify(R, null, 1)); } const n = R.checks.filter(c => !c.pass).length; console.log(`${R.checks.length} 项，未通过 ${n} 项`); process.exit(n ? 1 : 0); })();
+(async () => { fs.mkdirSync(out, { recursive: true }); const b = await chromium.launch(); try { await { func, labels, perf }[part](b); } finally { await b.close(); fs.writeFileSync(`${out}/${part}${ROUTE ? '_route' : ''}.json`, JSON.stringify(R, null, 1)); } const n = R.checks.filter(c => !c.pass).length; console.log(`${R.checks.length} 项，未通过 ${n} 项`); process.exit(n ? 1 : 0); })();

@@ -1,0 +1,54 @@
+{
+ "baseline": "m2-1",
+ "note": "第二模块人工录入的初始标签，尚未经教师看过视频核对。M4 由教师发布的标签替换。",
+ "tags": [
+  {
+   "resource_id": "wz-ds/ep160",
+   "version": 1,
+   "nodes": [
+    {
+     "id": "k5eb5a4816d",
+     "role": "主要讲"
+    }
+   ],
+   "topics": [
+    "逐趟过程"
+   ],
+   "fit": [
+    "第一次弄懂原因"
+   ],
+   "evidence": [
+    {
+     "kind": "title",
+     "text": "按课程标题和教材 10.2.1 的内容设定"
+    }
+   ],
+   "level": "低",
+   "editor": "人工初始设定",
+   "checked": false,
+   "at": "2026-12-30"
+  },
+  {
+   "resource_id": "wz-ds/ep166",
+   "version": 1,
+   "nodes": [
+    {
+     "id": "k3d795ec20f",
+     "role": "主要讲"
+    }
+   ],
+   "topics": [],
+   "fit": [],
+   "evidence": [
+    {
+     "kind": "title",
+     "text": "按课程标题设定，只确定了讲哪个知识点"
+    }
+   ],
+   "level": "低",
+   "editor": "人工初始设定",
+   "checked": false,
+   "at": "2026-12-30"
+  }
+ ]
+}
