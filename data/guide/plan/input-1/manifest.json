@@ -1,0 +1,29 @@
+{
+ "prompt_version": "plan-1",
+ "files": {
+  "case.json": "9fd94077775c747a7ba5aad78bfafa05a8fcbfa9e23f29ce6308fe14e346a5b3",
+  "chapters.json": "5f007f8a950130190354c73d717f1f760da1debc1f2447633b9856f6d11ae551",
+  "catalogue.json": "e20c9c04b38de0e49d5256d41b8f3bf21818342a4ce768521ebd749b7491271b",
+  "resources.json": "81cdf6f7e196f7d48e5108ea508ae2856ed7530bc4ed4b29d67c91dadd65ab28",
+  "relations.json": "6bb493a90476f12f2a1a63a13b0bce5b801eba711f2041ca7e7d4e159af58f22"
+ },
+ "shared_input_sha256": "6b678100212e1d2b18d94dbe14f95b8033752482efb3f9069d56c6fbe2c17dd3",
+ "system_sha256": "91d9a9f71dcb601b50445240c52cb3ba39e0d3be2f7744da7bce01342d787132",
+ "prompt_sha256": {
+  "A": "42a8a3cb93a15fbcaf6706e49c2b775d4e7aa5cffaf777c1b23c10179bfbf54d",
+  "B": "76cb9249882e4c494f923d342ced557a41027eaacdcc8e53176eabe27728d8f1"
+ },
+ "chars": {
+  "A": 29991,
+  "B": 75054
+ },
+ "counts": {
+  "章": 12,
+  "知识点": 711,
+  "教材小节": 147,
+  "视频": 173,
+  "关系": 1733,
+  "间接先修": 80,
+  "经仲裁": 176
+ }
+}

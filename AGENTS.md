@@ -51,6 +51,7 @@ git diff --cached --stat
 - 中文文档与界面，措辞平实；代码注释只写“为什么”。
 - `kemai`、`study`、`atlas`、`guide` 只用标准库；`kgbuild` 额外需要 `pypdfium2`、`Pillow`。
 - 前端为原生 ES module，没有构建步骤。
+- **双方案规划**：`data/guide/plan/input-1/` 已冻结，不要改动；修改须用新版本号。不得替教师或负责人执行 `python -m guide.plan confirm`、`authorize`。方案 A 与 B 的共同部分必须逐字相同，示范路线不得进入提示词。
 - 提示词放在 `kgbuild/prompts/`，不写进代码。改动提示词会使缓存失效并产生调用。
 
 ## 每个阶段结束时

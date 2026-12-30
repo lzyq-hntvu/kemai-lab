@@ -75,14 +75,28 @@ def check_route(r, tasks, nodes):
     return bad
 
 
+def reviewed_dir():
+    return Path(os.environ.get("KEMAI_PLAN_DIR") or data.ROOT / "var/guide/plan") / "routes"
+
+
+def chosen(d):
+    """研究页中为学生端选定的审阅版路线；没有选定时为 None。"""
+    f = reviewed_dir().parent / "selected.json"
+    try:
+        return read(f) if Path(d) == DIR and f.is_file() else None
+    except (OSError, ValueError):
+        return None
+
+
 def choose(d, tasks, nodes):
     """选定的路线有误时，依次退回：运行中上一次可用的、同一路线的更早版本。返回 (路线, 问题)。"""
-    cur = read(d / "current.json")
-    want = os.environ.get("KEMAI_ROUTE") or f"{cur['route']}@{cur['version']}"
+    cur, mine = read(d / "current.json"), chosen(d)
+    want = os.environ.get("KEMAI_ROUTE") or (f"{mine['route']}@{mine['version']}" if mine else f"{cur['route']}@{cur['version']}")
     rid, ver = want.rsplit("@", 1)
+    home = reviewed_dir() if mine and not os.environ.get("KEMAI_ROUTE") else d / "routes"
 
     def get(v):
-        f = d / "routes" / f"{rid}-v{v}.json"
+        f = home / f"{rid}-v{v}.json"
         try:
             r = read(f)
             return r, check_route(r, tasks, nodes) or ([] if (r["route_id"], str(r["version"])) == (rid, str(v)) else ["编号或版本与文件名不一致"])
@@ -98,7 +112,7 @@ def choose(d, tasks, nodes):
     old = GOOD.get(str(d))
     if old:
         return old, bad
-    have = sorted((int(m[1]) for f in (d / "routes").glob("*.json") if (m := re.fullmatch(re.escape(rid) + r"-v(\d+)", f.stem))), reverse=True)
+    have = sorted((int(m[1]) for f in home.glob("*.json") if (m := re.fullmatch(re.escape(rid) + r"-v(\d+)", f.stem))), reverse=True)
     for v in have:
         if not ver.isdigit() or v < int(ver):
             r, b = get(v)

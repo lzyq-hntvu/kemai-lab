@@ -1,0 +1,3557 @@
+[
+ {
+  "id": "kf14ec95f66",
+  "name": "计算机解决问题的一般步骤",
+  "chapter": "1"
+ },
+ {
+  "id": "k5d848908d0",
+  "name": "数据结构（学科）",
+  "chapter": "1"
+ },
+ {
+  "id": "k5440f7424f",
+  "name": "数据",
+  "chapter": "1"
+ },
+ {
+  "id": "k0c97548294",
+  "name": "数据元素",
+  "chapter": "1"
+ },
+ {
+  "id": "k2a4fd51915",
+  "name": "数据项",
+  "chapter": "1"
+ },
+ {
+  "id": "k78eebab264",
+  "name": "数据对象",
+  "chapter": "1"
+ },
+ {
+  "id": "k3c48d8ed41",
+  "name": "数据结构",
+  "chapter": "1"
+ },
+ {
+  "id": "k937c5f3903",
+  "name": "线性结构",
+  "chapter": "1"
+ },
+ {
+  "id": "k9e18b31aa9",
+  "name": "树形结构",
+  "chapter": "1"
+ },
+ {
+  "id": "kb777145b32",
+  "name": "集合结构",
+  "chapter": "1"
+ },
+ {
+  "id": "kd5eced46ab",
+  "name": "图状结构",
+  "chapter": "1"
+ },
+ {
+  "id": "kf6f88cffa6",
+  "name": "数据结构的二元组形式定义",
+  "chapter": "1"
+ },
+ {
+  "id": "k69e0293b5b",
+  "name": "数据的逻辑结构",
+  "chapter": "1"
+ },
+ {
+  "id": "k2e78ce5a06",
+  "name": "结点（数据元素的位串表示）",
+  "chapter": "1"
+ },
+ {
+  "id": "k3c26720c91",
+  "name": "数据的存储结构",
+  "chapter": "1"
+ },
+ {
+  "id": "kd34878e915",
+  "name": "数据域",
+  "chapter": "1"
+ },
+ {
+  "id": "k47adeef7d9",
+  "name": "链式存储结构",
+  "chapter": "1"
+ },
+ {
+  "id": "kbe00e4f738",
+  "name": "顺序存储结构",
+  "chapter": "1"
+ },
+ {
+  "id": "k3f501c9d1a",
+  "name": "虚拟存储结构",
+  "chapter": "1"
+ },
+ {
+  "id": "kdf49776bfd",
+  "name": "数据类型",
+  "chapter": "1"
+ },
+ {
+  "id": "k19074e9abd",
+  "name": "原子类型",
+  "chapter": "1"
+ },
+ {
+  "id": "kad363b999e",
+  "name": "结构类型",
+  "chapter": "1"
+ },
+ {
+  "id": "k8f006e5ba1",
+  "name": "抽象数据类型",
+  "chapter": "1"
+ },
+ {
+  "id": "k03503d8d34",
+  "name": "固定聚合类型",
+  "chapter": "1"
+ },
+ {
+  "id": "kc5a9ea6f6e",
+  "name": "可变聚合类型",
+  "chapter": "1"
+ },
+ {
+  "id": "k836be6d9d9",
+  "name": "抽象数据类型的三元组表示与定义格式",
+  "chapter": "1"
+ },
+ {
+  "id": "kd2a0db623e",
+  "name": "基本操作的定义格式",
+  "chapter": "1"
+ },
+ {
+  "id": "k6ea4be92c5",
+  "name": "多形数据类型",
+  "chapter": "1"
+ },
+ {
+  "id": "k7ccdbbd7db",
+  "name": "抽象数据类型的表示与实现",
+  "chapter": "1"
+ },
+ {
+  "id": "k664dd89b38",
+  "name": "类C语言",
+  "chapter": "1"
+ },
+ {
+  "id": "kda4353d618",
+  "name": "类C语言的引用参数",
+  "chapter": "1"
+ },
+ {
+  "id": "kcb3fbddace",
+  "name": "三元组Triplet的动态顺序存储实现",
+  "chapter": "1"
+ },
+ {
+  "id": "k07798f219a",
+  "name": "算法的五个重要特性",
+  "chapter": "1"
+ },
+ {
+  "id": "kaf84cfb6c1",
+  "name": "算法",
+  "chapter": "1"
+ },
+ {
+  "id": "k183b3db76c",
+  "name": "算法设计的要求",
+  "chapter": "1"
+ },
+ {
+  "id": "kcd4673be5f",
+  "name": "算法的正确性",
+  "chapter": "1"
+ },
+ {
+  "id": "k680707bff5",
+  "name": "算法的可读性",
+  "chapter": "1"
+ },
+ {
+  "id": "k488705cc6b",
+  "name": "算法的健壮性",
+  "chapter": "1"
+ },
+ {
+  "id": "kbbca5deb2d",
+  "name": "算法的效率与低存储量需求",
+  "chapter": "1"
+ },
+ {
+  "id": "k817b363f99",
+  "name": "算法效率的事后统计方法",
+  "chapter": "1"
+ },
+ {
+  "id": "k0b2632f7ad",
+  "name": "算法效率的事前分析估算方法",
+  "chapter": "1"
+ },
+ {
+  "id": "k554f28d815",
+  "name": "问题规模",
+  "chapter": "1"
+ },
+ {
+  "id": "k5b97f10e3f",
+  "name": "时间度量中的基本操作",
+  "chapter": "1"
+ },
+ {
+  "id": "kdfa96ccdcc",
+  "name": "N×N矩阵相乘算法",
+  "chapter": "1"
+ },
+ {
+  "id": "k9d486d64e6",
+  "name": "时间复杂度",
+  "chapter": "1"
+ },
+ {
+  "id": "k2380e667d0",
+  "name": "语句频度",
+  "chapter": "1"
+ },
+ {
+  "id": "kdc3b5f5272",
+  "name": "常见的时间复杂度量级",
+  "chapter": "1"
+ },
+ {
+  "id": "kf1a5d995f7",
+  "name": "大O记号",
+  "chapter": "1"
+ },
+ {
+  "id": "k2621ac6409",
+  "name": "最坏情况下的时间复杂度",
+  "chapter": "1"
+ },
+ {
+  "id": "kdf2102bde9",
+  "name": "平均时间复杂度",
+  "chapter": "1"
+ },
+ {
+  "id": "k205f1104af",
+  "name": "空间复杂度",
+  "chapter": "1"
+ },
+ {
+  "id": "k6a0b25222a",
+  "name": "原地工作",
+  "chapter": "1"
+ },
+ {
+  "id": "k17b92a399a",
+  "name": "线性表",
+  "chapter": "2"
+ },
+ {
+  "id": "k2c0025e2ba",
+  "name": "文件（含大量记录的线性表）",
+  "chapter": "2"
+ },
+ {
+  "id": "k9fad24e2c3",
+  "name": "记录",
+  "chapter": "2"
+ },
+ {
+  "id": "k2525c8eeb3",
+  "name": "线性表的直接前驱与直接后继",
+  "chapter": "2"
+ },
+ {
+  "id": "k6ab42b8e71",
+  "name": "线性表的长度与空表",
+  "chapter": "2"
+ },
+ {
+  "id": "kceef6d5ace",
+  "name": "数据元素在线性表中的位序",
+  "chapter": "2"
+ },
+ {
+  "id": "ka9e5aff776",
+  "name": "线性表的抽象数据类型",
+  "chapter": "2"
+ },
+ {
+  "id": "k419936c04e",
+  "name": "用无序线性表求集合的并（union）",
+  "chapter": "2"
+ },
+ {
+  "id": "kd5aad94e4e",
+  "name": "有序线性表的归并",
+  "chapter": "2"
+ },
+ {
+  "id": "k457253efda",
+  "name": "线性表的顺序存储结构",
+  "chapter": "2"
+ },
+ {
+  "id": "kfd5acec947",
+  "name": "顺序表的元素地址计算公式",
+  "chapter": "2"
+ },
+ {
+  "id": "ka3f1c5228c",
+  "name": "顺序表的随机存取特性",
+  "chapter": "2"
+ },
+ {
+  "id": "kbe69dc7c30",
+  "name": "顺序表的动态分配存储表示（SqList）",
+  "chapter": "2"
+ },
+ {
+  "id": "k2f40f2236f",
+  "name": "顺序表的初始化",
+  "chapter": "2"
+ },
+ {
+  "id": "ka8d98d8938",
+  "name": "顺序表的插入",
+  "chapter": "2"
+ },
+ {
+  "id": "kca5b351652",
+  "name": "顺序表的删除",
+  "chapter": "2"
+ },
+ {
+  "id": "k3b5180b633",
+  "name": "顺序表插入与删除的平均移动次数",
+  "chapter": "2"
+ },
+ {
+  "id": "k8d568fe469",
+  "name": "顺序表的按值查找",
+  "chapter": "2"
+ },
+ {
+  "id": "k62f3012aa8",
+  "name": "有序顺序表的合并",
+  "chapter": "2"
+ },
+ {
+  "id": "kd751c3b9c0",
+  "name": "用有序顺序表求集合的并",
+  "chapter": "2"
+ },
+ {
+  "id": "k2686c965e4",
+  "name": "线性表的链式存储结构",
+  "chapter": "2"
+ },
+ {
+  "id": "k961d7b62a0",
+  "name": "链表的结点",
+  "chapter": "2"
+ },
+ {
+  "id": "k5616d9d58a",
+  "name": "单链表",
+  "chapter": "2"
+ },
+ {
+  "id": "kc2ec044017",
+  "name": "链表的头指针",
+  "chapter": "2"
+ },
+ {
+  "id": "k97452cba1b",
+  "name": "链表的头结点",
+  "chapter": "2"
+ },
+ {
+  "id": "k3d9a0668a3",
+  "name": "单链表的按位序查找",
+  "chapter": "2"
+ },
+ {
+  "id": "ka6c9f11b8c",
+  "name": "单链表的插入",
+  "chapter": "2"
+ },
+ {
+  "id": "kfd1794dc6b",
+  "name": "单链表的删除",
+  "chapter": "2"
+ },
+ {
+  "id": "k9428fb5a3a",
+  "name": "链表结点的动态分配与释放（malloc与free）",
+  "chapter": "2"
+ },
+ {
+  "id": "kff197eb25f",
+  "name": "逆位序建立单链表（头插法）",
+  "chapter": "2"
+ },
+ {
+  "id": "ke5b0e500ee",
+  "name": "有序单链表的归并",
+  "chapter": "2"
+ },
+ {
+  "id": "k57751e7d3a",
+  "name": "静态链表",
+  "chapter": "2"
+ },
+ {
+  "id": "k85965ae4ef",
+  "name": "静态链表的游标",
+  "chapter": "2"
+ },
+ {
+  "id": "kba0dd95fbf",
+  "name": "静态链表的按值查找",
+  "chapter": "2"
+ },
+ {
+  "id": "kd105b76fe1",
+  "name": "静态链表的备用链表",
+  "chapter": "2"
+ },
+ {
+  "id": "kdf83e1e2ba",
+  "name": "静态链表的插入与删除",
+  "chapter": "2"
+ },
+ {
+  "id": "k11efd8bf15",
+  "name": "用静态链表求集合运算(A-B)∪(B-A)",
+  "chapter": "2"
+ },
+ {
+  "id": "k6fcbf4142e",
+  "name": "静态链表的结点分配与回收",
+  "chapter": "2"
+ },
+ {
+  "id": "k9918c7f93e",
+  "name": "循环链表",
+  "chapter": "2"
+ },
+ {
+  "id": "kaa97fd4f2f",
+  "name": "仅设尾指针的循环链表",
+  "chapter": "2"
+ },
+ {
+  "id": "ka0dfc9694a",
+  "name": "双向链表",
+  "chapter": "2"
+ },
+ {
+  "id": "k9a347c62b2",
+  "name": "双向循环链表",
+  "chapter": "2"
+ },
+ {
+  "id": "k68badfadd5",
+  "name": "双向链表的插入算法",
+  "chapter": "2"
+ },
+ {
+  "id": "kaece00539a",
+  "name": "双向链表的删除算法",
+  "chapter": "2"
+ },
+ {
+  "id": "k8867ea344c",
+  "name": "含头尾指针和表长的线性链表类型",
+  "chapter": "2"
+ },
+ {
+  "id": "k60e772d52a",
+  "name": "一元多项式的全系数线性表表示",
+  "chapter": "2"
+ },
+ {
+  "id": "k5873bbec1c",
+  "name": "一元多项式的系数-指数对线性表表示",
+  "chapter": "2"
+ },
+ {
+  "id": "kf8d904c93c",
+  "name": "一元多项式抽象数据类型",
+  "chapter": "2"
+ },
+ {
+  "id": "kb6f2f7dd7e",
+  "name": "一元多项式相加算法",
+  "chapter": "2"
+ },
+ {
+  "id": "k784f0062f5",
+  "name": "有序链表",
+  "chapter": "2"
+ },
+ {
+  "id": "k0a41ea79f0",
+  "name": "一元多项式的链式存储表示",
+  "chapter": "2"
+ },
+ {
+  "id": "kc0bc2fb821",
+  "name": "一元多项式链表的创建算法",
+  "chapter": "2"
+ },
+ {
+  "id": "k09de5d1da7",
+  "name": "一元多项式相乘算法",
+  "chapter": "2"
+ },
+ {
+  "id": "k55c532af83",
+  "name": "栈顶与栈底",
+  "chapter": "3"
+ },
+ {
+  "id": "k903a5fdfcc",
+  "name": "栈",
+  "chapter": "3"
+ },
+ {
+  "id": "ka43e402335",
+  "name": "栈的后进先出特性",
+  "chapter": "3"
+ },
+ {
+  "id": "k924032f99e",
+  "name": "栈的抽象数据类型",
+  "chapter": "3"
+ },
+ {
+  "id": "kbfe2820e7f",
+  "name": "顺序栈的动态扩容策略",
+  "chapter": "3"
+ },
+ {
+  "id": "kc42efed120",
+  "name": "顺序栈",
+  "chapter": "3"
+ },
+ {
+  "id": "k8f9f763d50",
+  "name": "顺序栈的初始化算法",
+  "chapter": "3"
+ },
+ {
+  "id": "kcb8c2d6013",
+  "name": "栈顶指针与栈底指针",
+  "chapter": "3"
+ },
+ {
+  "id": "k108f0b70f6",
+  "name": "顺序栈的出栈算法",
+  "chapter": "3"
+ },
+ {
+  "id": "kce0483c8ff",
+  "name": "顺序栈的取栈顶元素算法",
+  "chapter": "3"
+ },
+ {
+  "id": "kcd4077c66e",
+  "name": "顺序栈的入栈算法",
+  "chapter": "3"
+ },
+ {
+  "id": "ke9c04833ed",
+  "name": "链栈",
+  "chapter": "3"
+ },
+ {
+  "id": "kba4bb6bdee",
+  "name": "利用栈的数制转换",
+  "chapter": "3"
+ },
+ {
+  "id": "kc73b53a1ca",
+  "name": "利用栈的括号匹配检验",
+  "chapter": "3"
+ },
+ {
+  "id": "k365b168ae1",
+  "name": "利用栈的行编辑程序",
+  "chapter": "3"
+ },
+ {
+  "id": "kadd40359ef",
+  "name": "迷宫求解问题",
+  "chapter": "3"
+ },
+ {
+  "id": "kc893808119",
+  "name": "穷举求解法（试探与沿原路退回）",
+  "chapter": "3"
+ },
+ {
+  "id": "k4dad2ecdc4",
+  "name": "用栈求迷宫路径的算法",
+  "chapter": "3"
+ },
+ {
+  "id": "k5fb0b06c38",
+  "name": "表达式求值问题",
+  "chapter": "3"
+ },
+ {
+  "id": "kd18d8ff1d6",
+  "name": "算符优先法",
+  "chapter": "3"
+ },
+ {
+  "id": "kbe32468450",
+  "name": "表达式的单词构成（操作数、运算符与界限符）",
+  "chapter": "3"
+ },
+ {
+  "id": "kc89edde542",
+  "name": "算符间的优先关系",
+  "chapter": "3"
+ },
+ {
+  "id": "k0ba38944ad",
+  "name": "递归函数",
+  "chapter": "3"
+ },
+ {
+  "id": "kabef94e041",
+  "name": "Hanoi 塔问题",
+  "chapter": "3"
+ },
+ {
+  "id": "k9efd780c1d",
+  "name": "Hanoi 塔问题的递归算法",
+  "chapter": "3"
+ },
+ {
+  "id": "keb2c38ac40",
+  "name": "函数嵌套调用的运行栈",
+  "chapter": "3"
+ },
+ {
+  "id": "k0d7c6b2def",
+  "name": "递归工作栈",
+  "chapter": "3"
+ },
+ {
+  "id": "k5bf645cc72",
+  "name": "递归的工作记录",
+  "chapter": "3"
+ },
+ {
+  "id": "k60afb03f89",
+  "name": "递归运行的层次",
+  "chapter": "3"
+ },
+ {
+  "id": "k7714698809",
+  "name": "递归的活动记录与当前环境指针",
+  "chapter": "3"
+ },
+ {
+  "id": "ke842a0ad32",
+  "name": "队列",
+  "chapter": "3"
+ },
+ {
+  "id": "kca23248121",
+  "name": "队列的抽象数据类型",
+  "chapter": "3"
+ },
+ {
+  "id": "k0a68ace002",
+  "name": "双端队列",
+  "chapter": "3"
+ },
+ {
+  "id": "k394c224fbc",
+  "name": "输入受限的双端队列",
+  "chapter": "3"
+ },
+ {
+  "id": "k78996ced99",
+  "name": "输出受限的双端队列",
+  "chapter": "3"
+ },
+ {
+  "id": "k9f0a93af24",
+  "name": "链队列",
+  "chapter": "3"
+ },
+ {
+  "id": "kc230868c23",
+  "name": "链队列的销毁算法",
+  "chapter": "3"
+ },
+ {
+  "id": "kd0f23a21f2",
+  "name": "链队列的入队算法",
+  "chapter": "3"
+ },
+ {
+  "id": "kd920e0512f",
+  "name": "链队列的出队算法",
+  "chapter": "3"
+ },
+ {
+  "id": "kef42c20eb6",
+  "name": "顺序队列",
+  "chapter": "3"
+ },
+ {
+  "id": "k65a5d4e097",
+  "name": "循环队列队空与队满的判别",
+  "chapter": "3"
+ },
+ {
+  "id": "k956e71dbfb",
+  "name": "顺序队列的假溢出",
+  "chapter": "3"
+ },
+ {
+  "id": "k9e029c0731",
+  "name": "循环队列",
+  "chapter": "3"
+ },
+ {
+  "id": "k6da86f4737",
+  "name": "循环队列的出队算法",
+  "chapter": "3"
+ },
+ {
+  "id": "k7d50f9b2b9",
+  "name": "循环队列的长度计算",
+  "chapter": "3"
+ },
+ {
+  "id": "k86569aadad",
+  "name": "循环队列的入队算法",
+  "chapter": "3"
+ },
+ {
+  "id": "kcea9432003",
+  "name": "银行业务模拟",
+  "chapter": "3"
+ },
+ {
+  "id": "kd974551826",
+  "name": "离散事件模拟中的事件",
+  "chapter": "3"
+ },
+ {
+  "id": "kf595f1db32",
+  "name": "离散事件模拟",
+  "chapter": "3"
+ },
+ {
+  "id": "kfccb444f42",
+  "name": "离散事件模拟的事件表",
+  "chapter": "3"
+ },
+ {
+  "id": "k65baf74c02",
+  "name": "银行业务模拟的客户到达事件处理",
+  "chapter": "3"
+ },
+ {
+  "id": "kf82cb06f50",
+  "name": "银行业务模拟的客户离开事件处理",
+  "chapter": "3"
+ },
+ {
+  "id": "k8d7fbe39d4",
+  "name": "串",
+  "chapter": "4"
+ },
+ {
+  "id": "kadb2922913",
+  "name": "空串",
+  "chapter": "4"
+ },
+ {
+  "id": "kbca4c44b18",
+  "name": "子串与主串",
+  "chapter": "4"
+ },
+ {
+  "id": "k66df31bed3",
+  "name": "串相等",
+  "chapter": "4"
+ },
+ {
+  "id": "k2a994cebba",
+  "name": "空格串",
+  "chapter": "4"
+ },
+ {
+  "id": "k404b84a778",
+  "name": "串的抽象数据类型",
+  "chapter": "4"
+ },
+ {
+  "id": "k61ff373a1b",
+  "name": "串类型的最小操作子集",
+  "chapter": "4"
+ },
+ {
+  "id": "k4dba0e64e6",
+  "name": "基于串基本操作的定位函数 Index 算法",
+  "chapter": "4"
+ },
+ {
+  "id": "k4ac96b8f1d",
+  "name": "串的定长顺序存储表示",
+  "chapter": "4"
+ },
+ {
+  "id": "k42760a15d6",
+  "name": "定长顺序串的截断",
+  "chapter": "4"
+ },
+ {
+  "id": "k3741c616dc",
+  "name": "定长顺序串的联接算法",
+  "chapter": "4"
+ },
+ {
+  "id": "k27b0fdc922",
+  "name": "定长顺序串的求子串算法",
+  "chapter": "4"
+ },
+ {
+  "id": "k85f01f7268",
+  "name": "串的堆分配存储表示",
+  "chapter": "4"
+ },
+ {
+  "id": "k81d79e52e8",
+  "name": "堆分配串的插入算法",
+  "chapter": "4"
+ },
+ {
+  "id": "kbb185c7bbe",
+  "name": "堆分配串的赋值算法",
+  "chapter": "4"
+ },
+ {
+  "id": "kc8204fe2f8",
+  "name": "堆分配串的比较算法",
+  "chapter": "4"
+ },
+ {
+  "id": "k1c3e96635a",
+  "name": "堆分配串的联接算法",
+  "chapter": "4"
+ },
+ {
+  "id": "k268b6c099e",
+  "name": "堆分配串的求子串算法",
+  "chapter": "4"
+ },
+ {
+  "id": "k0261a1f4c1",
+  "name": "串的块链存储表示",
+  "chapter": "4"
+ },
+ {
+  "id": "k8b70f4d111",
+  "name": "串值的存储密度",
+  "chapter": "4"
+ },
+ {
+  "id": "k2db6087424",
+  "name": "串的模式匹配",
+  "chapter": "4"
+ },
+ {
+  "id": "k708e894bb4",
+  "name": "朴素模式匹配算法",
+  "chapter": "4"
+ },
+ {
+  "id": "k1c88c28cf3",
+  "name": "KMP算法",
+  "chapter": "4"
+ },
+ {
+  "id": "k60ba1ef88d",
+  "name": "KMP算法失配时的模式滑动原理",
+  "chapter": "4"
+ },
+ {
+  "id": "kfb126eb29a",
+  "name": "模式串的next函数",
+  "chapter": "4"
+ },
+ {
+  "id": "kc896755d8c",
+  "name": "求next函数值的递推算法",
+  "chapter": "4"
+ },
+ {
+  "id": "k553c76a055",
+  "name": "模式串的next函数修正值（nextval）",
+  "chapter": "4"
+ },
+ {
+  "id": "k65d1c37c27",
+  "name": "文本编辑",
+  "chapter": "4"
+ },
+ {
+  "id": "kce9e40c92d",
+  "name": "文本串",
+  "chapter": "4"
+ },
+ {
+  "id": "k6dcdb7534f",
+  "name": "文本编辑的行表",
+  "chapter": "4"
+ },
+ {
+  "id": "kcedea046b9",
+  "name": "文本编辑的页表",
+  "chapter": "4"
+ },
+ {
+  "id": "k6b27452f55",
+  "name": "文本编辑中行的插入与删除处理",
+  "chapter": "4"
+ },
+ {
+  "id": "k6bea1eeaeb",
+  "name": "书名关键词索引表",
+  "chapter": "4"
+ },
+ {
+  "id": "ka3ae99c2b0",
+  "name": "建立书名关键词索引",
+  "chapter": "4"
+ },
+ {
+  "id": "k703ffcc828",
+  "name": "书名关键词提取",
+  "chapter": "4"
+ },
+ {
+  "id": "k76f17bf97f",
+  "name": "关键词提取的常用词表",
+  "chapter": "4"
+ },
+ {
+  "id": "k1e674ebdbb",
+  "name": "书名关键词词表",
+  "chapter": "4"
+ },
+ {
+  "id": "keb623564ae",
+  "name": "关键词索引表的插入算法",
+  "chapter": "4"
+ },
+ {
+  "id": "k08d79c4193",
+  "name": "关键词在索引表中的定位算法",
+  "chapter": "4"
+ },
+ {
+  "id": "k5c52685f5b",
+  "name": "数组（抽象数据类型）",
+  "chapter": "5"
+ },
+ {
+  "id": "kc57a4bdef9",
+  "name": "多维数组的线性表嵌套观点",
+  "chapter": "5"
+ },
+ {
+  "id": "k8162a9440c",
+  "name": "以行序为主序的存储方式",
+  "chapter": "5"
+ },
+ {
+  "id": "ka8e4473cfa",
+  "name": "数组的顺序存储表示",
+  "chapter": "5"
+ },
+ {
+  "id": "kb34b583865",
+  "name": "以列序为主序的存储方式",
+  "chapter": "5"
+ },
+ {
+  "id": "k3d50e0dbfa",
+  "name": "二维数组元素的地址计算公式",
+  "chapter": "5"
+ },
+ {
+  "id": "k64bb798323",
+  "name": "n维数组的映像函数",
+  "chapter": "5"
+ },
+ {
+  "id": "k2a57ac9278",
+  "name": "随机存储结构",
+  "chapter": "5"
+ },
+ {
+  "id": "k00667e718f",
+  "name": "数组的初始化算法",
+  "chapter": "5"
+ },
+ {
+  "id": "kd55ef93547",
+  "name": "数组元素的定位与存取算法",
+  "chapter": "5"
+ },
+ {
+  "id": "k527fa51673",
+  "name": "矩阵的压缩存储",
+  "chapter": "5"
+ },
+ {
+  "id": "k535a693325",
+  "name": "特殊矩阵",
+  "chapter": "5"
+ },
+ {
+  "id": "kc009b3d05f",
+  "name": "对称矩阵",
+  "chapter": "5"
+ },
+ {
+  "id": "k86708458e4",
+  "name": "对称矩阵的压缩存储",
+  "chapter": "5"
+ },
+ {
+  "id": "ka5938a9a56",
+  "name": "三角矩阵",
+  "chapter": "5"
+ },
+ {
+  "id": "ka725853e80",
+  "name": "三角矩阵的压缩存储",
+  "chapter": "5"
+ },
+ {
+  "id": "k2296decc4f",
+  "name": "对角矩阵",
+  "chapter": "5"
+ },
+ {
+  "id": "k5f4f169b9f",
+  "name": "稀疏矩阵",
+  "chapter": "5"
+ },
+ {
+  "id": "ke981bc37f7",
+  "name": "矩阵的稀疏因子",
+  "chapter": "5"
+ },
+ {
+  "id": "k7ae8b19268",
+  "name": "稀疏矩阵的抽象数据类型",
+  "chapter": "5"
+ },
+ {
+  "id": "k3261fc20d3",
+  "name": "稀疏矩阵的三元组表",
+  "chapter": "5"
+ },
+ {
+  "id": "kfa40f7f4b3",
+  "name": "三元组顺序表",
+  "chapter": "5"
+ },
+ {
+  "id": "kca8b600b42",
+  "name": "稀疏矩阵的转置",
+  "chapter": "5"
+ },
+ {
+  "id": "k17c7d7d146",
+  "name": "按列序扫描的稀疏矩阵转置算法",
+  "chapter": "5"
+ },
+ {
+  "id": "k9ca2076d6a",
+  "name": "稀疏矩阵的快速转置算法",
+  "chapter": "5"
+ },
+ {
+  "id": "k7ddf3cff31",
+  "name": "行逻辑链接的顺序表",
+  "chapter": "5"
+ },
+ {
+  "id": "kf4d2622114",
+  "name": "基于行逻辑链接顺序表的稀疏矩阵相乘算法",
+  "chapter": "5"
+ },
+ {
+  "id": "k969da8a4bd",
+  "name": "稀疏矩阵的十字链表",
+  "chapter": "5"
+ },
+ {
+  "id": "k9bf12d87a2",
+  "name": "十字链表的建立算法",
+  "chapter": "5"
+ },
+ {
+  "id": "keca6af326c",
+  "name": "基于十字链表的稀疏矩阵相加算法",
+  "chapter": "5"
+ },
+ {
+  "id": "k53a9a85364",
+  "name": "广义表",
+  "chapter": "5"
+ },
+ {
+  "id": "k5a2f366557",
+  "name": "广义表的抽象数据类型",
+  "chapter": "5"
+ },
+ {
+  "id": "k79cfae1b15",
+  "name": "广义表的长度",
+  "chapter": "5"
+ },
+ {
+  "id": "k4717ac53eb",
+  "name": "广义表的原子",
+  "chapter": "5"
+ },
+ {
+  "id": "k4a7a985059",
+  "name": "广义表的表尾",
+  "chapter": "5"
+ },
+ {
+  "id": "k773149a534",
+  "name": "广义表的表头",
+  "chapter": "5"
+ },
+ {
+  "id": "kea978cb2da",
+  "name": "广义表的子表",
+  "chapter": "5"
+ },
+ {
+  "id": "k57beaeedad",
+  "name": "递归的广义表",
+  "chapter": "5"
+ },
+ {
+  "id": "kd24874b1ad",
+  "name": "非空广义表的表头表尾性质",
+  "chapter": "5"
+ },
+ {
+  "id": "kad2dc38af6",
+  "name": "广义表的链式存储结构",
+  "chapter": "5"
+ },
+ {
+  "id": "k3c34730f22",
+  "name": "广义表存储中的原子结点",
+  "chapter": "5"
+ },
+ {
+  "id": "k98d13b57e3",
+  "name": "广义表存储中的表结点",
+  "chapter": "5"
+ },
+ {
+  "id": "kb1ae9dbfd9",
+  "name": "广义表的头尾链表存储表示",
+  "chapter": "5"
+ },
+ {
+  "id": "k6ce401593c",
+  "name": "广义表的扩展线性链表存储表示",
+  "chapter": "5"
+ },
+ {
+  "id": "k197b4d40e2",
+  "name": "m元多项式的主变元逐层分解",
+  "chapter": "5"
+ },
+ {
+  "id": "kb6912fc881",
+  "name": "m元多项式的广义表表示",
+  "chapter": "5"
+ },
+ {
+  "id": "kba27e6e4e2",
+  "name": "m元多项式的广义表存储结构",
+  "chapter": "5"
+ },
+ {
+  "id": "k7d249b6d8f",
+  "name": "问题求解的递归定义",
+  "chapter": "5"
+ },
+ {
+  "id": "k7ba776b8c8",
+  "name": "递归定义的基本项",
+  "chapter": "5"
+ },
+ {
+  "id": "k80d16e3cfa",
+  "name": "基于分治法的递归算法设计",
+  "chapter": "5"
+ },
+ {
+  "id": "kb77aaafc45",
+  "name": "递归定义的归纳项",
+  "chapter": "5"
+ },
+ {
+  "id": "kedac38c3e6",
+  "name": "广义表的深度",
+  "chapter": "5"
+ },
+ {
+  "id": "k58da529e8c",
+  "name": "求广义表深度的递归算法",
+  "chapter": "5"
+ },
+ {
+  "id": "kfee99af8cc",
+  "name": "复制广义表的递归算法",
+  "chapter": "5"
+ },
+ {
+  "id": "k351beb7d16",
+  "name": "广义表的表头表尾分解法",
+  "chapter": "5"
+ },
+ {
+  "id": "kf851f1d0a7",
+  "name": "广义表的并列子表分解法",
+  "chapter": "5"
+ },
+ {
+  "id": "kbcd5111ad8",
+  "name": "广义表书写串的表头串分离算法",
+  "chapter": "5"
+ },
+ {
+  "id": "k601955717e",
+  "name": "建立广义表存储结构的递归算法",
+  "chapter": "5"
+ },
+ {
+  "id": "kdab2e380ee",
+  "name": "子树",
+  "chapter": "6"
+ },
+ {
+  "id": "k7bca7b7bb1",
+  "name": "树的抽象数据类型",
+  "chapter": "6"
+ },
+ {
+  "id": "kb7d1518251",
+  "name": "树的嵌套集合、广义表与凹入表示法",
+  "chapter": "6"
+ },
+ {
+  "id": "k27d399c2d3",
+  "name": "叶子结点",
+  "chapter": "6"
+ },
+ {
+  "id": "k4cdc9080c1",
+  "name": "孩子结点与双亲结点",
+  "chapter": "6"
+ },
+ {
+  "id": "k8bdeb4d18b",
+  "name": "树的度",
+  "chapter": "6"
+ },
+ {
+  "id": "kba8d8f7542",
+  "name": "结点的度",
+  "chapter": "6"
+ },
+ {
+  "id": "kc508ce6059",
+  "name": "结点",
+  "chapter": "6"
+ },
+ {
+  "id": "ke0c3fc4159",
+  "name": "祖先结点与子孙结点",
+  "chapter": "6"
+ },
+ {
+  "id": "kedf3d656ce",
+  "name": "兄弟结点",
+  "chapter": "6"
+ },
+ {
+  "id": "kfbcb2085a8",
+  "name": "分支结点",
+  "chapter": "6"
+ },
+ {
+  "id": "k52825b16d3",
+  "name": "树的深度",
+  "chapter": "6"
+ },
+ {
+  "id": "kbdec67961e",
+  "name": "结点的层次",
+  "chapter": "6"
+ },
+ {
+  "id": "ke111c45812",
+  "name": "堂兄弟结点",
+  "chapter": "6"
+ },
+ {
+  "id": "k2b5c24e0a0",
+  "name": "有序树与无序树",
+  "chapter": "6"
+ },
+ {
+  "id": "k3bfbf21e2f",
+  "name": "森林",
+  "chapter": "6"
+ },
+ {
+  "id": "ke37a40dfa9",
+  "name": "二叉树",
+  "chapter": "6"
+ },
+ {
+  "id": "k66a3847ce5",
+  "name": "二叉树的抽象数据类型",
+  "chapter": "6"
+ },
+ {
+  "id": "kfc6b296e8f",
+  "name": "二叉树的五种基本形态",
+  "chapter": "6"
+ },
+ {
+  "id": "k2aa8a71f6a",
+  "name": "二叉树第 i 层的最大结点数（性质1）",
+  "chapter": "6"
+ },
+ {
+  "id": "k1f04efc000",
+  "name": "深度为 k 的二叉树的最大结点数（性质2）",
+  "chapter": "6"
+ },
+ {
+  "id": "k7a5b4cd951",
+  "name": "二叉树终端结点数与度为 2 结点数的关系（性质3）",
+  "chapter": "6"
+ },
+ {
+  "id": "k54c61e028c",
+  "name": "满二叉树",
+  "chapter": "6"
+ },
+ {
+  "id": "k3410424c4c",
+  "name": "完全二叉树",
+  "chapter": "6"
+ },
+ {
+  "id": "k9a3821b5a3",
+  "name": "完全二叉树的深度公式（性质4）",
+  "chapter": "6"
+ },
+ {
+  "id": "ka2988f972d",
+  "name": "完全二叉树结点编号与双亲、孩子的关系（性质5）",
+  "chapter": "6"
+ },
+ {
+  "id": "k8214305e28",
+  "name": "二叉树的顺序存储结构",
+  "chapter": "6"
+ },
+ {
+  "id": "k44b5162094",
+  "name": "三叉链表",
+  "chapter": "6"
+ },
+ {
+  "id": "k4508f7151a",
+  "name": "二叉链表的空链域数",
+  "chapter": "6"
+ },
+ {
+  "id": "k95c4ef0bfe",
+  "name": "二叉链表",
+  "chapter": "6"
+ },
+ {
+  "id": "kb105f2685d",
+  "name": "二叉树的链式存储结构",
+  "chapter": "6"
+ },
+ {
+  "id": "k427d691bd1",
+  "name": "二叉树的遍历",
+  "chapter": "6"
+ },
+ {
+  "id": "k1fdfbf05ed",
+  "name": "二叉树的先序遍历",
+  "chapter": "6"
+ },
+ {
+  "id": "k9a60c601c3",
+  "name": "二叉树的中序遍历",
+  "chapter": "6"
+ },
+ {
+  "id": "k7c695103d0",
+  "name": "二叉树的后序遍历",
+  "chapter": "6"
+ },
+ {
+  "id": "k7e40b04c0b",
+  "name": "二叉树遍历的递归算法",
+  "chapter": "6"
+ },
+ {
+  "id": "k73ac573185",
+  "name": "表达式的二叉树表示",
+  "chapter": "6"
+ },
+ {
+  "id": "k8b2cb9b17a",
+  "name": "二叉树中序遍历的非递归算法",
+  "chapter": "6"
+ },
+ {
+  "id": "kcc5c7b33f5",
+  "name": "按先序序列建立二叉链表的算法",
+  "chapter": "6"
+ },
+ {
+  "id": "k9a5908857d",
+  "name": "二叉树的层次遍历",
+  "chapter": "6"
+ },
+ {
+  "id": "k7f580e953a",
+  "name": "二叉树的遍历序列",
+  "chapter": "6"
+ },
+ {
+  "id": "ka7bc9acbbb",
+  "name": "线索链表",
+  "chapter": "6"
+ },
+ {
+  "id": "kb1e53994ba",
+  "name": "线索二叉树（二叉树的遍历与线索化）",
+  "chapter": "6"
+ },
+ {
+  "id": "kc8c00faea9",
+  "name": "二叉树的线索化",
+  "chapter": "6"
+ },
+ {
+  "id": "kff2cedb927",
+  "name": "线索（二叉树）",
+  "chapter": "6"
+ },
+ {
+  "id": "k04629f2546",
+  "name": "中序线索二叉树的遍历算法",
+  "chapter": "6"
+ },
+ {
+  "id": "k734d0fb7d7",
+  "name": "在中序线索二叉树中查找结点的前驱和后继",
+  "chapter": "6"
+ },
+ {
+  "id": "k9123d96e38",
+  "name": "在后序线索二叉树中查找结点的后继",
+  "chapter": "6"
+ },
+ {
+  "id": "kf331763acb",
+  "name": "双向线索链表",
+  "chapter": "6"
+ },
+ {
+  "id": "k4a664a4de3",
+  "name": "二叉树的中序线索化算法",
+  "chapter": "6"
+ },
+ {
+  "id": "k2df1247772",
+  "name": "树的存储结构",
+  "chapter": "6"
+ },
+ {
+  "id": "k24012cf529",
+  "name": "树的双亲表示法",
+  "chapter": "6"
+ },
+ {
+  "id": "kbc4901f2fc",
+  "name": "树的孩子表示法",
+  "chapter": "6"
+ },
+ {
+  "id": "k5b4a71d9ef",
+  "name": "树的孩子兄弟表示法",
+  "chapter": "6"
+ },
+ {
+  "id": "k978ad0dd54",
+  "name": "树和森林与二叉树的对应关系",
+  "chapter": "6"
+ },
+ {
+  "id": "k9078379365",
+  "name": "森林转换成二叉树",
+  "chapter": "6"
+ },
+ {
+  "id": "k112eeda8c1",
+  "name": "二叉树转换成森林",
+  "chapter": "6"
+ },
+ {
+  "id": "k02d60be791",
+  "name": "树的后根遍历",
+  "chapter": "6"
+ },
+ {
+  "id": "k03ccc30807",
+  "name": "树的先根遍历",
+  "chapter": "6"
+ },
+ {
+  "id": "kdaab3654fc",
+  "name": "森林的先序遍历",
+  "chapter": "6"
+ },
+ {
+  "id": "k1cafed45d7",
+  "name": "森林的中序遍历",
+  "chapter": "6"
+ },
+ {
+  "id": "k29483fbac8",
+  "name": "森林遍历与对应二叉树遍历的一致性",
+  "chapter": "6"
+ },
+ {
+  "id": "kd29a332f70",
+  "name": "等价关系",
+  "chapter": "6"
+ },
+ {
+  "id": "kbbb87d1998",
+  "name": "等价类",
+  "chapter": "6"
+ },
+ {
+  "id": "k750605ae87",
+  "name": "等价关系确定集合惟一划分的性质",
+  "chapter": "6"
+ },
+ {
+  "id": "k1e05e47946",
+  "name": "等价问题",
+  "chapter": "6"
+ },
+ {
+  "id": "kde562cb867",
+  "name": "划分等价类的算法",
+  "chapter": "6"
+ },
+ {
+  "id": "k2106d95228",
+  "name": "抽象数据类型 MFSet",
+  "chapter": "6"
+ },
+ {
+  "id": "k1b2f018cee",
+  "name": "MFSet 的简单归并算法 merge_mfset",
+  "chapter": "6"
+ },
+ {
+  "id": "k75593b79e7",
+  "name": "MFSet 的森林表示",
+  "chapter": "6"
+ },
+ {
+  "id": "kda60f17c8f",
+  "name": "MFSet 的查找算法 find_mfset",
+  "chapter": "6"
+ },
+ {
+  "id": "kba31d03e0e",
+  "name": "按成员数归并的算法 mix_mfset",
+  "chapter": "6"
+ },
+ {
+  "id": "k08caf65341",
+  "name": "按成员数归并所得集合树的深度上界",
+  "chapter": "6"
+ },
+ {
+  "id": "k7e5c32fa77",
+  "name": "带路径压缩的查找算法 fix_mfset",
+  "chapter": "6"
+ },
+ {
+  "id": "k8c532bbae4",
+  "name": "树中结点间的路径长度",
+  "chapter": "6"
+ },
+ {
+  "id": "kc8917fb573",
+  "name": "树的路径长度",
+  "chapter": "6"
+ },
+ {
+  "id": "k6c99c7cb37",
+  "name": "树的带权路径长度",
+  "chapter": "6"
+ },
+ {
+  "id": "k8b5b3a7421",
+  "name": "赫夫曼树",
+  "chapter": "6"
+ },
+ {
+  "id": "k7be09abfd6",
+  "name": "基于赫夫曼树的最佳判定问题",
+  "chapter": "6"
+ },
+ {
+  "id": "k0e89801551",
+  "name": "赫夫曼算法",
+  "chapter": "6"
+ },
+ {
+  "id": "k2a5b63d76a",
+  "name": "前缀编码",
+  "chapter": "6"
+ },
+ {
+  "id": "k6a5be361d6",
+  "name": "利用二叉树设计二进制前缀编码",
+  "chapter": "6"
+ },
+ {
+  "id": "kbc3f2c0922",
+  "name": "赫夫曼编码",
+  "chapter": "6"
+ },
+ {
+  "id": "k4b5b37ffd9",
+  "name": "赫夫曼树的存储结构",
+  "chapter": "6"
+ },
+ {
+  "id": "kd3b3de100f",
+  "name": "赫夫曼树的结点总数性质",
+  "chapter": "6"
+ },
+ {
+  "id": "kdd8fd55146",
+  "name": "从叶子到根逆向求赫夫曼编码的算法",
+  "chapter": "6"
+ },
+ {
+  "id": "kad87c618bb",
+  "name": "从根出发无栈非递归遍历求赫夫曼编码的算法",
+  "chapter": "6"
+ },
+ {
+  "id": "kd0b1d0590f",
+  "name": "赫夫曼译码",
+  "chapter": "6"
+ },
+ {
+  "id": "k30c02446a8",
+  "name": "回溯法",
+  "chapter": "6"
+ },
+ {
+  "id": "k625ad033aa",
+  "name": "回溯求解的状态树",
+  "chapter": "6"
+ },
+ {
+  "id": "k3bdf3ad8be",
+  "name": "求集合的幂集问题",
+  "chapter": "6"
+ },
+ {
+  "id": "kb256e586b0",
+  "name": "求幂集的回溯算法",
+  "chapter": "6"
+ },
+ {
+  "id": "k623f9d20bc",
+  "name": "回溯法中的剪枝",
+  "chapter": "6"
+ },
+ {
+  "id": "k00358facf3",
+  "name": "n皇后问题",
+  "chapter": "6"
+ },
+ {
+  "id": "ka0afdfb281",
+  "name": "求n皇后合法布局的回溯算法",
+  "chapter": "6"
+ },
+ {
+  "id": "k39a3f30fc5",
+  "name": "二叉树的相似",
+  "chapter": "6"
+ },
+ {
+  "id": "k01086d3365",
+  "name": "二叉树的等价",
+  "chapter": "6"
+ },
+ {
+  "id": "k98c215b5cc",
+  "name": "二叉树的计数问题",
+  "chapter": "6"
+ },
+ {
+  "id": "k0222bb7f1a",
+  "name": "二叉树计数的递推公式",
+  "chapter": "6"
+ },
+ {
+  "id": "kc491924797",
+  "name": "用生成函数求解二叉树计数递推式",
+  "chapter": "6"
+ },
+ {
+  "id": "k58101441cc",
+  "name": "n个结点的二叉树数目公式",
+  "chapter": "6"
+ },
+ {
+  "id": "k3f2fcf11e7",
+  "name": "由前序和中序序列构造二叉树",
+  "chapter": "6"
+ },
+ {
+  "id": "k4868e02d56",
+  "name": "前序和中序序列惟一确定二叉树",
+  "chapter": "6"
+ },
+ {
+  "id": "k3d53f41c33",
+  "name": "二叉树形态与进出栈排列的对应关系",
+  "chapter": "6"
+ },
+ {
+  "id": "kcd6327f01a",
+  "name": "n个结点的有序树的计数结论",
+  "chapter": "6"
+ },
+ {
+  "id": "k1e92bb8a07",
+  "name": "图的抽象数据类型",
+  "chapter": "7"
+ },
+ {
+  "id": "k259d658573",
+  "name": "无向图的边",
+  "chapter": "7"
+ },
+ {
+  "id": "k36e742fb0d",
+  "name": "图的顶点",
+  "chapter": "7"
+ },
+ {
+  "id": "k7a5c5ee959",
+  "name": "有向图的弧",
+  "chapter": "7"
+ },
+ {
+  "id": "kaebcb32f7e",
+  "name": "无向图",
+  "chapter": "7"
+ },
+ {
+  "id": "kb1076ea2a0",
+  "name": "有向图",
+  "chapter": "7"
+ },
+ {
+  "id": "k23e958c047",
+  "name": "稀疏图与稠密图",
+  "chapter": "7"
+ },
+ {
+  "id": "k9104e755dd",
+  "name": "有向完全图",
+  "chapter": "7"
+ },
+ {
+  "id": "kaa7728d23c",
+  "name": "完全图",
+  "chapter": "7"
+ },
+ {
+  "id": "k2e6e4128f7",
+  "name": "边或弧的权",
+  "chapter": "7"
+ },
+ {
+  "id": "kecc6e00146",
+  "name": "网",
+  "chapter": "7"
+ },
+ {
+  "id": "k3f5a78ae36",
+  "name": "子图",
+  "chapter": "7"
+ },
+ {
+  "id": "k05e6631437",
+  "name": "顶点的度",
+  "chapter": "7"
+ },
+ {
+  "id": "k606aea7479",
+  "name": "图的邻接点",
+  "chapter": "7"
+ },
+ {
+  "id": "k87739fd96d",
+  "name": "顶点的入度与出度",
+  "chapter": "7"
+ },
+ {
+  "id": "kbf82c9a0ba",
+  "name": "图的顶点度数与边数的关系",
+  "chapter": "7"
+ },
+ {
+  "id": "k6720fac829",
+  "name": "简单路径",
+  "chapter": "7"
+ },
+ {
+  "id": "k73780b9eb5",
+  "name": "图的路径",
+  "chapter": "7"
+ },
+ {
+  "id": "kb704f20add",
+  "name": "简单回路",
+  "chapter": "7"
+ },
+ {
+  "id": "kfe69b7e5a2",
+  "name": "图的回路",
+  "chapter": "7"
+ },
+ {
+  "id": "k0fac9fae62",
+  "name": "连通图",
+  "chapter": "7"
+ },
+ {
+  "id": "kaacb82fb4b",
+  "name": "连通分量",
+  "chapter": "7"
+ },
+ {
+  "id": "k4b3082c1e7",
+  "name": "强连通分量",
+  "chapter": "7"
+ },
+ {
+  "id": "kb053ea7fcf",
+  "name": "强连通图",
+  "chapter": "7"
+ },
+ {
+  "id": "ka01547f92c",
+  "name": "连通图的生成树",
+  "chapter": "7"
+ },
+ {
+  "id": "k47cb7e5c67",
+  "name": "有向树",
+  "chapter": "7"
+ },
+ {
+  "id": "k88806ef3d5",
+  "name": "有向图的生成森林",
+  "chapter": "7"
+ },
+ {
+  "id": "k624bebaf28",
+  "name": "图中顶点与邻接点的位置",
+  "chapter": "7"
+ },
+ {
+  "id": "kd20b99c549",
+  "name": "图的存储结构",
+  "chapter": "7"
+ },
+ {
+  "id": "ke301cee2db",
+  "name": "图的多重链表",
+  "chapter": "7"
+ },
+ {
+  "id": "kc80ccd8432",
+  "name": "图的邻接矩阵",
+  "chapter": "7"
+ },
+ {
+  "id": "k1ac31912d0",
+  "name": "由邻接矩阵求顶点的度",
+  "chapter": "7"
+ },
+ {
+  "id": "kccdbd430a0",
+  "name": "网的邻接矩阵",
+  "chapter": "7"
+ },
+ {
+  "id": "k4734775da2",
+  "name": "用邻接矩阵构造无向网的算法",
+  "chapter": "7"
+ },
+ {
+  "id": "k008d568cd0",
+  "name": "在邻接矩阵上查找邻接点",
+  "chapter": "7"
+ },
+ {
+  "id": "ke0c8f222bd",
+  "name": "图的邻接表",
+  "chapter": "7"
+ },
+ {
+  "id": "k0bf461bc81",
+  "name": "有向图的逆邻接表",
+  "chapter": "7"
+ },
+ {
+  "id": "k372a89c78d",
+  "name": "由邻接表求顶点的度",
+  "chapter": "7"
+ },
+ {
+  "id": "kf4ab3f78bc",
+  "name": "有向图的十字链表",
+  "chapter": "7"
+ },
+ {
+  "id": "k94ac835945",
+  "name": "建立有向图十字链表的算法",
+  "chapter": "7"
+ },
+ {
+  "id": "ka1b28c8498",
+  "name": "无向图的邻接多重表",
+  "chapter": "7"
+ },
+ {
+  "id": "k37ff7d241c",
+  "name": "图的遍历",
+  "chapter": "7"
+ },
+ {
+  "id": "k5801325d16",
+  "name": "图遍历的访问标志数组",
+  "chapter": "7"
+ },
+ {
+  "id": "k85e0b3a91f",
+  "name": "图的深度优先搜索",
+  "chapter": "7"
+ },
+ {
+  "id": "k1cd6366e91",
+  "name": "图的广度优先搜索",
+  "chapter": "7"
+ },
+ {
+  "id": "k9c9c0094bf",
+  "name": "利用遍历求无向图的连通分量",
+  "chapter": "7"
+ },
+ {
+  "id": "k8f507b7cb4",
+  "name": "由遍历得到的连通图生成树",
+  "chapter": "7"
+ },
+ {
+  "id": "kd28d895e31",
+  "name": "深度优先生成树",
+  "chapter": "7"
+ },
+ {
+  "id": "kfee03e39f8",
+  "name": "广度优先生成树",
+  "chapter": "7"
+ },
+ {
+  "id": "k610d3ac15a",
+  "name": "非连通图的生成森林",
+  "chapter": "7"
+ },
+ {
+  "id": "kd851beb11f",
+  "name": "深度优先生成森林的构造算法",
+  "chapter": "7"
+ },
+ {
+  "id": "kb959db3eb7",
+  "name": "利用深度优先搜索求有向图的强连通分量",
+  "chapter": "7"
+ },
+ {
+  "id": "ka3993daa35",
+  "name": "反向图深度优先生成森林与强连通分量的对应定理",
+  "chapter": "7"
+ },
+ {
+  "id": "k45036ea6a7",
+  "name": "最小生成树",
+  "chapter": "7"
+ },
+ {
+  "id": "ka338c0e3f8",
+  "name": "最小生成树的MST性质",
+  "chapter": "7"
+ },
+ {
+  "id": "k57df052255",
+  "name": "普里姆算法",
+  "chapter": "7"
+ },
+ {
+  "id": "k67c0d562b5",
+  "name": "克鲁斯卡尔算法",
+  "chapter": "7"
+ },
+ {
+  "id": "k4788a0fd03",
+  "name": "图的关节点",
+  "chapter": "7"
+ },
+ {
+  "id": "k770c024498",
+  "name": "重连通图",
+  "chapter": "7"
+ },
+ {
+  "id": "ka46face0bf",
+  "name": "图的连通度",
+  "chapter": "7"
+ },
+ {
+  "id": "k05c221fb9d",
+  "name": "深度优先生成树的回边",
+  "chapter": "7"
+ },
+ {
+  "id": "k49ad0cda47",
+  "name": "关节点的深度优先生成树判定特性",
+  "chapter": "7"
+ },
+ {
+  "id": "k7515c84f26",
+  "name": "求关节点的算法",
+  "chapter": "7"
+ },
+ {
+  "id": "k86cf611f91",
+  "name": "顶点的low值（求关节点）",
+  "chapter": "7"
+ },
+ {
+  "id": "kdf4ebc3225",
+  "name": "有向无环图",
+  "chapter": "7"
+ },
+ {
+  "id": "kfca00abdbd",
+  "name": "用有向无环图描述含公共子式的表达式",
+  "chapter": "7"
+ },
+ {
+  "id": "kb109e001ec",
+  "name": "有向图的环判定",
+  "chapter": "7"
+ },
+ {
+  "id": "k04bf5c81a4",
+  "name": "拓扑排序",
+  "chapter": "7"
+ },
+ {
+  "id": "kff30fe1d14",
+  "name": "偏序关系",
+  "chapter": "7"
+ },
+ {
+  "id": "k93b2a8b6a9",
+  "name": "全序关系",
+  "chapter": "7"
+ },
+ {
+  "id": "k8c30df0c65",
+  "name": "拓扑有序序列",
+  "chapter": "7"
+ },
+ {
+  "id": "kb6a4f20e95",
+  "name": "AOV-网",
+  "chapter": "7"
+ },
+ {
+  "id": "kc0673a54d6",
+  "name": "基于入度的拓扑排序算法",
+  "chapter": "7"
+ },
+ {
+  "id": "k157c08444e",
+  "name": "基于深度优先搜索的拓扑排序",
+  "chapter": "7"
+ },
+ {
+  "id": "kd8de216666",
+  "name": "AOE-网",
+  "chapter": "7"
+ },
+ {
+  "id": "kc99fab7c3b",
+  "name": "AOE-网的源点与汇点",
+  "chapter": "7"
+ },
+ {
+  "id": "k13097b1572",
+  "name": "活动的最早开始时间",
+  "chapter": "7"
+ },
+ {
+  "id": "k2105b59250",
+  "name": "关键活动",
+  "chapter": "7"
+ },
+ {
+  "id": "k5f404d71a0",
+  "name": "事件的最早发生时间",
+  "chapter": "7"
+ },
+ {
+  "id": "k73f65715b9",
+  "name": "关键路径",
+  "chapter": "7"
+ },
+ {
+  "id": "kafef73bc21",
+  "name": "活动的最迟开始时间",
+  "chapter": "7"
+ },
+ {
+  "id": "kf1e02dd738",
+  "name": "事件的最迟发生时间",
+  "chapter": "7"
+ },
+ {
+  "id": "k2e0f44ad80",
+  "name": "求关键路径的算法",
+  "chapter": "7"
+ },
+ {
+  "id": "k87d47cde20",
+  "name": "图的最短路径问题",
+  "chapter": "7"
+ },
+ {
+  "id": "ka2269e5f86",
+  "name": "边数最少的最短路径问题",
+  "chapter": "7"
+ },
+ {
+  "id": "k087f8b0fe6",
+  "name": "单源最短路径问题",
+  "chapter": "7"
+ },
+ {
+  "id": "k73e104881c",
+  "name": "迪杰斯特拉算法",
+  "chapter": "7"
+ },
+ {
+  "id": "k6853c17105",
+  "name": "按长度递增产生最短路径时下一条最短路径的构成性质",
+  "chapter": "7"
+ },
+ {
+  "id": "ke88b340efc",
+  "name": "每一对顶点之间的最短路径问题",
+  "chapter": "7"
+ },
+ {
+  "id": "k886a396fa5",
+  "name": "弗洛伊德算法",
+  "chapter": "7"
+ },
+ {
+  "id": "k9db7d3ea28",
+  "name": "弗洛伊德算法的方阵序列递推公式",
+  "chapter": "7"
+ },
+ {
+  "id": "k064fab05f4",
+  "name": "占用块",
+  "chapter": "8"
+ },
+ {
+  "id": "k83a4caf50c",
+  "name": "动态存储管理",
+  "chapter": "8"
+ },
+ {
+  "id": "kb356a0c414",
+  "name": "空闲块",
+  "chapter": "8"
+ },
+ {
+  "id": "kc1aed83494",
+  "name": "可利用空间表",
+  "chapter": "8"
+ },
+ {
+  "id": "kc828ad3c69",
+  "name": "空闲内存的回收时机策略",
+  "chapter": "8"
+ },
+ {
+  "id": "kbfa899eb8f",
+  "name": "结点大小相同的可利用空间表",
+  "chapter": "8"
+ },
+ {
+  "id": "k2100323e83",
+  "name": "结点大小有若干种规格的可利用空间表",
+  "chapter": "8"
+ },
+ {
+  "id": "k6a9a76d3b8",
+  "name": "结点大小随意的可利用空间表",
+  "chapter": "8"
+ },
+ {
+  "id": "k0068706b56",
+  "name": "可利用空间表的拟合分配策略",
+  "chapter": "8"
+ },
+ {
+  "id": "k2c8312d52a",
+  "name": "最佳拟合法",
+  "chapter": "8"
+ },
+ {
+  "id": "kb5d9d28c3a",
+  "name": "首次拟合法",
+  "chapter": "8"
+ },
+ {
+  "id": "k277afadcfd",
+  "name": "最差拟合法",
+  "chapter": "8"
+ },
+ {
+  "id": "kaa03684e72",
+  "name": "空闲块的结点合并",
+  "chapter": "8"
+ },
+ {
+  "id": "k53ba32fea0",
+  "name": "边界标识法",
+  "chapter": "8"
+ },
+ {
+  "id": "k1b40ee9d0a",
+  "name": "边界标识法的内存块结点结构",
+  "chapter": "8"
+ },
+ {
+  "id": "k136cf11430",
+  "name": "边界标识法的可利用空间表",
+  "chapter": "8"
+ },
+ {
+  "id": "kf622062b12",
+  "name": "边界标识法的分配算法",
+  "chapter": "8"
+ },
+ {
+  "id": "k47bd2fbdc3",
+  "name": "边界标识法的回收算法",
+  "chapter": "8"
+ },
+ {
+  "id": "k9d5e4ab44b",
+  "name": "伙伴系统",
+  "chapter": "8"
+ },
+ {
+  "id": "k785856a282",
+  "name": "伙伴系统的可利用空间表",
+  "chapter": "8"
+ },
+ {
+  "id": "k5f6e2ae40d",
+  "name": "伙伴系统的内存块结点结构",
+  "chapter": "8"
+ },
+ {
+  "id": "k563cc74cbe",
+  "name": "伙伴系统的分配算法",
+  "chapter": "8"
+ },
+ {
+  "id": "k95013f4613",
+  "name": "伙伴系统中的伙伴块",
+  "chapter": "8"
+ },
+ {
+  "id": "kfad3a591f9",
+  "name": "伙伴系统的回收算法",
+  "chapter": "8"
+ },
+ {
+  "id": "k98d48f369c",
+  "name": "伙伴块起始地址计算公式",
+  "chapter": "8"
+ },
+ {
+  "id": "k3d1584bc14",
+  "name": "无用单元",
+  "chapter": "8"
+ },
+ {
+  "id": "kd1de394961",
+  "name": "悬挂访问",
+  "chapter": "8"
+ },
+ {
+  "id": "k5220d8c743",
+  "name": "访问计数器法",
+  "chapter": "8"
+ },
+ {
+  "id": "k8cef1b4c19",
+  "name": "无用单元收集",
+  "chapter": "8"
+ },
+ {
+  "id": "k56fb52e6be",
+  "name": "无用单元收集的标志算法",
+  "chapter": "8"
+ },
+ {
+  "id": "k121e2b3c66",
+  "name": "广义表的递归标志算法",
+  "chapter": "8"
+ },
+ {
+  "id": "k18fc9f241d",
+  "name": "广义表的非递归标志算法",
+  "chapter": "8"
+ },
+ {
+  "id": "kd1e09e3fd9",
+  "name": "利用表结点指针域记录路径的标志算法",
+  "chapter": "8"
+ },
+ {
+  "id": "k5415c25272",
+  "name": "无用单元收集的平均时间",
+  "chapter": "8"
+ },
+ {
+  "id": "ka852ad2857",
+  "name": "堆结构的动态存储管理",
+  "chapter": "8"
+ },
+ {
+  "id": "ka9d5bba799",
+  "name": "存储紧缩",
+  "chapter": "8"
+ },
+ {
+  "id": "kd459170f4d",
+  "name": "查找表",
+  "chapter": "9"
+ },
+ {
+  "id": "k73737363c4",
+  "name": "动态查找表",
+  "chapter": "9"
+ },
+ {
+  "id": "ka936c2ca53",
+  "name": "静态查找表",
+  "chapter": "9"
+ },
+ {
+  "id": "k6ddcbc2334",
+  "name": "主关键字",
+  "chapter": "9"
+ },
+ {
+  "id": "k884e461647",
+  "name": "关键字",
+  "chapter": "9"
+ },
+ {
+  "id": "ked323cab82",
+  "name": "次关键字",
+  "chapter": "9"
+ },
+ {
+  "id": "k3003318e72",
+  "name": "查找",
+  "chapter": "9"
+ },
+ {
+  "id": "k7bb2c38bf6",
+  "name": "顺序查找",
+  "chapter": "9"
+ },
+ {
+  "id": "k7764244e26",
+  "name": "顺序查找的监视哨",
+  "chapter": "9"
+ },
+ {
+  "id": "k2d4bb15ec6",
+  "name": "平均查找长度",
+  "chapter": "9"
+ },
+ {
+  "id": "k2239a5625a",
+  "name": "有序表（按关键字有序的查找表）",
+  "chapter": "9"
+ },
+ {
+  "id": "k913c2038c6",
+  "name": "折半查找",
+  "chapter": "9"
+ },
+ {
+  "id": "kd1a81d0595",
+  "name": "折半查找的判定树",
+  "chapter": "9"
+ },
+ {
+  "id": "k123d04efa7",
+  "name": "斐波那契查找",
+  "chapter": "9"
+ },
+ {
+  "id": "kd1a1d2e2bd",
+  "name": "插值查找",
+  "chapter": "9"
+ },
+ {
+  "id": "k06c05f38aa",
+  "name": "静态最优查找树",
+  "chapter": "9"
+ },
+ {
+  "id": "kc6e641cbfe",
+  "name": "判定树的带权内路径长度（PH值）",
+  "chapter": "9"
+ },
+ {
+  "id": "k34c79b7eb6",
+  "name": "次优查找树",
+  "chapter": "9"
+ },
+ {
+  "id": "k86aad85bb2",
+  "name": "次优查找树的构造算法",
+  "chapter": "9"
+ },
+ {
+  "id": "kf28a4107f8",
+  "name": "次优查找树的查找",
+  "chapter": "9"
+ },
+ {
+  "id": "ka821738a3b",
+  "name": "索引顺序表",
+  "chapter": "9"
+ },
+ {
+  "id": "kc1d74b1e0b",
+  "name": "分块有序",
+  "chapter": "9"
+ },
+ {
+  "id": "kefc620d7f7",
+  "name": "分块查找",
+  "chapter": "9"
+ },
+ {
+  "id": "kf5f2c65222",
+  "name": "二叉排序树",
+  "chapter": "9"
+ },
+ {
+  "id": "ked4147f1ad",
+  "name": "二叉排序树的查找",
+  "chapter": "9"
+ },
+ {
+  "id": "k8135ad9a3d",
+  "name": "二叉排序树的插入",
+  "chapter": "9"
+ },
+ {
+  "id": "ka86504fdad",
+  "name": "二叉排序树的中序有序性",
+  "chapter": "9"
+ },
+ {
+  "id": "k2cf412ae93",
+  "name": "二叉排序树的删除",
+  "chapter": "9"
+ },
+ {
+  "id": "k49d84e4323",
+  "name": "二叉排序树的平均查找长度",
+  "chapter": "9"
+ },
+ {
+  "id": "kb11f719aa7",
+  "name": "平衡二叉树",
+  "chapter": "9"
+ },
+ {
+  "id": "kf35d8012d4",
+  "name": "二叉树结点的平衡因子",
+  "chapter": "9"
+ },
+ {
+  "id": "k7739e97805",
+  "name": "最小不平衡子树",
+  "chapter": "9"
+ },
+ {
+  "id": "k984c02fbb9",
+  "name": "LL 型单向右旋平衡处理",
+  "chapter": "9"
+ },
+ {
+  "id": "k79d3dce038",
+  "name": "RR 型单向左旋平衡处理",
+  "chapter": "9"
+ },
+ {
+  "id": "k52df80b373",
+  "name": "LR 型先左后右双向旋转平衡处理",
+  "chapter": "9"
+ },
+ {
+  "id": "k48a1736c2a",
+  "name": "RL 型先右后左双向旋转平衡处理",
+  "chapter": "9"
+ },
+ {
+  "id": "k07f5011f27",
+  "name": "二叉排序树的平衡旋转处理",
+  "chapter": "9"
+ },
+ {
+  "id": "k4f3ebd9a62",
+  "name": "平衡二叉排序树的插入",
+  "chapter": "9"
+ },
+ {
+  "id": "k1573686232",
+  "name": "二叉排序树的左旋与右旋操作",
+  "chapter": "9"
+ },
+ {
+  "id": "k8c03f8716f",
+  "name": "左平衡处理算法",
+  "chapter": "9"
+ },
+ {
+  "id": "kdc42b0ad2b",
+  "name": "平衡二叉树的最少结点数与最大深度",
+  "chapter": "9"
+ },
+ {
+  "id": "ka8cacfffdb",
+  "name": "B-树",
+  "chapter": "9"
+ },
+ {
+  "id": "kcb0914a78b",
+  "name": "B-树的查找",
+  "chapter": "9"
+ },
+ {
+  "id": "k0d5e160bf0",
+  "name": "B-树的结点存储结构",
+  "chapter": "9"
+ },
+ {
+  "id": "k5204ca08e9",
+  "name": "2-3树",
+  "chapter": "9"
+ },
+ {
+  "id": "ka2db36da0a",
+  "name": "B-树查找路径长度的上界",
+  "chapter": "9"
+ },
+ {
+  "id": "k26d8af0b8b",
+  "name": "B-树的插入",
+  "chapter": "9"
+ },
+ {
+  "id": "k5b5b3faf84",
+  "name": "B-树结点的分裂",
+  "chapter": "9"
+ },
+ {
+  "id": "k6462c66a36",
+  "name": "B-树的删除",
+  "chapter": "9"
+ },
+ {
+  "id": "k2e823eb3b4",
+  "name": "B-树结点的合并",
+  "chapter": "9"
+ },
+ {
+  "id": "k1fa46546a6",
+  "name": "B+树",
+  "chapter": "9"
+ },
+ {
+  "id": "k137b654441",
+  "name": "B+树的查找",
+  "chapter": "9"
+ },
+ {
+  "id": "k7937825170",
+  "name": "B+树的删除",
+  "chapter": "9"
+ },
+ {
+  "id": "kc164d98469",
+  "name": "B+树的插入",
+  "chapter": "9"
+ },
+ {
+  "id": "k61266d7114",
+  "name": "键树",
+  "chapter": "9"
+ },
+ {
+  "id": "k98470552f3",
+  "name": "关键字集合的逐层分割",
+  "chapter": "9"
+ },
+ {
+  "id": "kebd05cb6fd",
+  "name": "双链树",
+  "chapter": "9"
+ },
+ {
+  "id": "kfac0a7a5d0",
+  "name": "双链树的查找",
+  "chapter": "9"
+ },
+ {
+  "id": "kd94f62170a",
+  "name": "Trie树",
+  "chapter": "9"
+ },
+ {
+  "id": "k701fa943fb",
+  "name": "Trie树的查找",
+  "chapter": "9"
+ },
+ {
+  "id": "keb3b7892af",
+  "name": "Trie树深度的缩减",
+  "chapter": "9"
+ },
+ {
+  "id": "k85ef0f06ec",
+  "name": "哈希函数",
+  "chapter": "9"
+ },
+ {
+  "id": "k67ce62452b",
+  "name": "哈希函数的同义词",
+  "chapter": "9"
+ },
+ {
+  "id": "k98811426b7",
+  "name": "哈希冲突",
+  "chapter": "9"
+ },
+ {
+  "id": "k4d604b278f",
+  "name": "哈希表",
+  "chapter": "9"
+ },
+ {
+  "id": "k9781577dd6",
+  "name": "哈希地址",
+  "chapter": "9"
+ },
+ {
+  "id": "k0932be7185",
+  "name": "均匀的哈希函数",
+  "chapter": "9"
+ },
+ {
+  "id": "kd5d3b2dd12",
+  "name": "哈希函数的构造方法",
+  "chapter": "9"
+ },
+ {
+  "id": "k1cae153bd6",
+  "name": "直接定址法",
+  "chapter": "9"
+ },
+ {
+  "id": "k4bafb0eee5",
+  "name": "数字分析法",
+  "chapter": "9"
+ },
+ {
+  "id": "k479957a3fe",
+  "name": "平方取中法",
+  "chapter": "9"
+ },
+ {
+  "id": "k0025d6de5b",
+  "name": "折叠法",
+  "chapter": "9"
+ },
+ {
+  "id": "k8b10223211",
+  "name": "移位叠加",
+  "chapter": "9"
+ },
+ {
+  "id": "k9edb6b1a54",
+  "name": "间界叠加",
+  "chapter": "9"
+ },
+ {
+  "id": "kcd549b80cc",
+  "name": "除留余数法",
+  "chapter": "9"
+ },
+ {
+  "id": "k5a4eb5df55",
+  "name": "构造哈希函数的随机数法",
+  "chapter": "9"
+ },
+ {
+  "id": "ke43c1355be",
+  "name": "哈希冲突的处理",
+  "chapter": "9"
+ },
+ {
+  "id": "kc674556053",
+  "name": "开放定址法",
+  "chapter": "9"
+ },
+ {
+  "id": "k1d3e657fc6",
+  "name": "二次探测再散列",
+  "chapter": "9"
+ },
+ {
+  "id": "k686762f290",
+  "name": "线性探测再散列",
+  "chapter": "9"
+ },
+ {
+  "id": "kfd41683976",
+  "name": "伪随机探测再散列",
+  "chapter": "9"
+ },
+ {
+  "id": "kf65494fb01",
+  "name": "哈希表的二次聚集",
+  "chapter": "9"
+ },
+ {
+  "id": "k9d9dbb0076",
+  "name": "再哈希法",
+  "chapter": "9"
+ },
+ {
+  "id": "k2fac057389",
+  "name": "链地址法",
+  "chapter": "9"
+ },
+ {
+  "id": "k6a677d3576",
+  "name": "公共溢出区法",
+  "chapter": "9"
+ },
+ {
+  "id": "k5e0d467d5f",
+  "name": "哈希表的查找",
+  "chapter": "9"
+ },
+ {
+  "id": "k35b64bc6e8",
+  "name": "开放定址哈希表的存储结构",
+  "chapter": "9"
+ },
+ {
+  "id": "kbaa1c715b4",
+  "name": "开放定址哈希表的插入",
+  "chapter": "9"
+ },
+ {
+  "id": "k65fb7b83f4",
+  "name": "哈希表的平均查找长度",
+  "chapter": "9"
+ },
+ {
+  "id": "k563904e5b7",
+  "name": "哈希表的装填因子",
+  "chapter": "9"
+ },
+ {
+  "id": "kc140f1c325",
+  "name": "哈希表查找成功时的平均查找长度公式",
+  "chapter": "9"
+ },
+ {
+  "id": "kc8ed0fc840",
+  "name": "哈希表查找不成功时的平均查找长度公式",
+  "chapter": "9"
+ },
+ {
+  "id": "keea26b165f",
+  "name": "哈希表平均查找长度与记录数无关性",
+  "chapter": "9"
+ },
+ {
+  "id": "k852ab9bf5f",
+  "name": "非链地址法哈希表的记录删除",
+  "chapter": "9"
+ },
+ {
+  "id": "k875160b640",
+  "name": "完美哈希函数",
+  "chapter": "9"
+ },
+ {
+  "id": "ka96c9a8541",
+  "name": "排序",
+  "chapter": "10"
+ },
+ {
+  "id": "k900f4542e3",
+  "name": "排序方法的稳定性",
+  "chapter": "10"
+ },
+ {
+  "id": "k0dfb0dbd4b",
+  "name": "内部排序",
+  "chapter": "10"
+ },
+ {
+  "id": "k886f649635",
+  "name": "外部排序",
+  "chapter": "10"
+ },
+ {
+  "id": "k29ad7f4710",
+  "name": "待排序记录的存储方式",
+  "chapter": "10"
+ },
+ {
+  "id": "k5eb5a4816d",
+  "name": "直接插入排序",
+  "chapter": "10"
+ },
+ {
+  "id": "k31659661c0",
+  "name": "折半插入排序",
+  "chapter": "10"
+ },
+ {
+  "id": "k566c70b024",
+  "name": "插入排序",
+  "chapter": "10"
+ },
+ {
+  "id": "kfe0810eaf1",
+  "name": "2-路插入排序",
+  "chapter": "10"
+ },
+ {
+  "id": "kf988a69bce",
+  "name": "表插入排序",
+  "chapter": "10"
+ },
+ {
+  "id": "kf444542818",
+  "name": "有序静态链表的记录重排",
+  "chapter": "10"
+ },
+ {
+  "id": "k58c2419efc",
+  "name": "序列基本有序",
+  "chapter": "10"
+ },
+ {
+  "id": "k839bc859bd",
+  "name": "希尔排序",
+  "chapter": "10"
+ },
+ {
+  "id": "k5c4782820b",
+  "name": "希尔排序的增量序列",
+  "chapter": "10"
+ },
+ {
+  "id": "k7a9dea17ea",
+  "name": "起泡排序",
+  "chapter": "10"
+ },
+ {
+  "id": "kdec8e6a8c1",
+  "name": "快速排序",
+  "chapter": "10"
+ },
+ {
+  "id": "kaf799ea0a1",
+  "name": "一趟快速排序（一次划分）",
+  "chapter": "10"
+ },
+ {
+  "id": "kfc6a3446e4",
+  "name": "快速排序的枢轴",
+  "chapter": "10"
+ },
+ {
+  "id": "k66ec7b89f0",
+  "name": "快速排序的平均时间性能",
+  "chapter": "10"
+ },
+ {
+  "id": "k502ea5cd66",
+  "name": "三者取中法则",
+  "chapter": "10"
+ },
+ {
+  "id": "k13de90700d",
+  "name": "选择排序",
+  "chapter": "10"
+ },
+ {
+  "id": "k3d795ec20f",
+  "name": "简单选择排序",
+  "chapter": "10"
+ },
+ {
+  "id": "kfbdc90a4f4",
+  "name": "树形选择排序",
+  "chapter": "10"
+ },
+ {
+  "id": "k38f636cd8c",
+  "name": "堆（完全二叉树形式的元素序列）",
+  "chapter": "10"
+ },
+ {
+  "id": "k894193edc4",
+  "name": "堆排序",
+  "chapter": "10"
+ },
+ {
+  "id": "kf2c06fb812",
+  "name": "堆的筛选",
+  "chapter": "10"
+ },
+ {
+  "id": "k7b23c4c627",
+  "name": "建初始堆",
+  "chapter": "10"
+ },
+ {
+  "id": "k32a5446ee5",
+  "name": "2-路归并排序",
+  "chapter": "10"
+ },
+ {
+  "id": "kcc55ce434f",
+  "name": "有序序列的归并",
+  "chapter": "10"
+ },
+ {
+  "id": "kd79c21d359",
+  "name": "归并排序",
+  "chapter": "10"
+ },
+ {
+  "id": "kb59781a9c6",
+  "name": "一趟归并排序",
+  "chapter": "10"
+ },
+ {
+  "id": "k2ee33c6081",
+  "name": "递归形式的2-路归并排序",
+  "chapter": "10"
+ },
+ {
+  "id": "k3d9d1d90da",
+  "name": "多关键字排序",
+  "chapter": "10"
+ },
+ {
+  "id": "k36d9203bb3",
+  "name": "最高位优先法",
+  "chapter": "10"
+ },
+ {
+  "id": "k7987bbb039",
+  "name": "最低位优先法",
+  "chapter": "10"
+ },
+ {
+  "id": "kabae47bd97",
+  "name": "基数排序",
+  "chapter": "10"
+ },
+ {
+  "id": "kdf31c56c5f",
+  "name": "链式基数排序",
+  "chapter": "10"
+ },
+ {
+  "id": "k514ad10d2b",
+  "name": "链式基数排序的静态链表存储结构",
+  "chapter": "10"
+ },
+ {
+  "id": "k6116054e6a",
+  "name": "基数排序的收集操作",
+  "chapter": "10"
+ },
+ {
+  "id": "k08abad2b19",
+  "name": "基数排序的分配操作",
+  "chapter": "10"
+ },
+ {
+  "id": "k8607b1de47",
+  "name": "简单排序方法",
+  "chapter": "10"
+ },
+ {
+  "id": "ke8ea4634fe",
+  "name": "内部排序方法的比较与选择",
+  "chapter": "10"
+ },
+ {
+  "id": "ka3a6fcb6a8",
+  "name": "地址排序",
+  "chapter": "10"
+ },
+ {
+  "id": "ke8d6a6bd68",
+  "name": "表排序",
+  "chapter": "10"
+ },
+ {
+  "id": "k8de797bc74",
+  "name": "按地址向量重排记录的算法",
+  "chapter": "10"
+ },
+ {
+  "id": "kfc9f279b9f",
+  "name": "描述排序过程的判定树",
+  "chapter": "10"
+ },
+ {
+  "id": "k4b37d28bdd",
+  "name": "基于比较的排序算法的最坏情况时间下界",
+  "chapter": "10"
+ },
+ {
+  "id": "kd26a1a02ca",
+  "name": "外存储器",
+  "chapter": "11"
+ },
+ {
+  "id": "k9e682bd684",
+  "name": "磁带存储器",
+  "chapter": "11"
+ },
+ {
+  "id": "k200b9abf0d",
+  "name": "磁带字符组间隙",
+  "chapter": "11"
+ },
+ {
+  "id": "kaf40afb6ca",
+  "name": "磁带信息成块存放",
+  "chapter": "11"
+ },
+ {
+  "id": "kfdeacdc15d",
+  "name": "磁带读写时间的构成",
+  "chapter": "11"
+ },
+ {
+  "id": "k333c6e6078",
+  "name": "磁盘存储器",
+  "chapter": "11"
+ },
+ {
+  "id": "ke87e8fe950",
+  "name": "磁盘柱面",
+  "chapter": "11"
+ },
+ {
+  "id": "kaaa1232ee4",
+  "name": "磁盘读写时间的构成",
+  "chapter": "11"
+ },
+ {
+  "id": "k4d7c77779f",
+  "name": "磁盘寻查时间",
+  "chapter": "11"
+ },
+ {
+  "id": "k6e6ceab93b",
+  "name": "磁盘等待时间",
+  "chapter": "11"
+ },
+ {
+  "id": "k9aebb2e22c",
+  "name": "归并段",
+  "chapter": "11"
+ },
+ {
+  "id": "k11f5874091",
+  "name": "2-路平衡归并",
+  "chapter": "11"
+ },
+ {
+  "id": "k8bd92bf6c5",
+  "name": "外部排序总时间的构成",
+  "chapter": "11"
+ },
+ {
+  "id": "kb0e8a4d076",
+  "name": "多路平衡归并",
+  "chapter": "11"
+ },
+ {
+  "id": "k983b3320c6",
+  "name": "多路平衡归并的归并趟数",
+  "chapter": "11"
+ },
+ {
+  "id": "k653a191d02",
+  "name": "多路归并的内部比较次数",
+  "chapter": "11"
+ },
+ {
+  "id": "k57962eb043",
+  "name": "败者树的初始化",
+  "chapter": "11"
+ },
+ {
+  "id": "kb82a6ce5b4",
+  "name": "胜者树",
+  "chapter": "11"
+ },
+ {
+  "id": "ke8aa34fc74",
+  "name": "败者树",
+  "chapter": "11"
+ },
+ {
+  "id": "kfae885afda",
+  "name": "败者树的调整",
+  "chapter": "11"
+ },
+ {
+  "id": "k03331cfcfc",
+  "name": "利用败者树的k-路归并算法",
+  "chapter": "11"
+ },
+ {
+  "id": "k63e588a22f",
+  "name": "置换-选择排序",
+  "chapter": "11"
+ },
+ {
+  "id": "kfeb1b19bbb",
+  "name": "置换-选择排序中的败者树",
+  "chapter": "11"
+ },
+ {
+  "id": "kb0691bdd57",
+  "name": "置换-选择排序初始归并段的平均长度",
+  "chapter": "11"
+ },
+ {
+  "id": "k503239680f",
+  "name": "置换-选择排序的扫雪机类比",
+  "chapter": "11"
+ },
+ {
+  "id": "kb91dd698c7",
+  "name": "归并树",
+  "chapter": "11"
+ },
+ {
+  "id": "k92e94c62a8",
+  "name": "最佳归并树",
+  "chapter": "11"
+ },
+ {
+  "id": "kab96b694fb",
+  "name": "k 叉赫夫曼树",
+  "chapter": "11"
+ },
+ {
+  "id": "k39e941d59f",
+  "name": "最佳归并树的虚段",
+  "chapter": "11"
+ },
+ {
+  "id": "ke2c32457ef",
+  "name": "附加虚段数目的判定公式",
+  "chapter": "11"
+ },
+ {
+  "id": "k39932f24fe",
+  "name": "文件",
+  "chapter": "12"
+ },
+ {
+  "id": "k1978ed7978",
+  "name": "操作系统的文件",
+  "chapter": "12"
+ },
+ {
+  "id": "k309d746e8b",
+  "name": "数据库文件",
+  "chapter": "12"
+ },
+ {
+  "id": "kcd6620283f",
+  "name": "定长记录文件与不定长记录文件",
+  "chapter": "12"
+ },
+ {
+  "id": "k2ce08c5039",
+  "name": "多关键字文件",
+  "chapter": "12"
+ },
+ {
+  "id": "k2b8b6fbcfd",
+  "name": "记录的逻辑结构",
+  "chapter": "12"
+ },
+ {
+  "id": "k56398582d2",
+  "name": "记录的物理结构",
+  "chapter": "12"
+ },
+ {
+  "id": "k89dda3f5e9",
+  "name": "逻辑记录与物理记录的对应关系",
+  "chapter": "12"
+ },
+ {
+  "id": "k0e6ba881c5",
+  "name": "文件的检索",
+  "chapter": "12"
+ },
+ {
+  "id": "k7df8766c78",
+  "name": "文件的顺序存取",
+  "chapter": "12"
+ },
+ {
+  "id": "ka4c11667cd",
+  "name": "文件的直接存取",
+  "chapter": "12"
+ },
+ {
+  "id": "k1117a07552",
+  "name": "文件的按关键字存取",
+  "chapter": "12"
+ },
+ {
+  "id": "kb66ec92986",
+  "name": "文件的修改",
+  "chapter": "12"
+ },
+ {
+  "id": "k2c4cacb1ec",
+  "name": "文件操作的实时处理与批量处理",
+  "chapter": "12"
+ },
+ {
+  "id": "k1d24373e55",
+  "name": "文件的物理结构",
+  "chapter": "12"
+ },
+ {
+  "id": "k8692d39c36",
+  "name": "串联文件",
+  "chapter": "12"
+ },
+ {
+  "id": "k88883c5f05",
+  "name": "连续文件",
+  "chapter": "12"
+ },
+ {
+  "id": "kf53ddeb154",
+  "name": "顺序文件",
+  "chapter": "12"
+ },
+ {
+  "id": "kae813467a4",
+  "name": "顺序文件的批处理",
+  "chapter": "12"
+ },
+ {
+  "id": "ke3bc92c218",
+  "name": "附加文件",
+  "chapter": "12"
+ },
+ {
+  "id": "k2ba1d53066",
+  "name": "索引表",
+  "chapter": "12"
+ },
+ {
+  "id": "k6f4b8c27d2",
+  "name": "索引文件",
+  "chapter": "12"
+ },
+ {
+  "id": "k10786e3209",
+  "name": "索引非顺序文件",
+  "chapter": "12"
+ },
+ {
+  "id": "ka245aed76f",
+  "name": "索引顺序文件",
+  "chapter": "12"
+ },
+ {
+  "id": "k01b476154f",
+  "name": "索引文件的检索",
+  "chapter": "12"
+ },
+ {
+  "id": "kaad4297cf0",
+  "name": "索引文件的修改",
+  "chapter": "12"
+ },
+ {
+  "id": "k0c1f2aefe4",
+  "name": "多级索引",
+  "chapter": "12"
+ },
+ {
+  "id": "k5ee2601064",
+  "name": "动态索引",
+  "chapter": "12"
+ },
+ {
+  "id": "k5c50e16ab6",
+  "name": "非稠密索引",
+  "chapter": "12"
+ },
+ {
+  "id": "k8c3382280b",
+  "name": "稠密索引",
+  "chapter": "12"
+ },
+ {
+  "id": "k04bb6a1add",
+  "name": "ISAM磁道索引项",
+  "chapter": "12"
+ },
+ {
+  "id": "k10a2a427c7",
+  "name": "ISAM文件的多级索引",
+  "chapter": "12"
+ },
+ {
+  "id": "k2d3cd720ec",
+  "name": "ISAM文件",
+  "chapter": "12"
+ },
+ {
+  "id": "kd9dd7506b1",
+  "name": "ISAM文件的检索",
+  "chapter": "12"
+ },
+ {
+  "id": "k2bb5e46f62",
+  "name": "ISAM文件的溢出区",
+  "chapter": "12"
+ },
+ {
+  "id": "ka2404546be",
+  "name": "ISAM文件的记录插入",
+  "chapter": "12"
+ },
+ {
+  "id": "k472067d4f7",
+  "name": "ISAM文件的记录删除与重组",
+  "chapter": "12"
+ },
+ {
+  "id": "k1b9a7c8994",
+  "name": "ISAM柱面索引的最佳存放位置",
+  "chapter": "12"
+ },
+ {
+  "id": "k5ff31d0ca8",
+  "name": "VSAM文件",
+  "chapter": "12"
+ },
+ {
+  "id": "k291cd2b571",
+  "name": "VSAM的顺序集与索引集",
+  "chapter": "12"
+ },
+ {
+  "id": "kaf75c7da33",
+  "name": "VSAM控制区间",
+  "chapter": "12"
+ },
+ {
+  "id": "kb4cb9f5506",
+  "name": "VSAM控制区域",
+  "chapter": "12"
+ },
+ {
+  "id": "k5a40ff0bcc",
+  "name": "VSAM文件的记录插入与分裂",
+  "chapter": "12"
+ },
+ {
+  "id": "kb103522c69",
+  "name": "VSAM文件的记录删除",
+  "chapter": "12"
+ },
+ {
+  "id": "k0416eeb4be",
+  "name": "直接存取文件",
+  "chapter": "12"
+ },
+ {
+  "id": "k2574b50fd3",
+  "name": "散列文件的溢出处理",
+  "chapter": "12"
+ },
+ {
+  "id": "kec093b6399",
+  "name": "散列文件的桶",
+  "chapter": "12"
+ },
+ {
+  "id": "kca6774b704",
+  "name": "散列文件的查找",
+  "chapter": "12"
+ },
+ {
+  "id": "k1f709e84f2",
+  "name": "散列文件的查找时间",
+  "chapter": "12"
+ },
+ {
+  "id": "kbfb42c3e92",
+  "name": "次关键字索引",
+  "chapter": "12"
+ },
+ {
+  "id": "k05360b8219",
+  "name": "多重表文件",
+  "chapter": "12"
+ },
+ {
+  "id": "k55a9e29ade",
+  "name": "倒排文件",
+  "chapter": "12"
+ },
+ {
+  "id": "kb73de6f143",
+  "name": "倒排表",
+  "chapter": "12"
+ }
+]

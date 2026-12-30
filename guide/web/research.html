@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>双方案对照 · 课脉</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 40'><g fill='none' stroke-width='6' stroke-linecap='round'><path d='M4 6C22 6 26 20 40 20' stroke='%23257de0'/><path d='M4 34C22 34 26 20 40 20' stroke='%2300b894'/><path d='M4 20H55' stroke='%23f47230'/></g></svg>">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="research.css">
+</head>
+<body>
+<header>
+  <a id="logo" href="./#/" aria-label="去学生端首页" title="去学生端首页"><svg class="logo" viewBox="0 0 60 40" aria-hidden="true"><g fill="none" stroke-width="5.4" stroke-linecap="round"><path d="M4 6C22 6 26 20 40 20" stroke="#257de0"/><path d="M4 34C22 34 26 20 40 20" stroke="#00b894"/><path d="M4 20H55" stroke="#f47230"/></g></svg>
+  <b>课脉</b></a><i></i><span id="course">学习路径研究</span>
+  <nav aria-label="研究页面"></nav>
+  <label id="pick" hidden>实验 <select id="exp"></select></label>
+</header>
+<div id="sim" hidden role="note"><b>模拟数据</b><span>以下规划与评阅都是手写样例，用来检查流程。它们不是模型输出，不能当作实验结论。</span></div>
+<main id="r"></main>
+<div id="toast" role="status" hidden></div>
+<dialog id="dlg"><button class="x" aria-label="关闭">×</button><h2></h2><div class="in"></div></dialog>
+<script type="module">import { start } from './research.js'; start();</script>
+</body>
+</html>

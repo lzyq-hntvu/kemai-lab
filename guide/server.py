@@ -8,6 +8,7 @@ from pathlib import Path
 from kgbuild import view
 
 from . import content, data, log, media
+from .plan import web as plan
 
 WEB = Path(__file__).parent / "web"
 BOOK = "ds-c"
@@ -28,6 +29,8 @@ def handle(h, method, builds=()):
         return True
     if method == "POST" and p in ("/guide/api/event", "/guide/api/session"):
         return post(h, p[11:])
+    if p.startswith("/guide/api/plan/") and method in ("GET", "POST"):
+        return planning(h, method, p[16:])
     if method != "GET":
         h.send_error(405)
         return True
@@ -78,6 +81,15 @@ def post(h, what):
     except (log.Err, data.Invalid, ValueError, AttributeError) as e:
         return send(h, 400, J, json.dumps({"error": str(e) if isinstance(e, (log.Err, data.Invalid)) else "请求格式有误"}, ensure_ascii=False).encode())
     return send(h, 200, J, json.dumps(out, ensure_ascii=False).encode())
+
+
+def planning(h, method, p):
+    n = int(h.headers.get("Content-Length") or 0) if (h.headers.get("Content-Length") or "0").isdigit() else -1
+    if method == "POST" and (not 0 <= n <= 200000 or "application/json" not in (h.headers.get("Content-Type") or "")):
+        code, x = 400, {"error": "请求格式有误"}
+    else:
+        code, x = plan.handle(method, p, urllib.parse.urlsplit(h.path).query, h.rfile.read(n) if method == "POST" else b"")
+    return send(h, code, "application/json", json.dumps(x, ensure_ascii=False).encode())
 
 
 def ready(builds):

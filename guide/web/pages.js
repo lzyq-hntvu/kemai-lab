@@ -7,21 +7,23 @@ export function pages(app) {
   const { G, D, S, store, env } = app, R = G.route, T = new Map(G.tasks.map(t => [t.task_id, t])), RES = new Map(G.resources.map(r => [r.resource_id, r])), N = new Map(D.nodes.map(n => [n.id, n]));
   const stage = id => R.stages.find(s => s.stage_id === id), no = s => R.stages.indexOf(s) + 1, stageOf = t => R.stages.find(s => s.task_ids.includes(t)), src = id => N.get(id).src[0], P = id => `P${src(id)?.pg}`;
   const videos = id => Object.values(G.tags).filter(t => t.nodes.some(n => n.id === id && n.role === '主要讲')).map(t => RES.get(t.resource_id));
-  const source = () => h('p.src', null, `${R.origin_label} · 第 ${R.version} 版${R.checked ? '' : ' · 待教师审定'}`);
+  const source = () => h('p.src', null, `${R.origin_label} · 第 ${R.version} 版${R.run_at ? ` · ${new Date(R.run_at * 1000).getMonth() + 1} 月 ${new Date(R.run_at * 1000).getDate()} 日运行` : ''}${R.checked ? '' : ' · 待教师审定'}`);
+  /** 规划建议的起点。示范路线由起始任务决定，这里为空。 */
+  const first = R.start_task ? null : stage(R.start_stage);
 
   /** 现在该做什么：正在学的任务；还没开始时，是路线的起点。 */
   function now() {
-    const id = store.learning || R.start_task; if (!id) return null; const task = T.get(id), s = stageOf(id), p = store.task(id), started = !!store.learning, next = p.status === 'done' ? s.task_ids.map(i => T.get(i)).find(t => store.task(t.task_id).status !== 'done') : null;
+    const id = stageOf(store.learning) ? store.learning : R.start_task; if (!id) return null; const task = T.get(id), s = stageOf(id), p = store.task(id), started = !!store.learning, next = p.status === 'done' ? s.task_ids.map(i => T.get(i)).find(t => store.task(t.task_id).status !== 'done') : null;
     return { id, task, s, no: no(s), p, started, next, verb: !started ? '开始学' : p.status === 'done' ? '再看一遍' : p.status === 'owing' ? '补上理由' : '继续学', step: !started ? '先看视频，再练一题' : { watch: '看视频', practice: '练一题', reason: '写一句理由', done: '做完了' }[p.step] };
   }
   /** 交给地图画的路线。没有载入路线时为 null。 */
   let same; function way() {
     if (!store.has('route')) return null; const w = now(); same ??= R.stages.map((s, i) => ({ id: s.stage_id, no: i + 1, node: s.anchor_node, nodes: s.node_ids, title: s.title, tag: s.tag, opt: s.optional }));
     const n = s => s.task_ids.filter(i => store.task(i).status === 'done').length, tag = !w ? null : !w.started ? '从这里开始' : { done: '这件事做完了', owing: '还差一句理由' }[w.p.status] || '正在学';
-    return { stages: same, view: S.stage, here: w?.s.stage_id, hereTag: tag, done: new Set(R.stages.filter(s => n(s) === s.task_ids.length).map(s => s.stage_id)), part: new Map(R.stages.filter(s => n(s) && n(s) < s.task_ids.length).map(s => [s.stage_id, n(s) / s.task_ids.length])) };
+    return { stages: same, view: S.stage, here: w?.s.stage_id || first?.stage_id, hereTag: w ? tag : first && '建议从这里开始', done: new Set(R.stages.filter(finished).map(s => s.stage_id)), part: new Map(R.stages.filter(s => n(s) && n(s) < s.task_ids.length).map(s => [s.stage_id, n(s) / s.task_ids.length])) };
   }
   const stagesWith = id => store.has('route') ? R.stages.filter(s => s.node_ids.includes(id)) : [];
-  const finished = s => s.task_ids.every(i => store.task(i).status === 'done');
+  const finished = s => s.task_ids.length > 0 && s.task_ids.every(i => store.task(i).status === 'done');
 
   // ------------------------------------------------------------ 首页
   function home() {
@@ -31,7 +33,7 @@ export function pages(app) {
       h('div.do', null, h(w && w.started ? 'button.ghost' : 'button.go', { id: 'to-route', onclick: openRoute }, '查看 H 的路线', ic('next')), h('button.plain', { id: 'to-map', onclick: () => app.go('map', { home: true }) }, ic('map'), '先逛逛课程地图'))];
   }
   /** 第一次打开路线时，路线从起点画到终点。 */
-  async function openRoute() { const first = !store.has('route'); if (first) await store.add('route'); app.go('route', { stage: S.stage || now()?.s.stage_id || R.stages[0].stage_id, why: !store.has('accept'), reveal: first, home: first }); }
+  async function openRoute() { const fresh = !store.has('route'); if (fresh) await store.add('route'); app.go('route', { stage: S.stage || now()?.s.stage_id || R.start_stage || R.stages[0].stage_id, why: !store.has('accept'), reveal: fresh, home: fresh }); }
 
   // ------------------------------------------------------------ 我的路线：左侧面板
   const swap = () => h('div.swap', { role: 'tablist' }, [['地图', false], ['列表', true]].map(([t, v]) => h('button', { role: 'tab', 'aria-selected': String(S.list === v), onclick: () => S.list !== v && app.go('route', { list: v }) }, t)));
@@ -40,25 +42,29 @@ export function pages(app) {
     if (S.why) {
       const w = now(); return [h('div.top', null, h('h1', null, '这样安排，你看行不行')), R.reasons.map(say),
         w && h('div.first', null, h('small', null, `从这里开始 · 第 ${w.no} 段`), h('b', null, w.s.title), h('p', null, `学完${w.s.done_sign}`)),
-        h('div.do', null, h('button.go', { id: 'accept', onclick: async () => { if (!store.has('accept')) await store.add('accept'); app.go('route', { why: false, stage: w?.s.stage_id || S.stage, fly: true }); } }, '就按这个走'), h('button.plain', { onclick: () => app.go('route', { list: true }) }, `看全部 ${R.stages.length} 段`)), source()];
+        !w && first && h('div.first', null, h('small', null, `建议从这里开始 · 第 ${no(first)} 段`), h('b', null, first.title), h('p', null, `完成标志：${first.done_sign}`), h('p.mut', null, '这一段暂时没有可以学的任务，先看看整条路线。')),
+        h('div.do', null, h('button.go', { id: 'accept', onclick: async () => { if (!store.has('accept')) await store.add('accept'); app.go('route', { why: false, stage: w?.s.stage_id || first?.stage_id || S.stage, fly: true }); } }, w ? '就按这个走' : '在地图上看这条路线'), h('button.plain', { onclick: () => app.go('route', { list: true }) }, `看全部 ${R.stages.length} 段`)), source()];
     }
     const w = now(); return [h('div.top', null, h('h1', null, '我的路线'), swap()), h('p.goal', null, R.goal, h('button.link', { onclick: () => app.go('route', { why: true }) }, '为什么这样安排')),
       h('ol.steps', null, R.stages.map((s, i) => { const on = s.stage_id === S.stage, here = w?.s === s, k = s.task_ids.filter(t => store.task(t).status === 'done').length;
-        return h('li' + (on ? '.on' : '') + (here ? '.here' : '') + (s.optional ? '.opt' : ''), { 'data-stage': s.stage_id }, h('button.head', { 'aria-expanded': String(on), onclick: () => app.stage(s.stage_id) }, h('span.disc', null, finished(s) ? ic('ok') : i + 1), h('span.t', null, h('b', null, s.title), h('small', null, here ? h('em', null, w.started ? (k ? `做完 ${k} 件，共 ${s.task_ids.length} 件` : '正在学') : '今天从这里开始') : s.optional ? '可跳过，用到再补看' : s.kind))), on && body(s, w)); })), source()];
+        return h('li' + (on ? '.on' : '') + (here ? '.here' : '') + (s.optional ? '.opt' : ''), { 'data-stage': s.stage_id }, h('button.head', { 'aria-expanded': String(on), onclick: () => app.stage(s.stage_id) }, h('span.disc', null, finished(s) ? ic('ok') : i + 1), h('span.t', null, h('b', null, s.title), h('small', null, here ? h('em', null, w.started ? (k ? `做完 ${k} 件，共 ${s.task_ids.length} 件` : '正在学') : '今天从这里开始') : s === first ? h('em', null, '建议从这里开始') : s.optional ? '可跳过，用到再补看' : s.kind))), on && body(s, w)); })), source()];
   }
   const status = t => { const p = store.task(t.task_id); return !t.open ? (t.book ? '可看教材' : '暂未开放') : p.status === 'new' ? '今天的任务' : STATUS[p.status]; };
   function body(s, w) {
-    const here = w?.s === s; return h('div.body', null, h('p', null, s.goal), s.why && h('p.why', null, s.why),
+    const here = w?.s === s; return h('div.body', null, h('p', null, s.goal), s.why && h('p.why', null, s.why), !s.task_ids.length ? plan(s) : [
       h('ul.tasks', null, s.task_ids.map(i => T.get(i)).map(t => { const p = store.task(t.task_id); return h('li' + (p.status === 'done' ? '.done' : w?.next === t ? '.next' : ''), null, h('button', { 'data-task': t.task_id, onclick: () => app.go('task', { task: t.task_id }) }, h('i', null, p.status === 'done' && ic('ok')), h('span', null, t.title), h('small', null, w?.next === t ? '下一件 · 暂未开放' : status(t)))); })),
-      here && w.p.status !== 'done' ? h('button.go.wide', { 'data-learn': w.id, onclick: () => learn(w.id) }, w.verb) : h('button.plain.wide', { onclick: () => app.go('task', { task: (here && w.next ? w.next : T.get(s.task_ids[0])).task_id }) }, here && w.next ? '看看下一件是什么' : '看这一段的安排'),
+      here && w.p.status !== 'done' ? h('button.go.wide', { 'data-learn': w.id, onclick: () => learn(w.id) }, w.verb) : h('button.plain.wide', { onclick: () => app.go('task', { task: (here && w.next ? w.next : T.get(s.task_ids[0])).task_id }) }, here && w.next ? '看看下一件是什么' : '看这一段的安排')],
       h('h3', null, '会用到的知识点'), h('ul.pts', null, s.node_ids.map(i => { const v = videos(i); return h('li', null, h('button', { 'data-node': i, onclick: () => app.jump(i) }, N.get(i).name), h('small' + (v.length ? '.has' : ''), null, v.length ? [ic('play'), '视频'] : '暂无视频', ` · 教材 ${P(i)}`)); })));
   }
+
+  /** 规划中的一段还没有可学任务时，只展示规划本身。 */
+  const plan = s => h('dl.plan', null, h('dt', null, '代表任务'), h('dd', null, s.task), h('dt', null, '完成标志'), h('dd', null, s.done_sign), s.resources?.length && [h('dt', null, '规划选的资源'), s.resources.map(r => h('dd', null, r.title, h('small', null, r.pages ? `教材 P${r.pages[0]}` : `视频 ${mmss(r.seconds)}`)))], h('dd.none', null, '暂时没有可以学的任务'));
 
   // ------------------------------------------------------------ 我的路线：列表
   function list() {
     const w = now(); return h('div.list', null, h('div.top', null, h('h1', null, '我的路线'), h('p', null, R.goal), swap()), h('div.cols', { 'aria-hidden': 'true' }, h('span'), h('span', null, '目标'), h('span', null, '代表任务'), h('span', null, '完成标志')),
       h('ol', null, R.stages.map((s, i) => { const here = w?.s === s, k = s.task_ids.filter(t => store.task(t).status === 'done').length; return h('li' + (here ? '.here' : '') + (s.optional ? '.opt' : ''), { 'data-stage': s.stage_id }, h('span.disc', null, finished(s) ? ic('ok') : i + 1),
-        h('button.rowb', { onclick: () => { app.look(s.stage_id); app.go('task', { task: (here && w ? w.id : s.task_ids[0]) }); } }, h('span.name', null, h('b', null, s.title), h('span.chips', null, h('em', null, s.kind), here && h('em.today', null, w.started ? (k ? `做完 ${k} 件，共 ${s.task_ids.length} 件` : w.p.status === 'owing' ? '还差一句理由' : '正在学') : '今天从这里开始'), s.optional && h('small', null, '可跳过，用到再补看'))), h('span', null, s.goal), h(here ? 'span.strong' : 'span', null, s.task), h('span', null, s.done_sign))); })), source());
+        h('button.rowb', { onclick: () => { app.look(s.stage_id); if (!s.task_ids.length) return app.go('route', { list: false, why: false, stage: s.stage_id, fly: true }); app.go('task', { task: (here && w ? w.id : s.task_ids[0]) }); } }, h('span.name', null, h('b', null, s.title), h('span.chips', null, h('em', null, s.kind), here && h('em.today', null, w.started ? (k ? `做完 ${k} 件，共 ${s.task_ids.length} 件` : w.p.status === 'owing' ? '还差一句理由' : '正在学') : '今天从这里开始'), s === first && h('em.today', null, '建议从这里开始'), s.optional && h('small', null, '可跳过，用到再补看'))), h('span', null, s.goal), h(here ? 'span.strong' : 'span', null, s.task), h('span', null, s.done_sign))); })), source());
   }
 
   // ------------------------------------------------------------ 任务页
@@ -143,6 +149,7 @@ export function pages(app) {
   }
   function menu() {
     const c = store.cur, old = store.all.filter(s => s !== c); return [h('p.k', null, '演示案例'), h('h2', null, G.case.name), h('p', null, c ? `第 ${c.no} 场，${day(c.started_at)}开始` : '还没有开始'), h('button.plain.wide', { id: 'new-session', onclick: () => app.fresh() }, '新开一场'), h('p.mut', null, '从头再来一遍，以前的记录都会保留。'),
+      R.origin !== 'manual' && [h('p', null, `现在的路线：${R.origin_label}`), h('button.plain.wide', { id: 'to-demo', onclick: () => app.demo() }, '换回人工编排的示范路线')],
       old.length ? h('details', null, h('summary', null, `以前的 ${old.length} 场`), h('ul', null, old.map(s => { const A = s.events.filter(e => e.kind === 'answer'), r = s.events.findLast(e => e.kind === 'reason'); return h('li', { 'data-session': s.session_id }, h('b', null, `第 ${s.no} 场`), h('small', null, day(s.started_at)), h('p', null, A.length ? `作答：${A.map(e => e.data.choice).join('、')}` : '没有作答'), r && h('p', null, `理由：${r.data.text}`)); }))) : null];
   }
   return { now, way, home, panel, list, task, learnPage, guidebar, inRoute, menu, openRoute, learn, stage, T, R, stageOf, reset };

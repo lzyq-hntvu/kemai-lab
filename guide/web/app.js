@@ -65,7 +65,7 @@ async function restore(first) {
   if (to === 'task' || to === 'learn') { if (!X.stageOf(arg)) to = 'route'; else if (to === 'learn' && (!X.T.get(arg).open || store.task(arg).status === 'new')) to = 'task'; }
   if (G && !['home', 'map'].includes(to) && !store.has('route')) await store.add('route');
   Object.assign(S, { view: to, list: q.get('v') === 'list', why: !!q.get('why'), task: arg || null, step: q.get('step'), side: M.N.has(q.get('side')) ? q.get('side') : null });
-  if (to === 'route') S.stage = X.stage(q.get('s')) ? q.get('s') : X.now()?.s.stage_id || X.R.stages[0].stage_id; else if (to === 'task' || to === 'learn') S.stage = X.stageOf(arg).stage_id;
+  if (to === 'route') S.stage = X.stage(q.get('s')) ? q.get('s') : X.now()?.s.stage_id || X.R.start_stage || X.R.stages[0].stage_id; else if (to === 'task' || to === 'learn') S.stage = X.stageOf(arg).stage_id;
   paint();
   if (to === 'map' || to === 'route') { if (M.N.has(n)) openNode(n, true); else if (M.C.has(c)) openChapter(c, true); else shut(true); }
   else if (first || to === 'home') shut(true);
@@ -99,7 +99,7 @@ function hideCard() { if (!card.hidden) { card.hidden = true; M.relayout(); } ch
 /** 切换页面。o 里除了页面状态，还可以说明地图要不要动：home 回全景，fly 去看这一段，keep 保留卡片。 */
 function go(view, o = {}) {
   const swap = view === 'route' && S.view === 'route' && 'list' in o; S.view = view; for (const k of ['stage', 'list', 'why', 'task', 'step', 'side']) if (k in o) S[k] = o[k];
-  if (view === 'route') { if (!('list' in o) && !swap) S.list = false; S.stage ||= X.now()?.s.stage_id || X.R.stages[0].stage_id; }
+  if (view === 'route') { if (!('list' in o) && !swap) S.list = false; S.stage ||= X.now()?.s.stage_id || X.R.start_stage || X.R.stages[0].stage_id; }
   if (view === 'map' && !o.keep) { S.list = S.why = false; hideCard(); M.select(null); } if (view === 'home') { hideCard(); M.select(null); }
   if (view === 'route' && !o.keep && !swap) { hideCard(); pickStage(); } if (view === 'learn') { hideCard(); M.select(X.T.get(S.task).anchor_node); }
   paint(); if (o.reveal) M.setRoute(X.way(), true);
@@ -116,6 +116,8 @@ const app = {
   remember() { if (S.view !== 'learn') sessionStorage.setItem('kemai-at', JSON.stringify(M.v)); },
   back(id) { let v = null; try { v = JSON.parse(sessionStorage.getItem('kemai-at')); } catch { /* 没有记下位置时，去看这一段 */ } go('route', { stage: id, why: false, list: false, ...(v ? { to: v } : { fly: true }) }); },
   async fresh() { await store.fresh(); X.reset(); menu.hidden = true; sessionStorage.removeItem('kemai-at'); S.stage = null; S.list = S.why = false; go('home'); say('新的一场开始了，以前的记录还在。'); },
+  /** 换回示范路线。只在用户点了按钮时发生。 */
+  async demo() { await serverIO.post('plan/select', { route: null }); location.hash = '#/'; location.reload(); },
   book: id => book(D.nodes.find(n => n.id === id).src[0], id),
   /** 学习时在旁边翻开的教材。 */
   reader(id, close) { const n = M.N.get(id), s = n.src[0]; return [h('div.rhead', null, h('h2', null, `教材 P${s.pg}`), h('button.plain', { id: 'close-read', onclick: close }, '看完了，合上')), h('h3', null, n.name), h('p', null, n.def), env.pages ? sheet(s) : absent(s)]; },
@@ -181,7 +183,7 @@ export async function start(io = serverIO) {
   try { [D, env] = await Promise.all([io.get('map'), io.get('env')]); } catch (e) { return fail(e.problems ? e : {}); }
   let lost = null; try { G = await io.get('guide'); store = new Store(io, G, () => paint()); await store.load(); } catch (e) { G = null; lost = e; }
   $('#course').textContent = D.course.replace(/^(.*?)（(.*)）$/, '$1（$2）'); $('#groups').replaceChildren(...GROUPS.map(([t, C]) => h('li.h-' + HUE[C[0]], null, h('i'), t, h('small', null, C.length === 1 ? `第 ${C[0]} 章` : `${C.length} 章`))));
-  mini();
+  mini(); if (G?.route.simulated) { const b = $('#course'); b.after(h('span.simtag', null, '模拟数据')); }
   if (G) X = pages(app); else { S.view = 'map'; document.body.dataset.view = 'map'; for (const e of document.querySelectorAll('[data-go]:not([data-go=map]), #who')) e.hidden = true; }
   side.hidden = !G || location.hash.startsWith('#/map'); if (/^(#\/?)?$/.test(location.hash)) side.className = 'home';
   M = new CourseMap($('#map'), D, { layout, level, view, focus: crumb, rest: () => { if (!boot && onMap()) { save(); } if (!boot) zoomHint(); }, node: id => id === M.sel && !card.hidden ? null : openNode(id), jump, chapter: chapterGo, topic: id => M.goTopic(id), flag: id => app.flag(id), back: () => app.locate(), blank: () => { if (!card.hidden) shut(); },
