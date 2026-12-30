@@ -11,7 +11,7 @@ import urllib.request
 from ..plan.ledger import Stop
 from ..plan.model import Network
 
-BASE = "https://generativelanguage.googleapis.com/v1beta/models/"
+URL = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"      # 官方兼容接口：密钥走 Authorization，可由代理代填
 LEVELS = ("minimal", "low", "medium", "high", "xhigh")
 
 
@@ -30,12 +30,9 @@ class Gemini:
             raise Stop(f"思考强度只能是 {'、'.join(LEVELS)}")
 
     def call(self, run_id, attempt, prompt):
-        body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "store": False,           # 不写入项目的请求日志
-                "generationConfig": {"responseMimeType": "application/json", "thinkingConfig": {"thinkingLevel": self.effort.upper()}}}
-        if self.system:
-            body["systemInstruction"] = {"parts": [{"text": self.system}]}
+        body = {"model": self.model, "reasoning_effort": self.effort, "messages": [*([{"role": "system", "content": self.system}] if self.system else []), {"role": "user", "content": prompt}]}
         key = os.environ.get("GEMINI_API_KEY", "").strip()
-        q = urllib.request.Request(f"{BASE}{self.model}:generateContent", json.dumps(body).encode(), {"Content-Type": "application/json", **({"x-goog-api-key": key} if key else {})})
+        q = urllib.request.Request(URL, json.dumps(body).encode(), {"Content-Type": "application/json", **({"Authorization": f"Bearer {key}"} if key else {})})
         try:
             with urllib.request.urlopen(q, timeout=self.timeout) as r:
                 x = json.loads(r.read())
@@ -53,18 +50,18 @@ class Gemini:
     @staticmethod
     def reason(e, key):
         try:
-            t = json.loads(e.read())["error"]["message"]
-        except (OSError, ValueError, KeyError, TypeError):
+            x = json.loads(e.read())
+            t = (x[0] if isinstance(x, list) else x)["error"]["message"]
+        except (OSError, ValueError, KeyError, TypeError, IndexError):
             t = e.reason
         t = str(t)[:200]
         return t.replace(key, "（密钥）") if key else t
 
     def read(self, x):
-        u, C = x.get("usageMetadata") or {}, x.get("candidates") or [{}]
-        n = lambda k: int(u.get(k) or 0)
-        usd = (n("promptTokenCount") * self.price[0] + (n("candidatesTokenCount") + n("thoughtsTokenCount")) * self.price[1]) / 1e6 if u else None
-        end = C[0].get("finishReason") or (x.get("promptFeedback") or {}).get("blockReason") or "没有返回结果"
-        text = "".join(p.get("text", "") for p in (C[0].get("content") or {}).get("parts") or [] if not p.get("thought"))
-        info = {"usd": usd, "tokens": {"input_tokens": n("promptTokenCount"), "output_tokens": n("candidatesTokenCount"), "thinking_tokens": n("thoughtsTokenCount")}, "models": [str(x.get("modelVersion") or "").removeprefix("models/")],
-                "stop": "max_tokens" if end == "MAX_TOKENS" else "end_turn" if end == "STOP" else "blocked", "why": end}
-        return text, info
+        u, c = x.get("usage") or {}, (x.get("choices") or [{}])[0]
+        a, b = int(u.get("prompt_tokens") or 0), int(u.get("completion_tokens") or 0)
+        out = max(b, int(u.get("total_tokens") or 0) - a)            # 思考按输出计价，但不一定算在 completion_tokens 里
+        end = c.get("finish_reason") or "没有返回结果"
+        info = {"usd": (a * self.price[0] + out * self.price[1]) / 1e6 if a else None, "tokens": {"input_tokens": a, "output_tokens": out},
+                "models": [str(x.get("model") or "").removeprefix("models/")], "stop": {"length": "max_tokens", "stop": "end_turn"}.get(end, "blocked"), "why": end}
+        return (c.get("message") or {}).get("content") or "", info

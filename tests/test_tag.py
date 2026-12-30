@@ -538,18 +538,18 @@ class Money(Base):
         return mock.patch("urllib.request.urlopen", side_effect=out)
 
     @staticmethod
-    def said(t='{"nodes":[],"none":"标题没有说到"}', m="m-1", end="STOP"):
-        return {"candidates": [{"content": {"parts": [{"text": "想法", "thought": True}, {"text": t}]}, "finishReason": end}], "modelVersion": m, "usageMetadata": {"promptTokenCount": 10000, "candidatesTokenCount": 100, "thoughtsTokenCount": 900}}
+    def said(t='{"nodes":[],"none":"标题没有说到"}', m="m-1", end="stop"):
+        return {"choices": [{"message": {"content": t}, "finish_reason": end}], "model": "models/" + m, "usage": {"prompt_tokens": 10000, "completion_tokens": 100, "total_tokens": 11000}}
 
     def test_gemini_call_and_cost(self):
-        with self.gem(self.said(end="RECITATION", t=""), self.said()) as u:
+        with self.gem(self.said(end="content_filter", t=""), self.said()) as u:
             i = run.create("real", ["wz-ds/ep108"], None)
             run.Runner(i).run()
         q = u.call_args[0][0]
         b = json.loads(q.data)
-        self.assertEqual(b["generationConfig"]["thinkingConfig"]["thinkingLevel"], "MEDIUM")
-        self.assertEqual((b["systemInstruction"]["parts"][0]["text"], b["store"], "tools" in b), (ask.SYSTEM, False, False))
-        self.assertIn("RECITATION", b["contents"][0]["parts"][0]["text"])          # 中止后重写一次，并说明原因
+        self.assertEqual((b["model"], b["reasoning_effort"], "tools" in b), ("m-1", "medium", False))
+        self.assertEqual(b["messages"][0], {"role": "system", "content": ask.SYSTEM})
+        self.assertIn("content_filter", b["messages"][1]["content"])          # 中止后重写一次，并说明原因
         self.assertNotIn("secret-k", q.full_url)
         self.assertEqual(self.head(i)["result"]["成功"], 1)
         self.assertEqual(report.account(i)["cost"], {"calls": 2, "usd": .06, "unknown": 0})      # 思考也按输出计价
