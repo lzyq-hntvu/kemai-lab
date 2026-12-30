@@ -1,0 +1,17 @@
+// 渲染方案对比：同一份坐标、同样的 711 个点与名称，分别用 SVG 与 Canvas 连续缩放 15 秒。
+//   node tests/browser/bench_render.js [结果文件]
+// 两种写法都是最直接的实现，未做专门优化，只用来判断 SVG 是否够用。
+const fs=require('fs'),path=require('path'),{chromium}=require('playwright');
+const G=fs.readFileSync(path.join(__dirname,'../../data/guide/geo.json'),'utf8'),OUT=[];
+const page=(mode)=>`<!doctype html><body style="margin:0;overflow:hidden"><script>const G=${G};const MODE='${mode}';
+const W=innerWidth,H=innerHeight,P=r=>r.map(a=>'M'+a.map(p=>p.join(',')).join('L')+'Z').join('');
+let draw;const pts=Object.values(G.pt);const labs=pts.filter(p=>p.lv=='core').slice(0,9999);
+if(MODE=='svg'){document.body.innerHTML='<svg width='+W+' height='+H+'><g id=g>'+[P(G.land),...Object.values(G.ch).map(c=>P(c.poly)),...Object.values(G.mod).map(c=>P(c.poly))].map((d,i)=>'<path d="'+d+'" fill="hsl('+i*20+',50%,92%)" stroke="#9ab" stroke-width="1.5" vector-effect="non-scaling-stroke"/>').join('')+'<path d="M'+G.river.join('L')+'" fill="none" stroke="#A9D6EE" stroke-width="16"/></g><g id=d>'+pts.map(p=>'<g><circle r=6 fill="#AC87C7" stroke="#fff" stroke-width=2 /><text x=10 y=5 font-size=18 stroke="#fff" stroke-width=4 paint-order=stroke>'+p.name+'</text></g>').join('')+'</g></svg>';
+const g=document.getElementById('g'),D=[...document.getElementById('d').children];
+draw=(x,y,k)=>{g.setAttribute('transform','translate('+(W/2-x*k)+','+(H/2-y*k)+') scale('+k+')');D.forEach((e,i)=>{const p=pts[i],a=W/2+(p.x-x)*k,b=H/2+(p.y-y)*k,on=a>-20&&a<W+20&&b>-20&&b<H+20;e.style.display=on?'':'none';if(on){e.setAttribute('transform','translate('+a+','+b+')');e.lastChild.style.display=k>5.5?'':'none'}})}}
+else{const c=document.createElement('canvas');c.width=W;c.height=H;document.body.append(c);const x2=c.getContext('2d',{alpha:false});const S=[P(G.land),...Object.values(G.ch).map(c=>P(c.poly)),...Object.values(G.mod).map(c=>P(c.poly))].map(d=>new Path2D(d)),R=new Path2D('M'+G.river.join('L'));
+draw=(x,y,k)=>{x2.setTransform(1,0,0,1,0,0);x2.fillStyle='#eef3f6';x2.fillRect(0,0,W,H);x2.setTransform(k,0,0,k,W/2-x*k,H/2-y*k);x2.strokeStyle='#9ab';x2.lineWidth=1.5/k;S.forEach((p,i)=>{x2.fillStyle='hsl('+i*20+',50%,92%)';x2.fill(p);x2.stroke(p)});x2.strokeStyle='#A9D6EE';x2.lineWidth=16;x2.stroke(R);x2.setTransform(1,0,0,1,0,0);x2.font='18px sans-serif';x2.lineJoin='round';
+for(const p of pts){const a=W/2+(p.x-x)*k,b=H/2+(p.y-y)*k;if(a<-20||a>W+20||b<-20||b>H+20)continue;x2.beginPath();x2.arc(a,b,6,0,7);x2.fillStyle='#AC87C7';x2.strokeStyle='#fff';x2.lineWidth=2;x2.fill();x2.stroke();if(k>5.5){x2.lineWidth=4;x2.strokeText(p.name,a+10,b+5);x2.fillStyle='#234';x2.fillText(p.name,a+10,b+5)}}}}
+window.run=()=>new Promise(r=>{const T=[];let t0,l;const f=t=>{t0??=t;if(l)T.push(t-l);l=t;const u=(t-t0)/1500,z=Math.abs((u%2)-1),k=1.4*Math.pow(8/1.4,1-z);draw(550,200,k);u<10?requestAnimationFrame(f):r(T)};requestAnimationFrame(f)});
+</script>`;
+(async()=>{const b=await chromium.launch();for(const [w,h] of [[1920,1080],[1366,768]])for(const m of ['svg','canvas']){const p=await b.newPage({viewport:{width:w,height:h}});await p.setContent(page(m));const T=(await p.evaluate(()=>run())).sort((a,b)=>a-b);const q=x=>T[Math.floor(T.length*x)].toFixed(1);OUT.push({分辨率:w+'×'+h,方案:m,帧数:T.length,中位:+q(.5),九五分位:+q(.95),九九分位:+q(.99),最长:+T.at(-1).toFixed(1)});console.log(JSON.stringify(OUT.at(-1)));await p.close()}if(process.argv[2])fs.writeFileSync(process.argv[2],JSON.stringify({浏览器:'Chromium '+b.version(),单位:'毫秒，相邻两帧的间隔',结果:OUT},null,1));await b.close()})()

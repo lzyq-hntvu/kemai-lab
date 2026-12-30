@@ -1,0 +1,9 @@
+{
+  "note": "geo.json 是已冻结的坐标快照，不要手改，也不要用重新生成的结果覆盖",
+  "geo_sha256": "191c0af737d4a06353833ca4dd642960590a5ea1c34798fa48194b40838a3387",
+  "graph_sha256": "e7e530c6a300861293a3b6ff488a07c0b8e0eb6f5e6d1c84c838243227a4d9c0",
+  "canvas": [1100, 600],
+  "tool": "tools/build_geo.py",
+  "shapely": "2.2.0",
+  "numpy": "2.5.3"
+}

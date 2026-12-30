@@ -31,9 +31,9 @@ def main():
         sys.exit(f"端口 {o.port} 无法使用（{e}）。请换一个端口：python run.py --port {o.port + 1}")
     url = f"http://127.0.0.1:{o.port}/"
     if full:
-        print(f"课脉已启动：学习台 {url}　图谱工坊 {url}kg/　v1.0 实验台 {url}lab/\n按 Ctrl+C 停止。", flush=True)
+        print(f"课脉已启动：学习台 {url}　课程地图 {url}guide/　图谱工坊 {url}kg/　v1.0 实验台 {url}lab/\n按 Ctrl+C 停止。", flush=True)
     else:
-        print(f"演示模式：未找到完整课程数据，只提供图谱工坊与示例图谱 {url}kg/\n导入数据的方法见 data/README.md。按 Ctrl+C 停止。", flush=True)
+        print(f"演示模式：未找到完整课程数据，只提供课程地图 {url}guide/ 与图谱工坊 {url}kg/\n导入数据的方法见 data/README.md。按 Ctrl+C 停止。", flush=True)
     if not o.no_browser:
         webbrowser.open(url)
     try:

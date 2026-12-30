@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>课程地图 · 课脉</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 40'><g fill='none' stroke-width='6' stroke-linecap='round'><path d='M4 6C22 6 26 20 40 20' stroke='%23257de0'/><path d='M4 34C22 34 26 20 40 20' stroke='%2300b894'/><path d='M4 20H55' stroke='%23f47230'/></g></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <svg class="logo" viewBox="0 0 60 40" aria-hidden="true"><g fill="none" stroke-width="5.4" stroke-linecap="round"><path d="M4 6C22 6 26 20 40 20" stroke="#257de0"/><path d="M4 34C22 34 26 20 40 20" stroke="#00b894"/><path d="M4 20H55" stroke="#f47230"/></g></svg>
+  <b>课脉</b><i></i><span id="course"></span>
+  <nav><span class="on" aria-current="page">课程地图</span></nav>
+  <div class="find" role="search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>
+    <input id="q" type="text" placeholder="找知识点，如 快速排序" aria-label="找知识点" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits">
+    <ul id="hits" role="listbox" hidden></ul>
+  </div>
+</header>
+<main id="stage">
+  <div id="map"></div>
+  <nav id="crumb" class="panel" aria-label="当前位置" data-occlude></nav>
+  <section id="legend" class="panel" data-occlude data-at="1" aria-label="图例">
+    <h2>这门课长什么样</h2>
+    <ul id="groups"></ul>
+    <ul class="keys">
+      <li><svg viewBox="0 0 34 16"><circle cx="17" cy="8" r="5" fill="#7fa6de"/></svg>一个点是一个知识点</li>
+      <li><svg viewBox="0 0 34 16"><path d="M7 8H27" stroke="#8fa0b5" stroke-width="12" stroke-linecap="round"/><path d="M7 8H27" stroke="#fff" stroke-width="9.6" stroke-linecap="round"/></svg>桥：相邻两章联系较多</li>
+      <li><svg viewBox="0 0 34 16"><path d="M5 8H29" stroke="#a9d6ee" stroke-width="9" stroke-linecap="round"/></svg>河：固定地标，方便认路</li>
+    </ul>
+  </section>
+  <section id="roads" class="panel" data-occlude data-at="3" aria-label="关系图例">
+    <h2>知识关系，不是推荐顺序</h2>
+    <ul>
+      <li><svg viewBox="0 0 44 14"><path d="M2 7H42" class="r-prerequisite"/><path d="M19 2.5L25 7L19 11.5" class="chev"/></svg>先修，箭头指向后学的</li>
+      <li><svg viewBox="0 0 44 14"><path d="M2 7H42" class="r-uses"/></svg>用到、实现等</li>
+      <li><svg viewBox="0 0 44 14"><path d="M2 7H42" class="r-is_a"/></svg>属于</li>
+      <li><svg viewBox="0 0 44 14"><path d="M2 7H42" class="r-contrasts"/></svg>对比</li>
+    </ul>
+  </section>
+  <div id="tools">
+    <div id="mini" data-occlude data-at="2 3" role="img" aria-label="小地图，方框是当前看到的范围"></div>
+    <div id="zoom" class="panel" data-occlude>
+      <button id="in" title="放大（+）" aria-label="放大"><svg viewBox="0 0 24 24"><path d="M12 5V19M5 12H19"/></svg></button>
+      <span id="lv" aria-live="polite"></span>
+      <button id="out" title="缩小（-）" aria-label="缩小"><svg viewBox="0 0 24 24"><path d="M5 12H19"/></svg></button>
+      <button id="home" title="回全景（0）" aria-label="回全景"><svg viewBox="0 0 24 24"><path d="M4 11L12 4L20 11V20H14.5V14H9.5V20H4Z"/></svg></button>
+    </div>
+  </div>
+  <aside id="card" data-occlude hidden aria-label="说明"></aside>
+  <div id="tip" role="tooltip" hidden></div>
+  <div id="fail" hidden role="alert"></div>
+</main>
+<dialog id="book"><button class="x" aria-label="关闭">×</button><h2></h2><div class="pg"><img alt="教材原页"></div></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

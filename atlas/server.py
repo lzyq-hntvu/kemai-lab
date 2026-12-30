@@ -1,4 +1,4 @@
-"""课脉 v1.2 服务：/ 为学习台，/lab/ 为 v1.0 实验台，/kg/ 为图谱工坊。
+"""课脉 v1.2 服务：/ 为学习台，/lab/ 为 v1.0 实验台，/kg/ 为图谱工坊，/guide/ 为 2.0 课程地图。
 
 完整课程数据属于私有资产，不随仓库分发。缺少时自动进入演示模式：只提供图谱工坊与公开教材的示例图谱。
 """
@@ -7,6 +7,7 @@ import os
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
+from guide import server as guide
 from kgbuild import view
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -62,24 +63,24 @@ def serve(port):
 
         class H(study.H):
             def do_GET(self):
-                kg(self, "GET") or super().do_GET()
+                guide.handle(self, "GET", BUILDS) or kg(self, "GET") or super().do_GET()
 
             def do_POST(self):
-                kg(self, "POST") or super().do_POST()
+                guide.handle(self, "POST") or kg(self, "POST") or super().do_POST()
         s = study.serve(port)
         s.RequestHandlerClass = H
         return s, True
 
     class D(BaseHTTPRequestHandler):
         def do_GET(self):
-            if not kg(self, "GET"):
+            if not (guide.handle(self, "GET", BUILDS) or kg(self, "GET")):
                 self.send_response(302)
                 self.send_header("Location", "/kg/")
                 self.send_header("Content-Length", "0")
                 self.end_headers()
 
         def do_POST(self):
-            kg(self, "POST") or self.send_error(404)
+            guide.handle(self, "POST") or kg(self, "POST") or self.send_error(404)
 
         def log_message(self, *a):
             pass
