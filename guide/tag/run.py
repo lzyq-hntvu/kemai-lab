@@ -16,7 +16,7 @@ from .. import log
 from ..plan import model
 from ..plan.ledger import Ledger, Stop
 from ..plan.run import alone
-from . import ask, check, library, sim
+from . import ask, check, gemini, library, sim
 from .store import DB, Err, dump, sha
 
 NET, FIX, RESERVE = 2, 1, .5         # 网络错误最多重发 2 次；结构不合格最多重写 1 次；金额不明的调用按此预留
@@ -34,6 +34,8 @@ def authorization():
     a = json.loads(f.read_text(encoding="utf-8")) if f.is_file() else None
     if not a or not all(a.get(k) for k in ("model", "effort", "usd", "calls", "by")):
         miss.append("负责人还没有批准模型与额度")
+    elif a.get("provider") == "gemini" and not all(isinstance(a.get(k), (int, float)) and a[k] > 0 for k in ("price_in", "price_out")):
+        miss.append("授权中没有写明 Gemini 的单价，无法控制金额")
     if os.environ.get("KEMAI_TAG_LOCK"):
         miss.append("本机设置了 KEMAI_TAG_LOCK，不允许真实调用")
     return a, miss
@@ -118,7 +120,7 @@ class Runner:
                 raise Stop("还不能进行真实标注：" + "；".join(miss))
             if self.b["model"] and (self.b["model"], self.b["effort"]) != (a["model"], a["effort"]):
                 raise Stop("批次登记的模型与当前授权不同，请新建一批")
-            backend = backend or model.Claude(a["model"], a["effort"], 900, ask.SYSTEM)
+            backend = backend or (gemini.Gemini(a["model"], a["effort"], (a["price_in"], a["price_out"]), 900, ask.SYSTEM) if a.get("provider") == "gemini" else model.Claude(a["model"], a["effort"], 900, ask.SYSTEM))
         if self.world == "sim" and backend and not backend.simulated:
             raise Stop("模拟批次不能调用真实模型")
         self.be = backend or sim.Backend()
@@ -207,6 +209,8 @@ class Runner:
             try:
                 if info.get("stop") == "max_tokens":
                     raise Invalid("输出过长被截断")
+                if info.get("stop") == "blocked":
+                    raise Invalid(f"模型中止了输出（{info.get('why')}）")
                 out, err = judge(text), ""
             except Invalid as e:
                 out, err = None, str(e)[:1500]

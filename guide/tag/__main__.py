@@ -4,6 +4,7 @@
   python -m guide.tag import wz-ds/ep140 文件      导入转写（SRT，或带 segments 的 JSON）；--tool 注明转写工具
   python -m guide.tag estimate                    不调用模型，估算首批的次数与费用
   python -m guide.tag authorize --model M --effort E --usd N --calls N --by 姓名     由负责人执行
+                                                  用 Gemini 时另加 --provider gemini --price-in N --price-out N（每百万 token 美元）
   python -m guide.tag batch [资源编号…] [--pilot 编号…]   建批次；不写编号时为首批 20 条，试点为约定的 4 条
   python -m guide.tag run 批次 [--retry]           处理到试点结束或全部完成；中断后重跑同一命令即可续做
   python -m guide.tag approve 批次 [--no 原因]     教师认可试点（或不认可）
@@ -21,7 +22,7 @@ from pathlib import Path
 
 from .. import data
 from ..plan.ledger import Stop
-from . import ask, library, report, review, run
+from . import ask, gemini, library, report, review, run
 from .store import DB, Err
 
 
@@ -53,6 +54,9 @@ def main(argv=None):
     p.add_argument("--csv", default=None)
     for f in ("tool", "model", "effort", "by"):
         p.add_argument("--" + f, default=None)
+    p.add_argument("--provider", choices=["claude", "gemini"], default="claude")
+    p.add_argument("--price-in", type=float)
+    p.add_argument("--price-out", type=float)
     p.add_argument("--usd", type=float)
     p.add_argument("--calls", type=int)
     a = p.parse_args(argv)
@@ -69,15 +73,22 @@ def main(argv=None):
         if len(a.args) != 2:
             sys.exit("用法：python -m guide.tag import 资源编号 文件")
         e = library.bring(a.args[0], a.args[1], a.tool)
-        print(f"已导入 {len(e['segs'])} 段，{e['segs'][0]['s']}–{e['segs'][-1]['e']} 秒。工具：{e['tool']}。没有调用模型。")
+        r, z = library.get(a.args[0]), e["segs"][-1]["e"]
+        print(f"已导入 {len(e['segs'])} 段，{e['segs'][0]['s']}–{z} 秒。工具：{e['tool']}。没有调用模型。")
+        if not r["segment"] and r["seconds"] - z > 60:
+            print(f"注意：这一讲长 {r['seconds']} 秒，转写在 {z} 秒就结束了，可能不完整。")
     elif a.what == "estimate":
         R = {r: size(r) for r in lib if lib[r]["medium"] != "other"}
         print(json.dumps({"pilot": {r: R[r] for r in first}, "rest": {r: x for r, x in R.items() if r not in first}}, ensure_ascii=False, indent=1))
     elif a.what == "authorize":
         if not all((a.model, a.effort, a.usd, a.calls, a.by)):
             sys.exit("需要写明 --model --effort --usd --calls --by")
+        if a.provider == "gemini" and not (a.price_in and a.price_out):
+            sys.exit("Gemini 的接口不返回金额，请写明 --price-in 与 --price-out（每百万 token 的美元标价）")
+        if a.provider == "gemini" and a.effort not in gemini.LEVELS:
+            sys.exit(f"思考强度只能是 {'、'.join(gemini.LEVELS)}")
         run.home().mkdir(parents=True, exist_ok=True)
-        (run.home() / "authorization.json").write_text(json.dumps({**{k: getattr(a, k) for k in ("model", "effort", "usd", "calls", "by")}, "at": time.time()}, ensure_ascii=False, indent=1), encoding="utf-8")
+        (run.home() / "authorization.json").write_text(json.dumps({**{k: getattr(a, k) for k in ("provider", "model", "effort", "price_in", "price_out", "usd", "calls", "by")}, "at": time.time()}, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"已登记：标价不超过 {a.usd} 美元，调用不超过 {a.calls} 次（重试计入）。此时还没有调用模型。")
     elif a.what == "batch":
         L = a.args or [r for r in lib if lib[r]["medium"] != "other"]

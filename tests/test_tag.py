@@ -10,7 +10,7 @@ from unittest import mock
 from guide import content, log
 from guide.plan import model
 from guide.plan.ledger import Stop
-from guide.tag import ask, check, library, report, review, run, sim, web
+from guide.tag import ask, check, gemini, library, report, review, run, sim, web
 from guide.tag.store import DB, Err
 from kgbuild.llm import Invalid
 
@@ -517,6 +517,62 @@ class Money(Base):
         with self.assertRaises(Stop):                            # 金额不明的不当作 0
             run.Runner(run.create("sim", [OTHER], None), Dear(), limits={"usd": 1.6, "calls": 99}).run()
         self.assertFalse((Path(self.d) / "plan").exists())       # 不占用规划的台账
+
+    def gem(self, *R):
+        """替身：依次返回写定的内容或错误，不联网。"""
+        import io, urllib.error
+        out = []
+        for x in R:
+            if isinstance(x, tuple):
+                out.append(urllib.error.HTTPError("u", x[0], "x", {}, io.BytesIO(json.dumps({"error": {"message": x[1]}}).encode())))
+            elif isinstance(x, Exception):
+                out.append(x)
+            else:
+                m = mock.MagicMock()
+                m.__enter__.return_value.read.return_value = json.dumps(x).encode()
+                out.append(m)
+        self.auth(provider="gemini", price_in=2, price_out=10)
+        os.environ.pop("KEMAI_TAG_LOCK", None)
+        os.environ["GEMINI_API_KEY"] = "secret-k"
+        self.addCleanup(os.environ.pop, "GEMINI_API_KEY", None)
+        return mock.patch("urllib.request.urlopen", side_effect=out)
+
+    @staticmethod
+    def said(t='{"nodes":[],"none":"标题没有说到"}', m="m-1", end="STOP"):
+        return {"candidates": [{"content": {"parts": [{"text": "想法", "thought": True}, {"text": t}]}, "finishReason": end}], "modelVersion": m, "usageMetadata": {"promptTokenCount": 10000, "candidatesTokenCount": 100, "thoughtsTokenCount": 900}}
+
+    def test_gemini_call_and_cost(self):
+        with self.gem(self.said(end="RECITATION", t=""), self.said()) as u:
+            i = run.create("real", ["wz-ds/ep108"], None)
+            run.Runner(i).run()
+        q = u.call_args[0][0]
+        b = json.loads(q.data)
+        self.assertEqual(b["generationConfig"]["thinkingConfig"]["thinkingLevel"], "MEDIUM")
+        self.assertEqual((b["systemInstruction"]["parts"][0]["text"], b["store"], "tools" in b), (ask.SYSTEM, False, False))
+        self.assertIn("RECITATION", b["contents"][0]["parts"][0]["text"])          # 中止后重写一次，并说明原因
+        self.assertNotIn("secret-k", q.full_url)
+        self.assertEqual(self.head(i)["result"]["成功"], 1)
+        self.assertEqual(report.account(i)["cost"], {"calls": 2, "usd": .06, "unknown": 0})      # 思考也按输出计价
+        self.assertFalse(any(b"secret-k" in f.read_bytes() for f in Path(self.d).rglob("*") if f.is_file()))
+
+    def test_gemini_refusal_stops_at_once(self):
+        for say in ("API key secret-k not valid", "User location is not supported"):
+            with self.gem((400, say)) as u, self.assertRaises(Stop) as e:
+                run.Runner(run.create("real", ["wz-ds/ep108"], None)).run()
+            self.assertEqual(u.call_count, 1)
+            self.assertNotIn("secret-k", str(e.exception))
+
+    def test_gemini_retries_and_mismatch(self):
+        with self.gem((429, "slow"), TimeoutError("t"), self.said()), mock.patch("time.sleep"):
+            i = run.create("real", ["wz-ds/ep108"], None)
+            run.Runner(i).run()
+        self.assertEqual((self.head(i)["result"]["成功"], report.account(i)["cost"]["unknown"]), (1, 1))     # 超时可能已计费
+        with self.gem(self.said(m="m-2")), self.assertRaises(Stop):
+            run.Runner(run.create("real", ["wz-ds/ep053"], None)).run()
+
+    def test_gemini_needs_prices(self):
+        self.auth(provider="gemini")
+        self.assertTrue(any("单价" in x for x in run.authorization()[1]))
 
     def test_model_mismatch_stops(self):
         self.auth()
