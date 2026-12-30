@@ -1,0 +1,28 @@
+{
+ "part": "video",
+ "at": "2026-12-30T09:33:01.529Z",
+ "checks": [
+  {
+   "id": "LEARN-09",
+   "name": "断网时播放本机第 160 集，可拖动进度（测试画面）",
+   "pass": true,
+   "info": [
+    0.49,
+    45.4,
+    60,
+    0
+   ]
+  },
+  {
+   "id": "学习页",
+   "name": "翻开教材时视频不中断",
+   "pass": true
+  },
+  {
+   "id": "LEARN-09",
+   "name": "文件移走后改用 B 站嵌入",
+   "pass": true,
+   "info": "https://player.bilibili.com/player.html?bvid=BV17t411v7Sh&autoplay=1&danmaku=0&high_quality=1"
+  }
+ ]
+}

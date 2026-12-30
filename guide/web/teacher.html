@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>资源标注 · 课脉</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 40'><g fill='none' stroke-width='6' stroke-linecap='round'><path d='M4 6C22 6 26 20 40 20' stroke='%23257de0'/><path d='M4 34C22 34 26 20 40 20' stroke='%2300b894'/><path d='M4 20H55' stroke='%23f47230'/></g></svg>">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="teacher.css">
+</head>
+<body>
+<header>
+  <a id="logo" href="./#/" target="kemai-student" aria-label="去学生端" title="去学生端"><svg class="logo" viewBox="0 0 60 40" aria-hidden="true"><g fill="none" stroke-width="5.4" stroke-linecap="round"><path d="M4 6C22 6 26 20 40 20" stroke="#257de0"/><path d="M4 34C22 34 26 20 40 20" stroke="#00b894"/><path d="M4 20H55" stroke="#f47230"/></g></svg>
+  <b>课脉</b></a><i></i><span id="course">教师端</span>
+  <nav aria-label="教师端页面"></nav>
+  <div id="world" role="group" aria-label="数据范围"></div>
+</header>
+<div id="sim" hidden role="note"><b>模拟练习</b><span>原文、标签和结果都是手写示例，用来熟悉流程。它们不是老师原话，也不是模型输出，只能发布到本场。</span></div>
+<main id="t"></main>
+<div id="toast" role="status" hidden></div>
+<dialog id="dlg"><button class="x" aria-label="关闭">×</button><h2></h2><div class="in"></div></dialog>
+<script type="module">import { start } from './teacher.js'; start();</script>
+</body>
+</html>

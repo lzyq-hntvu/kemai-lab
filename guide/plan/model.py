@@ -22,13 +22,13 @@ class Claude:
     """本机已登录的 Claude 命令行。不设备用模型：中途换模型会使两组不可比。"""
     simulated = False
 
-    def __init__(self, model, effort, timeout=1500):
-        self.model, self.effort, self.timeout = model, effort, timeout
+    def __init__(self, model, effort, timeout=1500, system=None):
+        self.model, self.effort, self.timeout, self.system = model, effort, timeout, system or inputs.SYSTEM
 
     def call(self, run_id, attempt, prompt):
         msg = {"type": "user", "message": {"role": "user", "content": [{"type": "text", "text": prompt}]}}
         cmd = [shutil.which("claude") or "claude", "-p", "--model", self.model, "--effort", self.effort, "--input-format", "stream-json", "--output-format", "stream-json", "--verbose", "--tools", "",
-               "--system-prompt", inputs.SYSTEM, "--setting-sources", "", "--strict-mcp-config", "--no-session-persistence", "--disable-slash-commands"]
+               "--system-prompt", self.system, "--setting-sources", "", "--strict-mcp-config", "--no-session-persistence", "--disable-slash-commands"]
         try:
             with tempfile.TemporaryDirectory(prefix="kemai-plan-") as d:             # 空目录：不让命令行读到项目文件
                 r = subprocess.run(cmd, input=json.dumps(msg), capture_output=True, text=True, encoding="utf-8", cwd=d, timeout=self.timeout)

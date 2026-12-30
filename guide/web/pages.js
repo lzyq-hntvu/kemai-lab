@@ -1,12 +1,16 @@
 // 首页、我的路线、任务与学习。地图由 app.js 提供，这里只请求它移动，不直接改动它。
 import { $, h, ic } from './dom.js';
+import { why, proof, clock } from './reason.js';
 const mmss = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`, day = t => { const d = new Date(t * 1000), z = n => String(n).padStart(2, '0'); return `${d.getMonth() + 1} 月 ${d.getDate()} 日 ${z(d.getHours())}:${z(d.getMinutes())}`; };
 const STATUS = { new: '还没开始', learning: '正在学', owing: '还差一句理由', done: '做完了' };
 
 export function pages(app) {
-  const { G, D, S, store, env } = app, R = G.route, T = new Map(G.tasks.map(t => [t.task_id, t])), RES = new Map(G.resources.map(r => [r.resource_id, r])), N = new Map(D.nodes.map(n => [n.id, n]));
+  const { G, D, S, store, env } = app, R = G.route, T = new Map(G.tasks.map(t => [t.task_id, t])), N = new Map(D.nodes.map(n => [n.id, n]));
+  let RES; const sync = () => { RES = new Map(G.resources.map(r => [r.resource_id, r])); }; sync();
   const stage = id => R.stages.find(s => s.stage_id === id), no = s => R.stages.indexOf(s) + 1, stageOf = t => R.stages.find(s => s.task_ids.includes(t)), src = id => N.get(id).src[0], P = id => `P${src(id)?.pg}`;
-  const videos = id => Object.values(G.tags).filter(t => t.nodes.some(n => n.id === id && n.role === '主要讲')).map(t => RES.get(t.resource_id));
+  /** 已发布标签写明“主要讲”这个知识点的资源。片段跟着整讲走，单独列出。 */
+  const about = id => Object.values(G.tags).filter(t => t.nodes.some(n => n.id === id && n.role === '主要讲')).map(t => RES.get(t.resource_id)).filter(Boolean);
+  const videos = id => about(id).filter(r => r.bvid);
   const source = () => h('p.src', null, `${R.origin_label} · 第 ${R.version} 版${R.run_at ? ` · ${new Date(R.run_at * 1000).getMonth() + 1} 月 ${new Date(R.run_at * 1000).getDate()} 日运行` : ''}${R.checked ? '' : ' · 待教师审定'}`);
   /** 规划建议的起点。示范路线由起始任务决定，这里为空。 */
   const first = R.start_task ? null : stage(R.start_stage);
@@ -70,15 +74,32 @@ export function pages(app) {
   // ------------------------------------------------------------ 任务页
   const chips = t => t.numbers && h('div.nums', null, t.numbers.map(n => h(t.wrong.includes(n) ? 'b' : 'span', null, n)));
   const cite = (i, txt) => h('button.cite', { 'data-book': i, onclick: () => app.book(i) }, txt || [N.get(i).name, h('small', null, `${src(i).sec}，${P(i)}`)]);
-  /** 推荐理由 = H 的需求 + 已有标签 + 今天的任务。没有标签就不给理由。 */
-  const TOPIC = { 逐趟过程: '逐趟讲解过程', 比较次数: '讲比较次数', 移动次数: '讲移动次数', 代码实现: '讲怎样写成代码', 稳定性: '讲稳定性', 适用条件: '讲什么时候适用', 例题讲解: '讲例题' }, FIT = { 第一次弄懂原因: '适合先弄懂原因', 看完就练: '看完就能练', 比较选择: '适合比较着选', 考前回顾: '适合快速回顾' };
-  function reason(r, t) { const g = G.tags[r.resource_id]; if (!g || !g.topics.length) return null; const a = g.topics.map(x => TOPIC[x] || x), f = g.fit.map(x => FIT[x] || x); return `${G.case.need.text}。这一讲${a[0]}${a.length > 1 ? '，也' + a.slice(1).join('、') : ''}${f.length ? '，' + f[0] : ''}${g.topics.includes('比较次数') && t.use ? '，' + t.use : ''}。`; }
+  const reason = (r, t) => why(G, G.tags[r.resource_id], t, r);
   function basis(r) {
-    const g = G.tags[r.resource_id], box = h('dl.basis', { hidden: '' }, h('dt', null, 'H 说过'), h('dd', null, `“${G.case.need.from}”`), h('dt', null, '视频标签'), h('dd', null, `${[...g.topics, ...g.fit].join('、')}（第 ${g.version} 版，${g.editor}）`), h('dt', null, '依据'), h('dd', null, g.evidence.map(e => e.text).join('；')), h('dt', null, '核对'), h('dd', null, g.checked ? '教师已看过视频' : '还没有请教师看过视频核对'));
+    const g = G.tags[r.resource_id], names = [...g.topics, ...g.fit], E = g.evidence.filter(e => !e.field || names.includes(e.value)), L = E.filter((e, i) => !e.field || E.findIndex(x => x.value === e.value) === i);
+    const box = h('dl.basis', { hidden: '' }, h('dt', null, 'H 说过'), h('dd', null, `“${G.case.need.from}”`), h('dt', null, '资源标签'), h('dd', null, `${names.join('、')}（第 ${g.version} 版，${g.editor}）`),
+      h('dt', null, '依据'), L.map(e => h('dd', null, e.field && h('b', null, `${e.value}：`), proof(e))), h('dt', null, '核对'), h('dd', null, g.simulated ? '模拟数据：摘录是手写示例，不是老师原话' : g.checked ? '教师已逐条核对' : '还没有请教师看过视频核对'));
     return [h('button.link', { 'aria-expanded': 'false', onclick: e => { box.hidden = !box.hidden; e.currentTarget.setAttribute('aria-expanded', String(!box.hidden)); } }, '依据'), box];
   }
+  const link = r => r.segment ? `${r.url}?t=${Math.floor(r.segment[0])}` : r.url, span = r => r.segment ? `${clock(r.segment[0])}–${clock(r.segment[1])}` : r.pages ? `P${r.pages[0]}${r.pages[1] > r.pages[0] ? '–' + r.pages[1] : ''}` : mmss(r.seconds);
+  const from = r => r.medium === 'book' ? '教材' : r.parent_id ? `${r.teacher} · ${RES.get(r.parent_id)?.title || r.course}` : `${r.teacher} · ${r.school}`;
+  const mock = r => G.tags[r.resource_id]?.simulated && h('em.mock', null, '模拟数据');
+  /** 打开一条资源：教材翻到那一页；本页正在放的视频直接跳过去；其他去 B 站。 */
+  const open1 = (r, t) => r.medium === 'book' ? h('button.cite', { onclick: () => app.book(G.tags[r.resource_id].nodes.find(n => n.role === '主要讲')?.id || t.anchor_node) }, `看教材 ${span(r)}`)
+    : t && r.parent_id === t.watch && t.open ? h('button.cite', { 'data-clip': r.resource_id, onclick: () => clip(r, t) }, ic('play'), `从 ${clock(r.segment[0])} 看起`) : h('a.cite', { href: link(r), target: '_blank', rel: 'noopener' }, r.segment ? `去 B 站，从 ${clock(r.segment[0])} 看起` : '去 B 站看', ic('out'));
+  /** 今天的任务还可以看什么：只用已发布标签挑选，主视频与没有主题标签的不列。 */
+  function also(t) {
+    const want = new Set([t.anchor_node, ...t.related_nodes]), score = r => { const g = G.tags[r.resource_id]; return (g.nodes.some(n => n.id === t.anchor_node && n.role === '主要讲') ? 4 : 0) + (t.use && g.topics.includes('比较次数') ? 2 : 0) + (g.fit.includes('第一次弄懂原因') ? 1 : 0); };
+    return [...RES.values()].filter(r => r.resource_id !== t.watch && G.tags[r.resource_id]?.topics.length && G.tags[r.resource_id].nodes.some(n => want.has(n.id) && n.role === '主要讲')).map(r => [score(r), r]).sort((a, b) => b[0] - a[0]).slice(0, 3).map(x => x[1]);
+  }
+  const more = t => { const L = also(t); return L.length ? [h('h3.sec', null, '还可以看', h('small', null, '按教师发布的标签挑选')), h('ul.also', { id: 'also' }, L.map(r => h('li', { 'data-res': r.resource_id }, h('div', null, h('b', null, r.title), h('small', null, `${r.kind} · ${from(r)} · ${span(r)}`), mock(r)), h('p', null, reason(r, t).split('。').slice(1).join('。')), h('div.do', null, open1(r, t), basis(r)))))] : null; };
+  /** 知识点卡片里的资源。 */
+  function resources(id) {
+    const L = about(id).filter(r => !r.parent_id || !about(id).some(x => x.resource_id === r.parent_id)); if (!L.length) return null;
+    return h('section.grp.res', null, h('h3', null, '讲它的资源', h('small', null, '教师发布的标签')), L.map(r => h('div.it', { 'data-res': r.resource_id }, h('div', null, h('b', null, r.title), h('small', null, `${r.kind} · ${span(r)}`), mock(r)), h('p', null, [...G.tags[r.resource_id].topics, ...G.tags[r.resource_id].fit].join('、')), open1(r, { anchor_node: id }))));
+  }
   const poster = r => h('span.poster', null, [22, 33, 45, 62, 54, 74, 86, 100].map((v, i) => h('i' + (i === 4 ? '.k' : ''), { style: `height:${v * .62}%` })), h('span.pb', null, ic('play')));
-  const tags = r => { const g = G.tags[r.resource_id]; return h('p.tags', null, h('span', null, r.kind), [...(g?.topics || []), ...(g?.fit || [])].map(x => h('span', null, x)), g && !g.checked && (g.topics.length + g.fit.length) ? h('small', null, '初始标签，待教师核对') : null); };
+  const tags = r => { const g = G.tags[r.resource_id]; return h('p.tags', null, h('span', null, r.kind), g?.simulated && h('em.mock', null, '模拟数据'), [...(g?.topics || []), ...(g?.fit || [])].map(x => h('span', null, x)), g && !g.checked && (g.topics.length + g.fit.length) ? h('small', null, '初始标签，待教师核对') : null); };
   function task() {
     const t = T.get(S.task), s = stageOf(t.task_id), w = now(), mine = w?.id === t.task_id, p = store.task(t.task_id);
     const side = h('div.side', null, h('button.link.back', { onclick: () => app.go('route', { list: true }) }, ic('prev'), `全部 ${R.stages.length} 段`), h('div.stagehead', null, h('span.disc', null, no(s)), h('h2', null, s.title)),
@@ -88,20 +109,24 @@ export function pages(app) {
     return h('div.split', null, side, h('div.main', null, head, chips(t), p.status === 'owing' && h('p.owe', null, '还差一句理由。写完这件事才算做完。'), p.status === 'done' && h('div.mine', null, h('small', null, '你写下的理由'), h('p', null, p.reason)),
       v ? [h('h3.sec', null, '先看'), h('div.video', null, h('button.thumb', { 'aria-label': `去看 ${v.title}`, onclick: () => learn(t.task_id, 'watch') }, poster(v)), h('div', null, h('h2', null, v.title), h('p.by', null, `${v.teacher} · ${v.school}`, h('span', null, mmss(v.seconds))), tags(v), reason(v, t) && h('div.whyv', null, h('p', null, ic('chat'), h('b', null, '为什么给你这条：'), reason(v, t)), basis(v)))),
         h('h3.sec', null, '再读和练'), h('div.two', null, h('div.box', null, h('span.rd', null, ic('book')), h('div', null, h('h2', null, '对照教材'), t.read.map(i => cite(i)))), h('div.box', null, h('span.rd', null, ic('pen')), h('div', null, h('h2', null, '练一题'), h('p', null, '同一组数，两种排序各比几次'), h('p.mut', null, '看完就做，做完回到路线')))),
-        h('p.more', null, ic('help'), '忘了怎么数循环次数？', cite(t.refresh, `补看“${N.get(t.refresh).name}”${P(t.refresh)}`), t.more.map(i => RES.get(i)).map(r => [h('span', null, '想看简单选择？'), h('a', { href: r.url, target: '_blank', rel: 'noopener' }, `${r.teacher} 8.4，${mmss(r.seconds)}`, ic('out'))]))]
+        more(t), h('p.more', null, ic('help'), '忘了怎么数循环次数？', cite(t.refresh, `补看“${N.get(t.refresh).name}”${P(t.refresh)}`), t.more.map(i => RES.get(i)).map(r => [h('span', null, '想看简单选择？'), h('a', { href: r.url, target: '_blank', rel: 'noopener' }, `${r.teacher} 8.4，${mmss(r.seconds)}`, ic('out'))]))]
         : [t.note && h('p.note', null, t.note), h('h3.sec', null, t.book ? '看教材' : '会学到'), h('ul.cards', null, [t.anchor_node, ...t.related_nodes].map(i => h('li', null, h('b', null, N.get(i).name), h('p', null, N.get(i).def), h('div', null, cite(i, `教材 ${P(i)}`), h('button.cite', { onclick: () => app.go('map', { node: i }) }, '在地图上看'), h('small', null, videos(i).length ? '有视频' : '暂无视频'))))),
           !t.book && w && w.id !== t.task_id && h('p.note', null, `这件事还没有做好练习，先看看要学什么。${w.p.status === 'done' ? '' : `现在可以做的是“${w.task.title}”。`}`)]));
   }
 
   // ------------------------------------------------------------ 学习页
   const learn = async (id, at) => { const t = T.get(id); if (!t?.open) return; if (store.learning !== id) await store.add('start', id); app.remember(); const p = store.task(id); app.go('learn', { task: id, step: at || (p.step === 'done' ? 'practice' : p.step === 'reason' ? 'practice' : p.step), side: null, stage: stageOf(id).stage_id }); };
+  const clip = async (r, t) => { watching = 'video'; if (S.view !== 'learn' || S.step !== 'watch') await learn(t.task_id, 'watch'); player?.seek(r.segment[0]); };
   let player = null, draft = {}, watching = 'video';   // 播放器留用同一个元素，换右侧内容时不打断播放
   function video(r) {
-    if (player?.r === r) return player.el; const el = h('div.screen'); player = { r, el };
+    if (player?.r === r) return player.el; const el = h('div.screen'); let from0 = 0; player = { r, el, seek: null };
     const trouble = m => { el.replaceChildren(h('div.msg', null, h('b', null, m), h('p', null, '可以先看教材，或者看本页的逐步演示，一样能做后面的题。'), h('div', null, h('button.go', { onclick: () => { watching = 'steps'; app.paint(); } }, '看逐步演示'), h('button.plain', { onclick: () => { app.go('learn', { side: T.get(S.task).anchor_node }); } }, `看教材 ${P(T.get(S.task).anchor_node)}`)))); };
-    const web = () => { if (!navigator.onLine) return trouble('现在没有联网，视频打不开'); el.replaceChildren(h(env.embed === false ? 'a.start' : 'button.start', env.embed === false ? { href: r.url, target: '_blank', rel: 'noopener' } : { onclick: () => navigator.onLine ? el.replaceChildren(h('iframe', { src: `https://player.bilibili.com/player.html?bvid=${r.bvid}&autoplay=1&danmaku=0&high_quality=1`, allow: 'autoplay; fullscreen', allowfullscreen: '', title: r.title, referrerpolicy: 'no-referrer' })) : trouble('现在没有联网，视频打不开') }, poster(r), h('span.cap', null, env.embed === false ? '去 B 站看这一讲' : '点这里播放', h('small', null, '来自 B 站，需要联网')))); };
-    if (env.videos?.includes(r.resource_id)) { const v = h('video', { controls: '', preload: 'metadata', src: `media/${r.resource_id}` }); v.addEventListener('error', web); el.append(v); } else web(); return el;
+    const frame = () => navigator.onLine ? el.replaceChildren(h('iframe', { src: `https://player.bilibili.com/player.html?bvid=${r.bvid}&autoplay=1&danmaku=0&high_quality=1${from0 ? `&t=${Math.floor(from0)}` : ''}`, allow: 'autoplay; fullscreen', allowfullscreen: '', title: r.title, referrerpolicy: 'no-referrer' })) : trouble('现在没有联网，视频打不开');
+    const web = () => { player.seek = s => { from0 = s; env.embed === false ? window.open(`${r.url}?t=${Math.floor(s)}`, '_blank', 'noopener') : frame(); }; if (!navigator.onLine) return trouble('现在没有联网，视频打不开'); el.replaceChildren(h(env.embed === false ? 'a.start' : 'button.start', env.embed === false ? { href: r.url, target: '_blank', rel: 'noopener' } : { onclick: frame }, poster(r), h('span.cap', null, env.embed === false ? '去 B 站看这一讲' : '点这里播放', h('small', null, '来自 B 站，需要联网')))); };
+    if (env.videos?.includes(r.resource_id)) { const v = h('video', { controls: '', preload: 'metadata', src: `media/${r.resource_id}` }); v.addEventListener('error', web); el.append(v); player.seek = s => { const go = () => { v.currentTime = s; v.play().catch(() => {}); }; v.readyState ? go() : v.addEventListener('loadedmetadata', go, { once: true }); }; } else web(); return el;
   }
+  /** 这一讲里与今天任务有关的片段。 */
+  const pieces = t => { const want = new Set([t.anchor_node, ...t.related_nodes]), L = [...RES.values()].filter(r => r.parent_id === t.watch && G.tags[r.resource_id]?.nodes.some(n => want.has(n.id) && n.role === '主要讲')); return L.length ? h('div.pieces', null, h('small', null, '要紧的几段', mock(L[0])), L.map(r => h('button', { 'data-clip': r.resource_id, onclick: () => clip(r, t) }, h('span', null, clock(r.segment[0])), r.title))) : null; };
   const reset = () => { draft = {}; player = demo = live = null; watching = 'video'; };
   let live = null;   // 看视频时只换右侧一栏：移动播放器所在的元素会让播放从头开始
   let demo = null; function steps(t) { return (demo?.t === t ? demo : demo = { t, el: stepper(t) }).el; }
@@ -111,7 +136,7 @@ export function pages(app) {
     const bar = h('div.bar', null, h('button.backto', { id: 'back', onclick: back }, ic('prev'), '回到我的路线'), h('b', null, `第 ${no(s)} 段 · ${t.title}`), h('div.sts', null, st('watch', 1, '看视频', can), h('hr'), st('practice', 2, '练一题', p.ok), h('hr'), st('reason', 3, '说理由', p.status === 'done')));
     const side = S.side ? h('aside.side.read', null, app.reader(S.side, () => app.go('learn', { side: null }))) : null, open = (i, txt) => h('button.near', { 'data-side': i, onclick: () => app.go('learn', { side: i }) }, ic(i === t.refresh ? 'help' : 'book'), txt);
     if (at === 'watch') {
-      const aside = side || h('aside.side', null, h('div.ask', null, h('small', null, '带着这个问题看'), h('b', null, t.watch_question)), reason(v, t) && h('div.whybox', null, h('small', null, '为什么给你这条'), h('p', null, reason(v, t)), basis(v)), h('div.nearby', null, h('small', null, '旁边放着'), open(t.anchor_node, `教材 ${P(t.anchor_node)}：${N.get(t.anchor_node).name}`), open(t.refresh, `补看：${N.get(t.refresh).name} ${P(t.refresh)}`)));
+      const aside = side || h('aside.side', null, h('div.ask', null, h('small', null, '带着这个问题看'), h('b', null, t.watch_question)), reason(v, t) && h('div.whybox', null, h('small', null, '为什么给你这条'), h('p', null, reason(v, t)), basis(v)), pieces(t), h('div.nearby', null, h('small', null, '旁边放着'), open(t.anchor_node, `教材 ${P(t.anchor_node)}：${N.get(t.anchor_node).name}`), open(t.refresh, `补看：${N.get(t.refresh).name} ${P(t.refresh)}`)));
       const key = [t.task_id, watching, can, p.status].join(), wide = 'cols2' + (S.side ? ' wide' : ''); if (live?.key === key && live.root.isConnected) { const c = live.root.lastChild; c.className = wide; c.lastChild.replaceWith(aside); return live.root; }
       const root = h('div.learn', null, bar, h('div', { class: wide }, h('div.left', null,
       h('div.tabs', { role: 'tablist' }, [['video', '老师讲解'], ['steps', '逐步演示']].map(([k, n]) => h('button', { role: 'tab', 'aria-selected': String(watching === k), onclick: () => { watching = k; app.paint(); } }, n))), watching === 'video' ? video(v) : steps(t),
@@ -150,9 +175,10 @@ export function pages(app) {
   function menu() {
     const c = store.cur, old = store.all.filter(s => s !== c); return [h('p.k', null, '演示案例'), h('h2', null, G.case.name), h('p', null, c ? `第 ${c.no} 场，${day(c.started_at)}开始` : '还没有开始'), h('button.plain.wide', { id: 'new-session', onclick: () => app.fresh() }, '新开一场'), h('p.mut', null, '从头再来一遍，以前的记录都会保留。'),
       R.origin !== 'manual' && [h('p', null, `现在的路线：${R.origin_label}`), h('button.plain.wide', { id: 'to-demo', onclick: () => app.demo() }, '换回人工编排的示范路线')],
-      old.length ? h('details', null, h('summary', null, `以前的 ${old.length} 场`), h('ul', null, old.map(s => { const A = s.events.filter(e => e.kind === 'answer'), r = s.events.findLast(e => e.kind === 'reason'); return h('li', { 'data-session': s.session_id }, h('b', null, `第 ${s.no} 场`), h('small', null, day(s.started_at)), h('p', null, A.length ? `作答：${A.map(e => e.data.choice).join('、')}` : '没有作答'), r && h('p', null, `理由：${r.data.text}`)); }))) : null];
+      h('a.plain.wide', { id: 'to-teacher', href: 'teacher.html', target: 'kemai-teacher' }, '去教师端'),
+      old.length ? h('details', null, h('summary', null, `以前的 ${old.length} 场`), h('ul', null, old.map(s => { const A = s.events.filter(e => e.kind === 'answer'), r = s.events.findLast(e => e.kind === 'reason'); const U = s.released || []; return h('li', { 'data-session': s.session_id }, h('b', null, `第 ${s.no} 场`), h('small', null, day(s.started_at)), h('p', null, A.length ? `作答：${A.map(e => e.data.choice).join('、')}` : '没有作答'), r && h('p', null, `理由：${r.data.text}`), U.map(u => h('p', null, `标签：${u.title}，${u.version ? `第 ${u.version} 版` : '撤下'}${u.simulated ? '（模拟）' : ''}`))); }))) : null];
   }
-  return { now, way, home, panel, list, task, learnPage, guidebar, inRoute, menu, openRoute, learn, stage, T, R, stageOf, reset };
+  return { sync, resources, now, way, home, panel, list, task, learnPage, guidebar, inRoute, menu, openRoute, learn, stage, T, R, stageOf, reset };
 }
 
 // ---------------------------------------------------------------- 逐步演示：每一步取自程序按教材算法执行的记录

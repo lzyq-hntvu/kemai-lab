@@ -127,7 +127,25 @@ def kind(r):
     return "视频片段" if r.get("parent_id") else "整讲视频"
 
 
-def load(d=DIR):
+def published(session=None):
+    """已发布的标签与对应资源。标注模块依赖本模块，所以用到时再载入。"""
+    from .tag import review
+    return review.student(session)
+
+
+def scene(key):
+    """学生端正在用的场次：与当前路线相同的最近一场。没有时为 None。"""
+    from . import log
+    return next((s for s in log.sessions() if s["route"] == key), None)
+
+
+def route_key():
+    r = choose(DIR, read(DIR / "tasks.json")["tasks"], {n["id"] for n in json.loads(data.load())["nodes"]})[0]
+    return f"{r['route_id']}@{r['version']}"
+
+
+def load(d=DIR, session=None):
+    """session 为空时取正式版本；为 "now" 时取学生端正在用的场次；否则取指定场次的标签。"""
     d = Path(d)
     nodes = {n["id"] for n in json.loads(data.load())["nodes"]}
     tasks, res, tags = read(d / "tasks.json")["tasks"], read(d / "resources.json")["resources"], read(d / "tags.json")
@@ -138,5 +156,13 @@ def load(d=DIR):
     for t in tasks:
         if t.get("numbers"):
             t["counts"] = sorts.compare(t["numbers"])
+    res = [{**r, "kind": kind(r)} for r in res]
+    live, T = [], {t["resource_id"]: t for t in tags["tags"]}
+    if d == DIR:
+        if session == "now":
+            session = (scene(f"{route['route_id']}@{route['version']}") or {}).get("session_id")
+        T, live, bad = published(session)
+        notes = notes + bad
+    have = {r["resource_id"] for r in res}
     return {"case": read(d / "case.json"), "route": route, "notes": notes, "tasks": tasks,
-            "resources": [{**r, "kind": kind(r)} for r in res], "tags": {t["resource_id"]: t for t in tags["tags"]}, "tag_baseline": tags["baseline"]}
+            "resources": res + [r for r in live if r["resource_id"] not in have], "tags": T, "tag_baseline": tags["baseline"]}

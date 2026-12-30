@@ -1,0 +1,37 @@
+{
+ "part": "offline",
+ "at": "2026-12-30T09:31:48.660Z",
+ "checks": [
+  {
+   "id": "PLAN-08",
+   "name": "断网后仍能打开路线",
+   "pass": true
+  },
+  {
+   "id": "LEARN-03",
+   "name": "断网且无本机资源：说明视频打不开，不显示已打开",
+   "pass": true
+  },
+  {
+   "id": "LEARN-03",
+   "name": "没有教材时给出页码和简短讲解",
+   "pass": true
+  },
+  {
+   "id": "LEARN-03",
+   "name": "改用自带的逐步演示",
+   "pass": true
+  },
+  {
+   "id": "LEARN-03",
+   "name": "断网也能做完首个任务",
+   "pass": true
+  },
+  {
+   "id": "通用",
+   "name": "浏览器无报错",
+   "pass": true,
+   "info": []
+  }
+ ]
+}

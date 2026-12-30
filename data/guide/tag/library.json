@@ -1,0 +1,297 @@
+{
+ "note": "首批 20 条资源与 1 条非教学资源。只登记编号、标题、出处与时长；不含转写、教材正文和题目原文。408 题目只用于检验标注，学生端不开放。",
+ "first": [
+  "wz-ds/ep140",
+  "ysm/10.2.1",
+  "408/2020-Q011",
+  "wz-ds/ep108"
+ ],
+ "resources": [
+  {
+   "resource_id": "wz-ds/ep160",
+   "title": "8.2 插入排序 1：直接插入排序",
+   "original_title": "第14周02--第8章排序2--8.2插入排序1--直接插入排序",
+   "medium": "video",
+   "teacher": "王卓",
+   "school": "青岛大学",
+   "course": "数据结构与算法基础",
+   "url": "https://www.bilibili.com/video/BV17t411v7Sh/",
+   "bvid": "BV17t411v7Sh",
+   "episode": 160,
+   "seconds": 1584,
+   "parent_id": null,
+   "segment": null,
+   "expects": "转写"
+  },
+  {
+   "resource_id": "wz-ds/ep166",
+   "title": "8.4 选择排序 1：简单选择排序",
+   "original_title": "第14周08--第8章排序8--8.4选择排序1--简单选择排序",
+   "medium": "video",
+   "teacher": "王卓",
+   "school": "青岛大学",
+   "course": "数据结构与算法基础",
+   "url": "https://www.bilibili.com/video/BV17t411v7Ru/",
+   "bvid": "BV17t411v7Ru",
+   "episode": 166,
+   "seconds": 674,
+   "parent_id": null,
+   "segment": null,
+   "expects": "转写"
+  },
+  {
+   "resource_id": "wz-ds/ep138",
+   "title": "7.2.1 顺序查找算法",
+   "original_title": "第12周02--第7章查找2--7.2线性表的查找1--7.2.1顺序查找1--顺序查找算法",
+   "medium": "video",
+   "teacher": "王卓",
+   "school": "青岛大学",
+   "course": "数据结构与算法基础",
+   "url": "https://www.bilibili.com/video/BV1Ft411Q76L/",
+   "bvid": "BV1Ft411Q76L",
+   "episode": 138,
+   "seconds": 975,
+   "parent_id": null,
+   "segment": null,
+   "expects": "转写"
+  },
+  {
+   "resource_id": "wz-ds/ep140",
+   "title": "7.2.2 折半查找算法",
+   "original_title": "第12周04--第7章查找4--7.2线性表的查找3--7.2.2折半查找1--折半查找算法",
+   "medium": "video",
+   "teacher": "王卓",
+   "school": "青岛大学",
+   "course": "数据结构与算法基础",
+   "url": "https://www.bilibili.com/video/BV1gt411Q7Ax/",
+   "bvid": "BV1gt411Q7Ax",
+   "episode": 140,
+   "seconds": 1047,
+   "parent_id": null,
+   "segment": null,
+   "expects": "转写"
+  },
+  {
+   "resource_id": "wz-ds/ep153",
+   "title": "7.4.1 散列表的基本概念",
+   "original_title": "第13周5--7.4散列表的查找1--7.4.1散列表的基本概念",
+   "medium": "video",
+   "teacher": "王卓",
+   "school": "青岛大学",
+   "course": "数据结构与算法基础",
+   "url": "https://www.bilibili.com/video/BV1Zt411q7G1/",
+   "bvid": "BV1Zt411q7G1",
+   "episode": 153,
+   "seconds": 734,
+   "parent_id": null,
+   "segment": null,
+   "expects": "转写"
+  },
+  {
+   "resource_id": "zw-ds/BV1edmQzkESi/s4109",
+   "title": "第 12 讲片段：直接插入排序回顾",
+   "original_title": "数据结构2026-第12讲 B-树结点的插入与删除、哈希查找、直接插入排序、折半插入排序",
+   "medium": "video",
+   "teacher": "zhengwei_xmucs",
+   "school": "B 站发布账号",
+   "course": "数据结构 2026",
+   "url": "https://www.bilibili.com/video/BV1edmQzkESi/",
+   "bvid": "BV1edmQzkESi",
+   "episode": 12,
+   "seconds": 215,
+   "parent_id": "zw-ds/BV1edmQzkESi",
+   "segment": [
+    4109.26,
+    4323.66
+   ],
+   "expects": "转写"
+  },
+  {
+   "resource_id": "ysm/10.1",
+   "title": "教材 10.1 概述",
+   "original_title": "10.1 概述",
+   "medium": "book",
+   "section": "10.1",
+   "pages": [
+    263,
+    264
+   ],
+   "parent_id": null,
+   "segment": null,
+   "expects": "正文"
+  },
+  {
+   "resource_id": "ysm/10.2.1",
+   "title": "教材 10.2.1 直接插入排序",
+   "original_title": "10.2.1 直接插入排序",
+   "medium": "book",
+   "section": "10.2.1",
+   "pages": [
+    265,
+    266
+   ],
+   "parent_id": null,
+   "segment": null,
+   "expects": "正文"
+  },
+  {
+   "resource_id": "ysm/10.2.3",
+   "title": "教材 10.2.3 希尔排序",
+   "original_title": "10.2.3 希尔排序",
+   "medium": "book",
+   "section": "10.2.3",
+   "pages": [
+    271,
+    272
+   ],
+   "parent_id": null,
+   "segment": null,
+   "expects": "正文"
+  },
+  {
+   "resource_id": "ysm/10.3",
+   "title": "教材 10.3 快速排序",
+   "original_title": "10.3 快速排序",
+   "medium": "book",
+   "section": "10.3",
+   "pages": [
+    272,
+    277
+   ],
+   "parent_id": null,
+   "segment": null,
+   "expects": "正文"
+  },
+  {
+   "resource_id": "ysm/10.4.1",
+   "title": "教材 10.4.1 简单选择排序",
+   "original_title": "10.4.1 简单选择排序",
+   "medium": "book",
+   "section": "10.4.1",
+   "pages": [
+    277,
+    278
+   ],
+   "parent_id": null,
+   "segment": null,
+   "expects": "正文"
+  },
+  {
+   "resource_id": "ysm/10.7",
+   "title": "教材 10.7 各种内部排序方法的比较讨论",
+   "original_title": "10.7 各种内部排序方法的比较讨论",
+   "medium": "book",
+   "section": "10.7",
+   "pages": [
+    288,
+    292
+   ],
+   "parent_id": null,
+   "segment": null,
+   "expects": "正文"
+  },
+  {
+   "resource_id": "408/2012-Q011",
+   "title": "2012 年第 11 题：折半插入与直接插入的不同",
+   "original_title": "折半插入与直接插入的不同",
+   "medium": "exam",
+   "parent_id": null,
+   "segment": null,
+   "expects": "题干概述"
+  },
+  {
+   "resource_id": "408/2015-Q009",
+   "title": "2015 年第 9 题：移动次数与初始次序无关的算法",
+   "original_title": "移动次数与初始次序无关的算法",
+   "medium": "exam",
+   "parent_id": null,
+   "segment": null,
+   "expects": "题干概述"
+  },
+  {
+   "resource_id": "408/2019-Q007",
+   "title": "2019 年第 7 题：选择排序算法时考虑的因素",
+   "original_title": "选择排序算法时考虑的因素",
+   "medium": "exam",
+   "parent_id": null,
+   "segment": null,
+   "expects": "题干概述"
+  },
+  {
+   "resource_id": "408/2020-Q011",
+   "title": "2020 年第 11 题：基本有序时，直接插入为何优于简单选择",
+   "original_title": "基本有序时，直接插入为何优于简单选择",
+   "medium": "exam",
+   "parent_id": null,
+   "segment": null,
+   "expects": "题干概述"
+  },
+  {
+   "resource_id": "408/2022-Q011",
+   "title": "2022 年第 11 题：选直接插入而不选快排的原因",
+   "original_title": "选直接插入而不选快排的原因",
+   "medium": "exam",
+   "parent_id": null,
+   "segment": null,
+   "expects": "题干概述"
+  },
+  {
+   "resource_id": "wz-ds/ep007",
+   "title": "1.4 算法与算法分析 2",
+   "original_title": "第01周g--1.4算法与算法分析2",
+   "medium": "video",
+   "teacher": "王卓",
+   "school": "青岛大学",
+   "course": "数据结构与算法基础",
+   "url": "https://www.bilibili.com/video/BV1mW411Z7yc/",
+   "bvid": "BV1mW411Z7yc",
+   "episode": 7,
+   "seconds": 1370,
+   "parent_id": null,
+   "segment": null,
+   "expects": null
+  },
+  {
+   "resource_id": "wz-ds/ep053",
+   "title": "3.3.2 栈的顺序表示",
+   "original_title": "第05周06--3.3栈的表示和实现2--3.3.2栈的顺序表示和实现1--栈的顺序表示",
+   "medium": "video",
+   "teacher": "王卓",
+   "school": "青岛大学",
+   "course": "数据结构与算法基础",
+   "url": "https://www.bilibili.com/video/BV13t411Z7BF/",
+   "bvid": "BV13t411Z7BF",
+   "episode": 53,
+   "seconds": 858,
+   "parent_id": null,
+   "segment": null,
+   "expects": null
+  },
+  {
+   "resource_id": "wz-ds/ep108",
+   "title": "6.1 图的基本概念和术语 1",
+   "original_title": "第09周08--6.1图的基本概念和术语1",
+   "medium": "video",
+   "teacher": "王卓",
+   "school": "青岛大学",
+   "course": "数据结构与算法基础",
+   "url": "https://www.bilibili.com/video/BV18t411U7e7/",
+   "bvid": "BV18t411U7e7",
+   "episode": 108,
+   "seconds": 885,
+   "parent_id": null,
+   "segment": null,
+   "expects": null
+  },
+  {
+   "resource_id": "misc/platform-help",
+   "title": "学习平台使用说明",
+   "original_title": "学习平台使用说明",
+   "medium": "other",
+   "parent_id": null,
+   "segment": null,
+   "expects": null,
+   "note": "非教学资源，只用来检验“无需标注”和“无匹配”，不计入首批 20 条"
+  }
+ ]
+}

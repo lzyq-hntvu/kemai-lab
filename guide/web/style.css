@@ -123,3 +123,10 @@ button.go { background: #c94f0e; color: #fff; } button.go:hover { background: #a
 /* 规划中的阶段还没有可学任务时；模拟数据的标记 */
 .plan { margin: .7rem 0 0; } .plan dt { color: var(--mut); font-size: 1.0625rem; margin-top: .6rem; } .plan dd { margin: 0; font-size: 1.1875rem; } .plan dd small { margin-left: .5rem; color: var(--mut); white-space: nowrap; } .plan .none { margin-top: .9rem; padding: .5rem .9rem; background: var(--bg); border-radius: .5rem; color: var(--mut); }
 .simtag { margin-left: .9rem; padding: .1rem .7rem; border: 1.5px dashed #66758a; border-radius: .4rem; font-size: 1.0625rem; font-weight: 700; color: #4d5c70; white-space: nowrap; }
+
+/* 教师发布的标签在学生端的呈现。绿色只表示教师确认过的内容。 */
+.mock { font-style: normal; font-size: 1rem; background: #f3f0e1; color: #6a5a1c; border-radius: .3rem; padding: .05rem .5rem; margin-left: .5rem; white-space: nowrap; } .tags .mock { margin: 0; }
+.also { display: grid; gap: .8rem; } .also li { background: #fff; border-radius: .9rem; padding: 1rem 1.3rem; } .also b { font-size: 1.1875rem; margin-right: .7rem; } .also small, .sec small { color: var(--mut); font-size: 1.0625rem; font-weight: 400; } .sec small { margin-left: .7rem; } .also p { margin: .3rem 0 .5rem; line-height: 1.6; } .also .do { display: flex; gap: 1.4rem; align-items: center; flex-wrap: wrap; } .also .basis { flex-basis: 100%; }
+.pieces { background: #fff; border-radius: 1rem; padding: 1.1rem 1.3rem; } .pieces button { display: flex; gap: .8rem; width: 100%; text-align: left; padding: .45rem .4rem; border-radius: .5rem; } .pieces button:hover { background: var(--blueT); } .pieces button span { color: #2a5ea6; font-variant-numeric: tabular-nums; min-width: 3rem; }
+.res .it { padding: .5rem 0; } .res .it p { color: var(--mut); font-size: 1.0625rem; } .res .it b { display: block; } .res .cite .ic { vertical-align: -.2em; margin-right: .25rem; } a.plain { display: block; text-align: center; text-decoration: none; }
+.basis dd { grid-column: 2; }

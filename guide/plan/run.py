@@ -30,10 +30,11 @@ def root():
 
 
 @contextlib.contextmanager
-def alone():
+def alone(d=None, what="规划"):
     """同一时间只允许一个程序发起调用。进程结束后系统自动放开，不会留下死锁。"""
-    root().mkdir(parents=True, exist_ok=True)
-    f = open(root() / "run.lock", "a+")
+    d = d or root()
+    d.mkdir(parents=True, exist_ok=True)
+    f = open(d / "run.lock", "a+")
     try:
         try:
             if os.name == "nt":
@@ -44,7 +45,7 @@ def alone():
                 import fcntl
                 fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except OSError:
-            raise Stop("另一个程序正在运行规划，请等它结束") from None
+            raise Stop(f"另一个程序正在运行{what}，请等它结束") from None
         yield
     finally:
         f.close()

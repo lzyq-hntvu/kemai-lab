@@ -9,6 +9,7 @@ from kgbuild import view
 
 from . import content, data, log, media
 from .plan import web as plan
+from .tag import review, web as tag
 
 WEB = Path(__file__).parent / "web"
 BOOK = "ds-c"
@@ -30,7 +31,12 @@ def handle(h, method, builds=()):
     if method == "POST" and p in ("/guide/api/event", "/guide/api/session"):
         return post(h, p[11:])
     if p.startswith("/guide/api/plan/") and method in ("GET", "POST"):
-        return planning(h, method, p[16:])
+        return relay(h, method, p[16:], plan)
+    if p == "/guide/api/tag/csv" and method == "GET":
+        code, x = tag.handle("GET", "table", urllib.parse.urlsplit(h.path).query)
+        return send(h, 200, "text/csv", x.encode(), {"Content-Disposition": "attachment; filename=kemai-tags.csv"}) if code == 200 else send(h, code, "application/json", json.dumps(x, ensure_ascii=False).encode())
+    if p.startswith("/guide/api/tag/") and method in ("GET", "POST"):
+        return relay(h, method, p[15:], tag)
     if method != "GET":
         h.send_error(405)
         return True
@@ -49,13 +55,14 @@ def handle(h, method, builds=()):
         return send(h, 200, J, json.dumps({"pages": f"/kg/page/{BOOK}/" if pages(builds) else None, "videos": [r["resource_id"] for r in content.read(content.DIR / "resources.json")["resources"] if media.find(r)]}).encode())
     if p == "api/guide":
         try:
-            return send(h, 200, J, json.dumps(content.load(), ensure_ascii=False).encode())
+            q = dict(urllib.parse.parse_qsl(urllib.parse.urlsplit(h.path).query))
+            return send(h, 200, J, json.dumps(content.load(session=q.get("s", "now")), ensure_ascii=False).encode())
         except data.Invalid as e:
             return send(h, 409, J, json.dumps({"error": "学习路线没有通过检查，未载入", "problems": e.problems}, ensure_ascii=False).encode())
         except (OSError, ValueError, KeyError, TypeError) as e:
             return send(h, 409, J, json.dumps({"error": "学习路线无法读取，未载入", "problems": [f"{type(e).__name__}：{e}"]}, ensure_ascii=False).encode())
     if p == "api/sessions":
-        return send(h, 200, J, json.dumps(log.sessions(), ensure_ascii=False).encode())
+        return send(h, 200, J, json.dumps(review.with_releases(log.sessions()), ensure_ascii=False).encode())
     if p.startswith("media/"):
         r = next((r for r in content.read(content.DIR / "resources.json")["resources"] if r["resource_id"] == p[6:]), None)
         f = r and media.find(r)
@@ -76,6 +83,7 @@ def post(h, what):
         g = content.load()
         if what == "session":
             out = log.new(f"{g['route']['route_id']}@{g['route']['version']}", g["tag_baseline"])
+            review.snapshot(out["session_id"])
         else:
             out = log.add(x.get("session_id"), x.get("kind"), x.get("task_id"), x.get("data") or {}, {t["task_id"]: t for t in g["tasks"]})
     except (log.Err, data.Invalid, ValueError, AttributeError) as e:
@@ -83,12 +91,12 @@ def post(h, what):
     return send(h, 200, J, json.dumps(out, ensure_ascii=False).encode())
 
 
-def planning(h, method, p):
+def relay(h, method, p, to):
     n = int(h.headers.get("Content-Length") or 0) if (h.headers.get("Content-Length") or "0").isdigit() else -1
     if method == "POST" and (not 0 <= n <= 200000 or "application/json" not in (h.headers.get("Content-Type") or "")):
         code, x = 400, {"error": "请求格式有误"}
     else:
-        code, x = plan.handle(method, p, urllib.parse.urlsplit(h.path).query, h.rfile.read(n) if method == "POST" else b"")
+        code, x = to.handle(method, p, urllib.parse.urlsplit(h.path).query, h.rfile.read(n) if method == "POST" else b"")
     return send(h, code, "application/json", json.dumps(x, ensure_ascii=False).encode())
 
 

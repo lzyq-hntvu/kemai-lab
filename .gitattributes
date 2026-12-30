@@ -1,3 +1,4 @@
 # 这些文件按字节核对校验值，检出时不得改动换行
 data/guide/** -text
 guide/plan/prompts/** -text
+guide/tag/skill/** -text

@@ -115,7 +115,7 @@ const app = {
   locate() { const w = X.now(), n = w.task.anchor_node; S.stage = w.s.stage_id; if (S.view === 'map') openNode(n, true); else { hideCard(); M.select(n); } paint(); M.goNode(n); save(true); },
   remember() { if (S.view !== 'learn') sessionStorage.setItem('kemai-at', JSON.stringify(M.v)); },
   back(id) { let v = null; try { v = JSON.parse(sessionStorage.getItem('kemai-at')); } catch { /* 没有记下位置时，去看这一段 */ } go('route', { stage: id, why: false, list: false, ...(v ? { to: v } : { fly: true }) }); },
-  async fresh() { await store.fresh(); X.reset(); menu.hidden = true; sessionStorage.removeItem('kemai-at'); S.stage = null; S.list = S.why = false; go('home'); say('新的一场开始了，以前的记录还在。'); },
+  async fresh() { await store.fresh(); await sync(); X.reset(); menu.hidden = true; sessionStorage.removeItem('kemai-at'); S.stage = null; S.list = S.why = false; go('home'); say('新的一场开始了，以前的记录还在。'); },
   /** 换回示范路线。只在用户点了按钮时发生。 */
   async demo() { await serverIO.post('plan/select', { route: null }); location.hash = '#/'; location.reload(); },
   book: id => book(D.nodes.find(n => n.id === id).src[0], id),
@@ -145,7 +145,7 @@ function openNode(id, quiet) {
   const kin = out('is_a').map(e => [M.N.get(e.to), M.near.get(e.to).filter(x => x.type === 'is_a' && x.to === e.to && x.from !== id).map(x => M.N.get(x.from))]).filter(x => x[1].length);
   const s = n.src[0];
   show(h('p.k', null, `${TYPE[n.type] || '知识点'} · 第 ${n.ch} 章 ${s?.sec || ''}`), h('h2', null, n.name), h('p.def', null, n.def), h('p.from', null, n.basis === 'textbook' ? '定义依据：' : '定义由模型概括，相关位置：', s ? where(s) : '无'),
-    X?.inRoute(id), h('div.do', null, h('button.btn.go', { onclick: () => { M.goNode(id); } }, '在地图上看关系'), env.pages && s && h('button.btn', { onclick: () => book(s) }, `看教材 P${s.pg}`)),
+    X?.inRoute(id), X?.resources(id), h('div.do', null, h('button.btn.go', { onclick: () => { M.goNode(id); } }, '在地图上看关系'), env.pages && s && h('button.btn', { onclick: () => book(s) }, `看教材 P${s.pg}`)),
     group('先会', '学它之前', inn('prerequisite'), F), group('学完接着', '学它之后', out('prerequisite'), T), group('属于', '', out('is_a'), T),
     kin.length && h('section.grp', null, h('h3', null, '同类'), kin.map(([p, L]) => h('div.kin', null, h('div.it', null, h('div', null, h('small', null, `同属“${p.name}”`))), L.slice(0, 8).map(x => h('div.it', null, h('div', null, h('button.nm', { onclick: () => jump(x.id) }, x.name))))))),
     group('包含', '', inn('is_a'), F), group('对比', '', [...out('contrasts'), ...inn('contrasts')], e => e.from === id ? e.to : e.from),
@@ -173,6 +173,13 @@ function finder() {
   q.addEventListener('blur', () => setTimeout(() => { U.hidden = true; }, 120)); q.addEventListener('focus', paint);
 }
 
+// ---------------------------------------------------------------- 标签
+let source = serverIO;
+/** 重新读取已发布的标签。有变化时返回 true。学习进度不受影响。 */
+async function sync() { const g = await source.get('guide'), was = JSON.stringify([G.tags, G.resources]); if (JSON.stringify([g.tags, g.resources]) === was) return false; G.tags = g.tags; G.resources = g.resources; X.sync(); return true; }
+/** 从教师端切回来时自动更新，不打断正在播放的视频。 */
+async function returned() { if (document.hidden || boot || !G) return; try { if (await sync()) { paint(); if (!card.hidden && M.sel) openNode(M.sel, true); say('教师更新了资源标签。'); } } catch { /* 服务暂时不可用时保留现有内容 */ } }
+
 // ---------------------------------------------------------------- 启动
 const tipAt = (t, x, y) => { tip.hidden = !t; if (t) { tip.textContent = t; tip.style.left = x + 'px'; tip.style.top = y + 'px'; } };
 let bridging = false, saying = 0;
@@ -180,6 +187,7 @@ function say(text, list) { const n = $('#note'); clearTimeout(saying); n.replace
 // 保存失败时说清楚，不让人以为已经记下
 addEventListener('unhandledrejection', e => { if (boot) return; e.preventDefault(); paint(); say(e.reason?.error ? `没有保存：${e.reason.error}` : '没有保存。请确认课脉仍在运行，再试一次。'); });
 export async function start(io = serverIO) {
+  source = io; document.addEventListener('visibilitychange', returned); addEventListener('focus', returned);
   try { [D, env] = await Promise.all([io.get('map'), io.get('env')]); } catch (e) { return fail(e.problems ? e : {}); }
   let lost = null; try { G = await io.get('guide'); store = new Store(io, G, () => paint()); await store.load(); } catch (e) { G = null; lost = e; }
   $('#course').textContent = D.course.replace(/^(.*?)（(.*)）$/, '$1（$2）'); $('#groups').replaceChildren(...GROUPS.map(([t, C]) => h('li.h-' + HUE[C[0]], null, h('i'), t, h('small', null, C.length === 1 ? `第 ${C[0]} 章` : `${C.length} 章`))));

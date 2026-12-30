@@ -12,7 +12,7 @@ from contextlib import closing
 
 from .data import ROOT
 
-LOCK = threading.Lock()
+LOCK = threading.RLock()          # 标注模块会在持有时再次读取场次
 KINDS = {"route", "accept", "start", "practice", "answer", "explain", "reason", "later"}
 
 
